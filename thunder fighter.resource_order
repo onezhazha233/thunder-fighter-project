@@ -1700,6 +1700,7 @@
     {"name":"_50277d30be4903744e89b5355426929a","order":8,"path":"sprites/_50277d30be4903744e89b5355426929a/_50277d30be4903744e89b5355426929a.yy",},
     {"name":"_5a45cc4d57a6207b3a17e4f660897c9c","order":7,"path":"sprites/_5a45cc4d57a6207b3a17e4f660897c9c/_5a45cc4d57a6207b3a17e4f660897c9c.yy",},
     {"name":"_5d17f3ba9761ab0e0296aec0209e2ece","order":15,"path":"sprites/_5d17f3ba9761ab0e0296aec0209e2ece/_5d17f3ba9761ab0e0296aec0209e2ece.yy",},
+    {"name":"_71d21f505bd7fd487f2af9583c7501d5","order":19,"path":"sprites/_71d21f505bd7fd487f2af9583c7501d5/_71d21f505bd7fd487f2af9583c7501d5.yy",},
     {"name":"_811308132b7110f79ef59b71bc5e6f13","order":16,"path":"sprites/_811308132b7110f79ef59b71bc5e6f13/_811308132b7110f79ef59b71bc5e6f13.yy",},
     {"name":"_87c941cc12c7d59829831d1976c06b96","order":9,"path":"sprites/_87c941cc12c7d59829831d1976c06b96/_87c941cc12c7d59829831d1976c06b96.yy",},
     {"name":"_89728246e868ab228114d07fcb9b3913","order":5,"path":"sprites/_89728246e868ab228114d07fcb9b3913/_89728246e868ab228114d07fcb9b3913.yy",},
@@ -4341,6 +4342,5 @@
     {"name":"spr_xeno_d_roll_left","order":21,"path":"sprites/spr_xeno_d_roll_left/spr_xeno_d_roll_left.yy",},
     {"name":"spr_xeno_d_roll_right","order":22,"path":"sprites/spr_xeno_d_roll_right/spr_xeno_d_roll_right.yy",},
     {"name":"spr_xeno_d_side_gun","order":3,"path":"sprites/spr_xeno_d_side_gun/spr_xeno_d_side_gun.yy",},
-    {"name":"Sprite2032","order":12,"path":"sprites/Sprite2032/Sprite2032.yy",},
   ],
 }
