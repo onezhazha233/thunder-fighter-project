@@ -3076,7 +3076,7 @@
                     },"Disabled":false,"id":"373d19b7-254f-45eb-a0ea-fa730c57988b","IsCreationKey":false,"Key":80.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4282953202,"tracks":[],"traits":0,},
           ],"traits":0,},
-      ],"traits":0,},
+      ],"traits":1,},
     {"$GMGroupTrack":"","%Name":"flame_right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"flame_right","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4282953202,"tracks":[
         {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
               {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -3244,7 +3244,7 @@
                     },"Disabled":false,"id":"be29cebb-9d4e-4a2a-bef2-979c6f37d165","IsCreationKey":false,"Key":80.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4282953202,"tracks":[],"traits":0,},
           ],"traits":0,},
-      ],"traits":0,},
+      ],"traits":1,},
     {"$GMGraphicTrack":"","%Name":"spr_falcon_d_body_bottom_light","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
           {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
               "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_falcon_d_body_bottom_light","path":"sprites/spr_falcon_d_body_bottom_light/spr_falcon_d_body_bottom_light.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},

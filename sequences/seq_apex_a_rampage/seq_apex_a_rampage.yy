@@ -293,7 +293,7 @@
                         },"Disabled":false,"id":"138b07b4-75e5-4fb0-b097-db088c17e25b","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294099016,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"wing_left_dynamic","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"wing_left_dynamic","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4294099016,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -534,7 +534,7 @@
                         },"Disabled":false,"id":"c2ac14d9-02eb-4d22-8081-f510c25cf27d","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294099016,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"wing_light_right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"wing_light_right","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4294099016,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -663,7 +663,7 @@
                         },"Disabled":false,"id":"07116f2f-6934-4f6e-85e4-65c87a547db9","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294099016,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"wing_light_left","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"wing_light_left","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4294099016,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -792,7 +792,7 @@
                         },"Disabled":false,"id":"d9a4f8d8-faee-42f9-8604-1dae9833f052","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294099016,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGraphicTrack":"","%Name":"spr_apex_wing_light","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
               {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
                   "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_apex_a_wing_light","path":"sprites/spr_apex_a_wing_light/spr_apex_a_wing_light.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
@@ -999,7 +999,7 @@
                         },"Disabled":false,"id":"f0b7d498-13ef-473a-a254-ab477b555597","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294099016,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"wing_light_left_pre","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"wing_light_left_pre","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4294099016,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -1148,8 +1148,8 @@
                         },"Disabled":false,"id":"2fcc913f-f360-4b93-b4e5-0100a3475e6c","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294099016,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
-      ],"traits":0,},
+          ],"traits":1,},
+      ],"traits":1,},
     {"$GMGroupTrack":"","%Name":"right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"right","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4294068416,"tracks":[
         {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
               {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -1482,7 +1482,7 @@
                     },"Disabled":false,"id":"6e5bf57d-c04d-4d5c-98c4-60f48b7ce179","IsCreationKey":false,"Key":21.9999,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294068416,"tracks":[],"traits":0,},
           ],"traits":0,},
-      ],"traits":0,},
+      ],"traits":1,},
     {"$GMGroupTrack":"","%Name":"left","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"left","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4294068416,"tracks":[
         {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
               {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -1815,7 +1815,7 @@
                     },"Disabled":false,"id":"b59d7fb7-6623-4e9d-a775-7ca044278b0a","IsCreationKey":false,"Key":21.9999,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294068416,"tracks":[],"traits":0,},
           ],"traits":0,},
-      ],"traits":0,},
+      ],"traits":1,},
     {"$GMGraphicTrack":"","%Name":"spr_apex_body","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
           {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
               "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_apex_a_body","path":"sprites/spr_apex_a_body/spr_apex_a_body.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},

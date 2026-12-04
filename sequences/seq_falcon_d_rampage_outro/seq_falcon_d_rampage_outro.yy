@@ -507,7 +507,7 @@
                         },"Disabled":false,"id":"0e4bc5bc-aabf-4f7c-8fe4-7cd68f127f5a","IsCreationKey":false,"Key":12.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"muzzle_up_flame_right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"muzzle_up_flame_right","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -850,7 +850,7 @@
                         },"Disabled":false,"id":"4f1600da-fdb2-4db6-b1ae-83a8e4c312cb","IsCreationKey":false,"Key":12.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"rampage_flame_left","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"rampage_flame_left","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -1009,7 +1009,7 @@
                         },"Disabled":false,"id":"2e9bbc2c-865a-41b0-a306-44e0c34dcc07","IsCreationKey":false,"Key":16.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"rampage_flame_right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"rampage_flame_right","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -1174,7 +1174,7 @@
                         },"Disabled":false,"id":"9fbfa445-fa72-42df-b666-a10b38416db1","IsCreationKey":false,"Key":16.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"effect_left","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"effect_left","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -2047,7 +2047,7 @@
                         },"Disabled":false,"id":"cf3a9566-9fc0-4244-88ab-6b08b7d64bd4","IsCreationKey":true,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"effect_right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"effect_right","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -2926,7 +2926,7 @@
                         },"Disabled":false,"id":"52375c72-4a4c-45a4-8fd2-6e5c1f58ff98","IsCreationKey":true,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGraphicTrack":"","%Name":"spr_falcon_d_muzzle_down_right_1","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
               {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
                   "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_falcon_d_muzzle_down_right_1","path":"sprites/spr_falcon_d_muzzle_down_right_1/spr_falcon_d_muzzle_down_right_1.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
@@ -5145,7 +5145,7 @@
                         },"Disabled":false,"id":"e9e9eda6-1f15-4d8f-92b1-92cf6c27b740","IsCreationKey":true,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"engine_down_right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"engine_down_right","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -5451,7 +5451,7 @@
                         },"Disabled":false,"id":"f1cf475c-306c-4a44-bcc4-8412228d2e23","IsCreationKey":true,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"flame_left","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"flame_left","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -5553,7 +5553,7 @@
                         },"Disabled":false,"id":"a9cda408-e5b3-4d04-b32e-3dd265fa80e0","IsCreationKey":false,"Key":49.9999,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"flame_right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"flame_right","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -5653,7 +5653,7 @@
                         },"Disabled":false,"id":"06d8d31d-0fbd-4db4-8b12-525225ec3d1c","IsCreationKey":false,"Key":49.9999,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGraphicTrack":"","%Name":"spr_falcon_d_body_bottom","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
               {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
                   "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_falcon_d_body_bottom","path":"sprites/spr_falcon_d_body_bottom/spr_falcon_d_body_bottom.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
@@ -5991,7 +5991,7 @@
                     },"Disabled":false,"id":"3677d1ae-4b79-47f2-8882-312e3215ee76","IsCreationKey":true,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4291818056,"tracks":[],"traits":0,},
           ],"traits":0,},
-      ],"traits":0,},
+      ],"traits":1,},
   ],
   "visibleRange":null,
   "volume":1.0,

@@ -215,7 +215,7 @@
                     },"Disabled":false,"id":"dd6637bc-7956-43d4-b9f0-33355ce831d7","IsCreationKey":false,"Key":120.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4286640712,"tracks":[],"traits":0,},
           ],"traits":0,},
-      ],"traits":0,},
+      ],"traits":1,},
     {"$GMGraphicTrack":"","%Name":"spr_blade_wing_edge_big_tail_light","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
           {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
               "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_blade_a_wing_edge_big_tail_light","path":"sprites/spr_blade_a_wing_edge_big_tail_light/spr_blade_a_wing_edge_big_tail_light.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
@@ -1305,7 +1305,7 @@
                     },"Disabled":false,"id":"6b75df10-e6ff-499b-ade2-2c366ac8a21a","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294068401,"tracks":[],"traits":0,},
           ],"traits":0,},
-      ],"traits":0,},
+      ],"traits":1,},
     {"$GMGraphicTrack":"","%Name":"spr_blade_wave","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
           {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
               "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_blade_a_wave","path":"sprites/spr_blade_a_wave/spr_blade_a_wave.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
@@ -1626,7 +1626,7 @@
                     },"Disabled":false,"id":"0e503cb4-be8f-45da-a652-1ae29c16a33d","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4292233458,"tracks":[],"traits":0,},
           ],"traits":0,},
-      ],"traits":0,},
+      ],"traits":1,},
     {"$GMGraphicTrack":"","%Name":"spr_blade_wing_edge_big_tail","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
           {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
               "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_blade_a_wing_edge_big_tail","path":"sprites/spr_blade_a_wing_edge_big_tail/spr_blade_a_wing_edge_big_tail.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},

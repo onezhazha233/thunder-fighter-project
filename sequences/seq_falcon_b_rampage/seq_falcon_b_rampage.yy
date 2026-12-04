@@ -3111,7 +3111,7 @@
                         },"Disabled":false,"id":"a855ef9c-9e4c-4d86-9695-aa3e9b9bb19a","IsCreationKey":false,"Key":24.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294068310,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"effect_right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"effect_right","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4294068310,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -6176,7 +6176,7 @@
                         },"Disabled":false,"id":"ca64bf45-dbe3-496e-be26-57a4e9f86bb5","IsCreationKey":false,"Key":24.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294068310,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"rampage_flame_left","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"rampage_flame_left","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4294068310,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -6275,7 +6275,7 @@
                         },"Disabled":false,"id":"11367ff1-2d50-4bc2-9b6d-898581475769","IsCreationKey":false,"Key":48.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294068310,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"rampage_flame_right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"rampage_flame_right","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4294068310,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -6380,7 +6380,7 @@
                         },"Disabled":false,"id":"6107d2ad-a0ba-406a-b5a7-ae84be85a569","IsCreationKey":false,"Key":48.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294068310,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGraphicTrack":"","%Name":"spr_falcon_muzzle_down_right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
               {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
                   "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_falcon_b_muzzle_down_right","path":"sprites/spr_falcon_b_muzzle_down_right/spr_falcon_b_muzzle_down_right.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
@@ -7036,7 +7036,7 @@
                         },"Disabled":false,"id":"4c85a19e-a196-47e2-9232-c06d5c84a2ce","IsCreationKey":true,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294068310,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"engine_down_right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"engine_down_right","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4294068310,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -7200,8 +7200,8 @@
                         },"Disabled":false,"id":"62d27895-2d29-4789-8123-dc45f39bffad","IsCreationKey":true,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294068310,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
-      ],"traits":0,},
+          ],"traits":1,},
+      ],"traits":1,},
   ],
   "visibleRange":null,
   "volume":1.0,

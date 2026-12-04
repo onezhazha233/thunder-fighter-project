@@ -1222,7 +1222,7 @@
                         },"Disabled":false,"id":"4a29095d-b9c3-4456-9abb-8c95225eaa76","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4282953714,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGraphicTrack":"","%Name":"spr_enemy_boss_large_og2_connector","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
               {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
                   "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_enemy_boss_large_og2_connector","path":"sprites/spr_enemy_boss_large_og2_connector/spr_enemy_boss_large_og2_connector.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
@@ -1637,8 +1637,8 @@
                         },"Disabled":false,"id":"f66194c3-6949-4749-a832-6d5a8a72c5aa","IsCreationKey":false,"Key":135.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4282953714,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
-      ],"traits":0,},
+          ],"traits":1,},
+      ],"traits":1,},
   ],
   "visibleRange":null,
   "volume":1.0,

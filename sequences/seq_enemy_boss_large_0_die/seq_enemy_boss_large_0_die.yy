@@ -828,7 +828,7 @@
                     {"$InvisibleModifier":"","resourceType":"InvisibleModifier","resourceVersion":"2.0",},
                   ],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294068360,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
+          ],"traits":1,},
         {"$GMGroupTrack":"","%Name":"right","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"right","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4294068360,"tracks":[
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -1445,8 +1445,8 @@
                     {"$InvisibleModifier":"","resourceType":"InvisibleModifier","resourceVersion":"2.0",},
                   ],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294068360,"tracks":[],"traits":0,},
               ],"traits":0,},
-          ],"traits":0,},
-      ],"traits":0,},
+          ],"traits":1,},
+      ],"traits":1,},
     {"$GMGraphicTrack":"","%Name":"spr_enemy_boss_large_0_wing","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
           {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
               "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_enemy_boss_large_0_wing","path":"sprites/spr_enemy_boss_large_0_wing/spr_enemy_boss_large_0_wing.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},

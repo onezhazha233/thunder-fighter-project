@@ -1155,7 +1155,7 @@
                     },"Disabled":false,"id":"adc8c8b2-65e5-4a96-8f75-31b82fa32d8a","IsCreationKey":true,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4289743090,"tracks":[],"traits":0,},
           ],"traits":0,},
-      ],"traits":0,},
+      ],"traits":1,},
     {"$GMGraphicTrack":"","%Name":"spr_hyper_plasma_cannon_floater","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
           {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
               "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_plasma_cannon_c_floater","path":"sprites/spr_plasma_cannon_c_floater/spr_plasma_cannon_c_floater.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},

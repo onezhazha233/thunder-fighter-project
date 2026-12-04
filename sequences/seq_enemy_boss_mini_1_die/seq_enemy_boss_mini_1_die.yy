@@ -611,7 +611,7 @@
                             },"Disabled":false,"id":"beb83ea3-308f-43a2-967e-3d6f4914798f","IsCreationKey":true,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                         ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4285876466,"tracks":[],"traits":0,},
                   ],"traits":0,},
-              ],"traits":0,},
+              ],"traits":1,},
             {"$GMGroupTrack":"","%Name":"left_up","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"left_up","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4285876466,"tracks":[
                 {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                       {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -798,7 +798,7 @@
                             },"Disabled":false,"id":"63f0fe08-adeb-4564-9538-7a9d88a7e6f1","IsCreationKey":true,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                         ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4285876466,"tracks":[],"traits":0,},
                   ],"traits":0,},
-              ],"traits":0,},
+              ],"traits":1,},
             {"$GMGroupTrack":"","%Name":"right_down","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"right_down","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4285876466,"tracks":[
                 {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                       {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -891,7 +891,7 @@
                             },"Disabled":false,"id":"2f8a9019-04be-4ed6-a110-6793ee72029d","IsCreationKey":true,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                         ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4285876466,"tracks":[],"traits":0,},
                   ],"traits":0,},
-              ],"traits":0,},
+              ],"traits":1,},
             {"$GMGroupTrack":"","%Name":"left_down","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"modifiers":[],"name":"left_down","resourceType":"GMGroupTrack","resourceVersion":"2.0","trackColour":4285876466,"tracks":[
                 {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                       {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -984,9 +984,9 @@
                             },"Disabled":false,"id":"a2ad19df-4918-4b92-b523-8ef498ff68c7","IsCreationKey":true,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                         ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4285876466,"tracks":[],"traits":0,},
                   ],"traits":0,},
-              ],"traits":0,},
-          ],"traits":0,},
-      ],"traits":0,},
+              ],"traits":1,},
+          ],"traits":1,},
+      ],"traits":1,},
     {"$GMGraphicTrack":"","%Name":"spr_enemy_boss_mini_1_engine","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
           {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
               "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_enemy_boss_mini_1_engine","path":"sprites/spr_enemy_boss_mini_1_engine/spr_enemy_boss_mini_1_engine.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},

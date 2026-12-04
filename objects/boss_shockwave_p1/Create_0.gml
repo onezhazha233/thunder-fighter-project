@@ -10,7 +10,7 @@ idle_mode = ENEMY_IDLE_MODE.SEQUENCE
 
 pre_sequence = seq_enemy_boss_large_og3_p1_intro
 intro_sequence = seq_enemy_boss_large_og3_p1_intro
-idle_sequence = seq_enemy_boss_large_og3_p1_idie
+idle_sequence = seq_enemy_boss_large_og3_p1_idle
 auto_idle_sequence = []
 
 explosion = effect_explosion_boss

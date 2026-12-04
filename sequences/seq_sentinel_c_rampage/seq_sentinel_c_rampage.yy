@@ -1439,7 +1439,7 @@
                     },"Disabled":false,"id":"70389f22-d0ee-4476-b5f7-26f4e48447fa","IsCreationKey":false,"Key":-26.0,"Length":60.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4294068355,"tracks":[],"traits":0,},
           ],"traits":0,},
-      ],"traits":0,},
+      ],"traits":1,},
     {"$GMGraphicTrack":"","%Name":"spr_sentinel_bc_top_effect_edge","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
           {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
               "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_sentinel_bc_top_effect_edge","path":"sprites/spr_sentinel_bc_top_effect_edge/spr_sentinel_bc_top_effect_edge.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},

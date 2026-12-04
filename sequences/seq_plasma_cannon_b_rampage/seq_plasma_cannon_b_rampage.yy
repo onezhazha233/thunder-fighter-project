@@ -623,7 +623,7 @@
                     },"Disabled":false,"id":"ddc8b3f5-13bc-4fe9-8d2c-4699cfe8aad8","IsCreationKey":false,"Key":12.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4282946034,"tracks":[],"traits":0,},
           ],"traits":0,},
-      ],"traits":0,},
+      ],"traits":1,},
     {"$GMGraphicTrack":"","%Name":"spr_laser_plasma_cannon_floater","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
           {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
               "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_plasma_cannon_b_floater","path":"sprites/spr_plasma_cannon_b_floater/spr_plasma_cannon_b_floater.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},

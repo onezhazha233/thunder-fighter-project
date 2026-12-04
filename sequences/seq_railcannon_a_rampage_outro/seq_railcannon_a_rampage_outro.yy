@@ -1285,7 +1285,7 @@
                     },"Disabled":false,"id":"3b11c742-50ed-4690-bfa7-2d7fe1a5c3d3","IsCreationKey":false,"Key":9.0,"Length":14.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"scale","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4291162696,"tracks":[],"traits":0,},
           ],"traits":0,},
-      ],"traits":0,},
+      ],"traits":1,},
     {"$GMGraphicTrack":"","%Name":"spr_railgun_crystal_2","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
           {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
               "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_railcannon_a_crystal_2","path":"sprites/spr_railcannon_a_crystal_2/spr_railcannon_a_crystal_2.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
