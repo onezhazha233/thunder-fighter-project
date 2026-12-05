@@ -2,7 +2,7 @@ live;
 event_inherited();
 
 collision_type = COLLISION_TYPE.SPRITE
-mask_index = spr_enemy_boss_large_og0_base
+mask_index = spr_enemy_boss_large_og4_base
 
 idle_mode = ENEMY_IDLE_MODE.SEQUENCE
 

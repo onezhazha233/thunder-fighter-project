@@ -45,8 +45,8 @@ if(hp <= 0){
 		a.move_start_duration = 30;
 		a.ApplySpawnFromPrevious(x,y);
 		a.phase = phase + 1;
-		battle_ui.boss_hpbar_hp = 1;
-		battle_ui.boss_hpbar_hp_max = 1;
+		with(battle_ui)boss_hpbar_hp = 1;
+		with(battle_ui)boss_hpbar_hp_max = 1;
 		array_delete(boss_list,0,1);
 		a.boss_list = boss_list;
 		Swarm_SetEnabled(true);
