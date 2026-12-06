@@ -1,1 +1,0 @@
-boss_list = [boss_disaster_wing_p2]

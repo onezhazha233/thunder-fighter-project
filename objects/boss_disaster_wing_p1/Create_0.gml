@@ -23,7 +23,7 @@ Anim_Create(id,"hp",0,0,hp,hp_max-hp,40)
 x = 360
 y = -500
 
-bullet_emitter = emitter_boss_umbra_apex_p1
+bullet_emitter = emitter_boss_disaster_wing_p1
 
 items = [[[battle_item_quantum_shield,battle_item_weapon_upgrade],1]]
 value = 1000
