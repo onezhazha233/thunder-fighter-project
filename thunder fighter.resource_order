@@ -4309,6 +4309,7 @@
     {"name":"spr_ui_victory_logo","order":3,"path":"sprites/spr_ui_victory_logo/spr_ui_victory_logo.yy",},
     {"name":"spr_ui_warning_boss_blackbg","order":1,"path":"sprites/spr_ui_warning_boss_blackbg/spr_ui_warning_boss_blackbg.yy",},
     {"name":"spr_ui_warning_boss_icon","order":3,"path":"sprites/spr_ui_warning_boss_icon/spr_ui_warning_boss_icon.yy",},
+    {"name":"spr_ui_warning_boss_lv_disaster_wing","order":1,"path":"sprites/spr_ui_warning_boss_lv_disaster_wing/spr_ui_warning_boss_lv_disaster_wing.yy",},
     {"name":"spr_ui_warning_boss_parallelogram","order":6,"path":"sprites/spr_ui_warning_boss_parallelogram/spr_ui_warning_boss_parallelogram.yy",},
     {"name":"spr_ui_warning_boss_text_big","order":2,"path":"sprites/spr_ui_warning_boss_text_big/spr_ui_warning_boss_text_big.yy",},
     {"name":"spr_ui_warning_boss_text_small","order":4,"path":"sprites/spr_ui_warning_boss_text_small/spr_ui_warning_boss_text_small.yy",},

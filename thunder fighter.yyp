@@ -5505,6 +5505,7 @@
     {"id":{"name":"spr_ui_victory_text","path":"sprites/spr_ui_victory_text/spr_ui_victory_text.yy",},},
     {"id":{"name":"spr_ui_warning_boss_blackbg","path":"sprites/spr_ui_warning_boss_blackbg/spr_ui_warning_boss_blackbg.yy",},},
     {"id":{"name":"spr_ui_warning_boss_icon","path":"sprites/spr_ui_warning_boss_icon/spr_ui_warning_boss_icon.yy",},},
+    {"id":{"name":"spr_ui_warning_boss_lv_disaster_wing","path":"sprites/spr_ui_warning_boss_lv_disaster_wing/spr_ui_warning_boss_lv_disaster_wing.yy",},},
     {"id":{"name":"spr_ui_warning_boss_lv_hellhound","path":"sprites/spr_ui_warning_boss_lv_hellhound/spr_ui_warning_boss_lv_hellhound.yy",},},
     {"id":{"name":"spr_ui_warning_boss_parallelogram","path":"sprites/spr_ui_warning_boss_parallelogram/spr_ui_warning_boss_parallelogram.yy",},},
     {"id":{"name":"spr_ui_warning_boss_slash","path":"sprites/spr_ui_warning_boss_slash/spr_ui_warning_boss_slash.yy",},},
@@ -5585,8 +5586,8 @@
   "resourceVersion":"2.0",
   "RoomOrderNodes":[
     {"roomId":{"name":"room_init","path":"rooms/room_init/room_init.yy",},},
-    {"roomId":{"name":"room_test","path":"rooms/room_test/room_test.yy",},},
     {"roomId":{"name":"room_preparation","path":"rooms/room_preparation/room_preparation.yy",},},
+    {"roomId":{"name":"room_test","path":"rooms/room_test/room_test.yy",},},
     {"roomId":{"name":"room_damagetest","path":"rooms/room_damagetest/room_damagetest.yy",},},
     {"roomId":{"name":"room_battle","path":"rooms/room_battle/room_battle.yy",},},
     {"roomId":{"name":"room_battle_loading","path":"rooms/room_battle_loading/room_battle_loading.yy",},},

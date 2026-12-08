@@ -283,7 +283,7 @@ attack_6 = function(){//中心散射加狙 40
 attack_7 = function(){//导弹 180
 	if(attack_time = 1){
 		aa = 0;
-		mark.SetSequence(seq_enemy_boss_large_15_p2_attack_intro);
+		mark.SetSequence(seq_enemy_boss_large_og4_p2_attack_intro);
 	}
 	if(attack_time > 60&&attack_time mod 30 = 1&&attack_time < 180){
 		aa = !aa;
@@ -335,7 +335,7 @@ attack_8 = function(){//散射导弹 400
 	
 	if(attack_time = 1){
 		MoveEnemy(false);
-		mark.SetSequence(seq_enemy_boss_large_15_p2_attack_intro);
+		mark.SetSequence(seq_enemy_boss_large_og4_p2_attack_intro);
 		var tx = room_width/2;
 		var ty = room_height*0.2;
 		Anim_Destroy(mark,"x");

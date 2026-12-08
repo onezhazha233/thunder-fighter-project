@@ -3,14 +3,17 @@ event_inherited();
 
 warning = {
 	obj : battle_warning_boss,
-	lv : 1919810,
+	lv : spr_ui_warning_boss_lv_disaster_wing,
 	name : Lang_GetString("boss.disaster_wing"),
+	lv_spr_img: 0,
 	
 	Create : function(){
 		ww = instance_create_depth(0,0,DEPTH_BATTLE.UI,obj);
 		ww.lv = lv;
 		ww.name = name;
 		battle_ui.boss_hpbar_lv = lv;
+		battle_ui.boss_hpbar_lv_spr_enabled = true;
+		battle_ui.boss_hpbar_lv_spr_img = lv_spr_img;
 		battle_ui.boss_hpbar_name = name;
 		
 		return ww;
