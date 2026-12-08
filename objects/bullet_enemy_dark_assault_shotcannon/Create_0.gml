@@ -15,6 +15,6 @@ interval = 20
 
 inv_block = true
 
-scseq = layer_sequence_create(ll,x,y,seq_bullet_enemy_dark_assault_shotcannon_outro)
+scseq = layer_sequence_create(ll,x,y,seq_bullet_enemy_dark_assault_shotcannon_intro)
 
 dd = 0

@@ -3,25 +3,25 @@
 // And if you are using git, you can exclude GMLive by adding
 // `scripts/GMLive*` and `extensions/GMLive/` lines to your `.gitignore`.
 // Feather disable all
-// Generated at 2025-03-16 18:30:30 (10452ms) for v2.3.7+
+// Generated at 2026-11-20 00:34:20 (9858ms) for v2.3.7+
 /// @lint nullToAny true
 // Feather disable all
 globalvar g_live_token_constructors;g_live_token_constructors=["header","macro_def","macro_start","hash","semico","comma","period","colon","qmark","at_sign","dollar_sign","keyword","ident","undefined_hx","boolean","number","cstring","un_op","adjfix","bin_op","set_op","par_open","par_close","sqb_open","sqb_close","cub_open","cub_close","arg_const","null_co","null_co_set","pragma"];
 globalvar g_live_node_def_constructors;g_live_node_def_constructors=["undefined_hx","boolean","number","cstring","other_const","enum_ctr","array_decl","object_decl","ensure_array_for_local","ensure_array_for_global","ensure_array_for_field","ensure_array_for_index","ensure_array_for_index2d","ident","self_hx","other_hx","global_ref","script","native_script","const","arg_const","arg_index","arg_count","call","call_script","call_script_at","call_script_id","call_script_with_array","call_field","call_func","call_func_at","construct","func_literal","prefix","postfix","un_op","bin_op","set_op","delete_hx","null_co","to_bool","from_bool","in","local_hx","local_set","local_aop","static_hx","static_set","static_aop","global_hx","global_set","global_aop","script_static","script_static_set","script_static_aop","field","field_set","field_aop","env","env_set","env_aop","env_fd","env_fd_set","env_fd_aop","env1d","env1d_set","env1d_aop","alarm","alarm_set_hx","alarm_aop","index","index_set","index_aop","index2d","index2d_set","index2d_aop","raw_id","raw_id_set","raw_id_aop","raw_id2d","raw_id2d_set","raw_id2d_aop","ds_list","ds_list_set_hx","ds_list_aop","ds_map","ds_map_set_hx","ds_map_aop","ds_grid","ds_grid_set_hx","ds_grid_aop","key_id","key_id_set","key_id_aop","var_decl","block","if_then","ternary","switch_hx","wait","fork","while_hx","do_until","do_while","repeat_hx","for_hx","with_hx","once","return_hx","exit_hx","break_hx","continue_hx","debugger","try_catch","throw_hx"];
 globalvar mq_live_pos;mq_live_pos=[undefined,undefined,0,0,undefined,0];
-globalvar mq_live_scope;mq_live_scope=[undefined,undefined,0,undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined];
+globalvar mq_live_thread_scope;mq_live_thread_scope=[undefined,undefined,0,undefined,undefined,undefined,undefined,undefined,undefined,undefined,undefined];
 globalvar live_std_haxe_type_markerValue;if(live_enabled)live_std_haxe_type_markerValue=[];
 globalvar mt_live_std_Date;
 globalvar mt_live_builder;
 globalvar mt_live_action;
-globalvar mt_live_api_func;
-globalvar mt_live_api_api_version;
+globalvar mt_live_func;
+globalvar mt_live_api_version;
 globalvar mt_live_parser;
 globalvar mt_live_parser_template_state;
 globalvar mt_live_parser_macro;
 globalvar mt_live_program;
 globalvar mt_live_std_StringBuf;
-globalvar mt_live_api_api_var;
+globalvar mt_live_api_var;
 globalvar mt_live_enum;
 globalvar mt_live_enum_ctr;
 globalvar mt_live_macro;
@@ -34,23 +34,24 @@ globalvar mt_live_std_haxe_class;
 globalvar mt_live_std_haxe_enum;
 globalvar mt_live_std_haxe_Exception;
 globalvar mt_live_std_haxe_ds_BasicMap;
+globalvar mt_live_std_haxe_ds_IntMap;
 globalvar mt_live_std_haxe_ds_StringMap;
-globalvar mt_live_scope;
+globalvar mt_live_thread_scope;
 globalvar mt_live_with;
 globalvar mt_live_type_ref;
-globalvar mt_vm_v2_GmlStructBase;
+globalvar mt_live_constructor;
 if(live_enabled)then(function(){
 mt_live_std_Date=new live_std_haxe_class(-1,"live_std_Date");
 mt_live_builder=new live_std_haxe_class(-1,"live_builder");
-mt_live_action=new live_std_haxe_enum(-1,"live_action",["discard","dup","dup2x","dup3x","dup_in","undefined_hx","number","cstring","array_decl","object_decl","const","self_hx","other_hx","local_hx","local_set","local_aop","global_hx","global_set","global_aop","field","field_set","field_aop","fast_field_aop","self_field","self_field_set","self_field_aop","fast_self_field","fast_self_field_set","fast_self_field_aop","local_field","local_field_set","local_field_aop","fast_local_field","fast_local_field_set","fast_local_field_aop","index","index_set","index_aop","index2d","index2d_set","index2d_aop","env","env_set","env_aop","env1d","env1d_set","env1d_aop","ds_aop","arg_const","arg_const_set","arg_const_aop","arg_index","arg_index_set","arg_index_aop","arg_count","add_int","equ_op","neq_op","concat","bin_op","un_op","in","in_const","call_script","call_script_id","call_script_with_array","call_func","call_func0","call_func0o","call_func1","call_func1o","call_func2","call_func2o","call_func3","call_func3o","call_func4","call_func4o","call_func_with_local0","call_func_with_local0o","call_func_with_local1","call_func_with_local1o","call_func_with_local2","call_func_with_local2o","call_func_with_local3","call_func_with_local3o","call_func_with_local4","call_func_with_local4o","call_field","construct","func_literal","jump","jump_if","jump_unless","jump_placeholder","bool_and","bool_or","null_co","switch_hx","switch_case","repeat_jump","repeat_pre","with_pre","with_next","with_post","break_hx","continue_hx","return_hx","return_const","result","try_hx","catch_hx","finally_hx","throw_hx","wait","fork","ensure_array_for_local","ensure_array_for_global","ensure_array_for_field","ensure_array_for_index","ensure_array_for_index2d","alarm","alarm_set_hx","alarm_aop","closure"]);
-mt_live_api_func=new live_std_haxe_class(-1,"live_api_func");
-mt_live_api_api_version=new live_std_haxe_class(-1,"live_api_api_version");
+mt_live_action=new live_std_haxe_enum(-1,"live_action",["discard","dup","dup2x","dup3x","dup_in","undefined_hx","number","cstring","array_decl","object_decl","const","self_hx","other_hx","local_hx","local_set","local_aop","global_hx","global_set","global_aop","field","field_set","field_aop","fast_field_aop","self_field","self_field_set","self_field_aop","fast_self_field","fast_self_field_set","fast_self_field_aop","local_field","local_field_set","local_field_aop","fast_local_field","fast_local_field_set","fast_local_field_aop","index","index_set","index_aop","index2d","index2d_set","index2d_aop","env","env_set","env_aop","env1d","env1d_set","env1d_aop","ds_aop","arg_const","arg_const_set","arg_const_aop","arg_index","arg_index_set","arg_index_aop","arg_count","add_int","equ_op","neq_op","concat","bin_op","un_op","in","in_const","call_script","call_script_id","call_script_with_array","call_func","call_func0","call_func0o","call_func1","call_func1o","call_func2","call_func2o","call_func3","call_func3o","call_func4","call_func4o","call_func_with_local0","call_func_with_local0o","call_func_with_local1","call_func_with_local1o","call_func_with_local2","call_func_with_local2o","call_func_with_local3","call_func_with_local3o","call_func_with_local4","call_func_with_local4o","call_field","construct","func_literal","jump","jump_if","jump_unless","jump_placeholder","bool_and","bool_or","null_co","switch_hx","switch_case","repeat_jump","repeat_pre","with_pre","with_next","with_post","break_hx","continue_hx","return_hx","return_const","result","try_hx","catch_hx","finally_hx","throw_hx","wait","fork","ensure_array_for_local","ensure_array_for_global","ensure_array_for_field","ensure_array_for_index","ensure_array_for_index2d","alarm","alarm_set_hx","alarm_aop","closure","resume_error"]);
+mt_live_func=new live_std_haxe_class(-1,"live_func");
+mt_live_api_version=new live_std_haxe_class(-1,"live_api_version");
 mt_live_parser=new live_std_haxe_class(-1,"live_parser");
 mt_live_parser_template_state=new live_std_haxe_class(-1,"live_parser_template_state");
 mt_live_parser_macro=new live_std_haxe_class(-1,"live_parser_macro");
 mt_live_program=new live_std_haxe_class(-1,"live_program");
 mt_live_std_StringBuf=new live_std_haxe_class(-1,"live_std_StringBuf");
-mt_live_api_api_var=new live_std_haxe_class(-1,"live_api_api_var");
+mt_live_api_var=new live_std_haxe_class(-1,"live_api_var");
 mt_live_enum=new live_std_haxe_class(-1,"live_enum");
 mt_live_enum_ctr=new live_std_haxe_class(-1,"live_enum_ctr");
 mt_live_macro=new live_std_haxe_class(-1,"live_macro");
@@ -63,12 +64,14 @@ mt_live_std_haxe_class=new live_std_haxe_class(-1,"live_std_haxe_class");
 mt_live_std_haxe_enum=new live_std_haxe_class(-1,"live_std_haxe_enum");
 mt_live_std_haxe_Exception=new live_std_haxe_class(-1,"live_std_haxe_Exception");
 mt_live_std_haxe_ds_BasicMap=new live_std_haxe_class(-1,"live_std_haxe_ds_BasicMap");
+mt_live_std_haxe_ds_IntMap=new live_std_haxe_class(-1,"live_std_haxe_ds_IntMap");
+mt_live_std_haxe_ds_IntMap.h_superClass=mt_live_std_haxe_ds_BasicMap;
 mt_live_std_haxe_ds_StringMap=new live_std_haxe_class(-1,"live_std_haxe_ds_StringMap");
 mt_live_std_haxe_ds_StringMap.h_superClass=mt_live_std_haxe_ds_BasicMap;
-mt_live_scope=new live_std_haxe_class(8,"live_scope");
+mt_live_thread_scope=new live_std_haxe_class(8,"live_thread_scope");
 mt_live_with=new live_std_haxe_class(-1,"live_with");
 mt_live_type_ref=new live_std_haxe_class(-1,"live_type_ref");
-mt_vm_v2_GmlStructBase=new live_std_haxe_class(-1,"vm_v2_GmlStructBase");
+mt_live_constructor=new live_std_haxe_class(-1,"live_constructor");
 })();
 enum live_node_def{undefined_hx,boolean,number,cstring,other_const,enum_ctr,array_decl,object_decl,ensure_array_for_local,ensure_array_for_global,ensure_array_for_field,ensure_array_for_index,ensure_array_for_index2d,ident,self_hx,other_hx,global_ref,script,native_script,const,arg_const,arg_index,arg_count,call,call_script,call_script_at,call_script_id,call_script_with_array,call_field,call_func,call_func_at,construct,func_literal,prefix,postfix,un_op,bin_op,set_op,delete_hx,null_co,to_bool,from_bool,in,local_hx,local_set,local_aop,static_hx,static_set,static_aop,global_hx,global_set,global_aop,script_static,script_static_set,script_static_aop,field,field_set,field_aop,env,env_set,env_aop,env_fd,env_fd_set,env_fd_aop,env1d,env1d_set,env1d_aop,alarm,alarm_set_hx,alarm_aop,index,index_set,index_aop,index2d,index2d_set,index2d_aop,raw_id,raw_id_set,raw_id_aop,raw_id2d,raw_id2d_set,raw_id2d_aop,ds_list,ds_list_set_hx,ds_list_aop,ds_map,ds_map_set_hx,ds_map_aop,ds_grid,ds_grid_set_hx,ds_grid_aop,key_id,key_id_set,key_id_aop,var_decl,block,if_then,ternary,switch_hx,wait,fork,while_hx,do_until,do_while,repeat_hx,for_hx,with_hx,once,return_hx,exit_hx,break_hx,continue_hx,debugger,try_catch,throw_hx}
 if(live_enabled)function live_std_enum_toString(){
@@ -462,14 +465,36 @@ function live_builder(l_pg,l_src)constructor{
 							self.h_offset+=1;
 						} else return self.h_error("Expected an opening `(`",self.h_tokens[self.h_offset]);
 						if(self.h_build_script_args())return true;
-						var l_isConstructor;
+						var l_argsMap=self.h_build_script_args_map;
+						var l_minArgs=self.h_build_script_args_min_args;
+						var l_maxArgs=self.h_build_script_args_max_args;
+						var l_isConstructor=false;
 						if(self.h_offset<self.h_length){
-							var l__g1=self.h_tokens[self.h_offset];
-							if(l__g1[0]==12)l_isConstructor=l__g1[2]=="constructor"; else l_isConstructor=false;
-						} else l_isConstructor=false;
-						if(l_isConstructor)self.h_offset+=1;
+							l_tk=self.h_tokens[self.h_offset];
+							if((l_tk[0]==7)){
+								self.h_offset+=1;
+								l_isConstructor=true;
+								if(self.h_build_inherit())return true;
+								self.h_build_script_args_map=undefined;
+								if(self.h_offset>=self.h_length){
+									return self.h_error_at("Expected a `constructor` keyword",self.h_source.h_get_eof());
+								} else {
+									var l__g1=self.h_tokens[self.h_offset];
+									if(l__g1[0]==12){
+										if(l__g1[2]=="constructor")self.h_offset+=1; else return self.h_error("Expected a `constructor` keyword",self.h_tokens[self.h_offset]);
+									} else return self.h_error("Expected a `constructor` keyword",self.h_tokens[self.h_offset]);
+								}
+							} else {
+								var l_tmp;
+								if(l_tk[0]==12)l_tmp=l_tk[2]=="constructor"; else l_tmp=false;
+								if(l_tmp){
+									self.h_offset+=1;
+									l_isConstructor=true;
+								}
+							}
+						}
 						var l_argPrefix=self.h_build_script_args_prefix;
-						var l_scr=self.h_add_script(l_s,self.h_build_script_args_map,self.h_build_script_args_argc,true,[]);
+						var l_scr=self.h_add_script(l_s,l_argsMap,l_minArgs,l_maxArgs,true,[]);
 						l_scr.h_is_constructor=l_isConstructor;
 						self.h_build_script_args_map=undefined;
 						self.h_current_script=l_s;
@@ -1217,14 +1242,15 @@ function live_builder(l_pg,l_src)constructor{
 		}
 		return false;
 	}
-	static h_build_top_level_script=function(l_name,l_namedArgs,l_namedArgc,l_isFunc,l_prefixStatements){
-		return self.h_build_top_level_script_body(self.h_add_script(l_name,l_namedArgs,l_namedArgc,l_isFunc,l_prefixStatements));
+	static h_build_top_level_script=function(l_name,l_namedArgs,l_minArgs,l_maxArgs,l_isFunc,l_prefixStatements){
+		return self.h_build_top_level_script_body(self.h_add_script(l_name,l_namedArgs,l_minArgs,l_maxArgs,l_isFunc,l_prefixStatements));
 	}
-	static h_add_script=function(l_name,l_namedArgs,l_namedArgc,l_isFunc,l_prefixStatements){
+	static h_add_script=function(l_name,l_namedArgs,l_minArgs,l_maxArgs,l_isFunc,l_prefixStatements){
 		var l_scr=new live_script(self.h_source,l_name,(self.h_offset>=self.h_length?self.h_source.h_get_eof():self.h_tokens[self.h_offset][1]));
 		if(l_namedArgs==undefined)l_namedArgs={}
 		l_scr.h_named_args=l_namedArgs;
-		l_scr.h_arguments=l_namedArgc;
+		l_scr.h_min_args=l_minArgs;
+		l_scr.h_max_args=l_maxArgs;
 		l_scr.h_is_function=l_isFunc;
 		l_scr.h_prefix_statements=l_prefixStatements;
 		array_push(self.h_scripts,l_scr);
@@ -1232,7 +1258,7 @@ function live_builder(l_pg,l_src)constructor{
 	}
 	static h_build_top_level_script_body=function(l_scr){
 		if(live_compile_groups_compile_group_static_has_statics){
-			var l_fn=variable_struct_get(live_api_func_map,l_scr.h_name);
+			var l_fn=variable_struct_get(live_func_map,l_scr.h_name);
 			if(l_fn!=undefined)l_scr.h_script_id=l_fn.h_raw_func;
 		}
 		var l_prefixStatements=l_scr.h_prefix_statements;
@@ -1294,6 +1320,7 @@ function live_builder(l_pg,l_src)constructor{
 		var l_nextArgc=0;
 		var l_proc=true;
 		var l_nextPrefix=undefined;
+		var l_minArgs=-1;
 		if(self.h_offset>=self.h_length)return self.h_error_at("Expected script arguments",self.h_source.h_get_eof());
 		var l__g=self.h_tokens[self.h_offset];
 		if((l__g[0]==22)){
@@ -1311,6 +1338,7 @@ function live_builder(l_pg,l_src)constructor{
 				if(l__g2[0]==20){
 					if(l__g2[2]==-1){
 						var l_defPos=l__g2[1];
+						if(l_minArgs<0)l_minArgs=l_argIndex;
 						self.h_offset+=1;
 						if(self.h_build_expr(0))return true;
 						var l_ifNode=[live_node_def.if_then,l_defPos,[live_node_def.bin_op,l_defPos,64,[live_node_def.arg_const,l_defPos,l_argIndex],[live_node_def.undefined_hx,l_defPos]],[live_node_def.set_op,l_defPos,-1,[live_node_def.arg_const,l_defPos,l_argIndex],self.h_out_node],undefined];
@@ -1329,13 +1357,15 @@ function live_builder(l_pg,l_src)constructor{
 			} else return self.h_expect("an argument",self.h_tokens[self.h_offset]);
 		}
 		self.h_build_script_args_map=l_nextArgs;
-		self.h_build_script_args_argc=l_nextArgc;
+		self.h_build_script_args_max_args=l_nextArgc;
+		self.h_build_script_args_min_args=(l_minArgs>=0?l_minArgs:l_nextArgc);
 		self.h_build_script_args_prefix=l_nextPrefix;
 		return false;
 	}
 	static h_build_script_args_prefix=undefined; /// @is {array<live_ast_node>}
 	static h_build_script_args_map=undefined; /// @is {live_tools_dictionary<int>}
-	static h_build_script_args_argc=undefined; /// @is {int}
+	static h_build_script_args_max_args=undefined; /// @is {int}
+	static h_build_script_args_min_args=undefined; /// @is {int}
 	static h_build_inherit=function(){
 		if(self.h_offset>=self.h_length)return self.h_error_at("Expected a parent function name",self.h_source.h_get_eof());
 		var l_tk=self.h_tokens[self.h_offset++];
@@ -1367,16 +1397,27 @@ function live_builder(l_pg,l_src)constructor{
 		}
 		if(self.h_offset>=self.h_length){
 			return self.h_error_at("Expected an opening `(` for inheritance call",self.h_source.h_get_eof());
-		} else if(self.h_tokens[self.h_offset][0]==21){
-			self.h_offset+=1;
-		} else return self.h_error("Expected an opening `(` for inheritance call",self.h_tokens[self.h_offset]);
-		if(self.h_build_script_args())return true;
-		return false;
+		} else {
+			var l__g=self.h_tokens[self.h_offset];
+			if(l__g[0]==21){
+				var l_argsPos=l__g[1];
+				var l_par=self.h_tokens[self.h_offset];
+				self.h_offset+=1;
+				self.h_out_node=[live_node_def.ident,l_argsPos,self.h_build_inherit_parent];
+				if(self.h_build_args(l_argsPos,false))return true;
+				var l__g=self.h_out_node;
+				if(l__g[0]==23){
+					self.h_build_inherit_argc=array_length(l__g[3]);
+					return false;
+				} else return self.h_error("Malformed parent constructor call..?",l_par);
+			} else return self.h_expect("an opening `(` for inheritance call",self.h_tokens[self.h_offset]);
+		}
 	}
 	static h_build_inherit_is_global=undefined; /// @is {bool}
 	static h_build_inherit_parent=undefined; /// @is {string}
+	static h_build_inherit_argc=undefined; /// @is {int}
 	static h_build_loop=function(l_first){
-		if(self.h_build_top_level_script(l_first,undefined,0,false,undefined))return true;
+		if(self.h_build_top_level_script(l_first,undefined,0,0,false,undefined))return true;
 		var l_hasFirstFunc=false;
 		while(self.h_offset<self.h_length){
 			var l_tk=self.h_tokens[self.h_offset];
@@ -1385,7 +1426,8 @@ function live_builder(l_pg,l_src)constructor{
 					self.h_offset+=1;
 					var l_nextName=l_tk[2];
 					var l_nextArgs=undefined;
-					var l_nextArgc=0;
+					var l_nextMinArgs=0;
+					var l_nextMaxArgs=0;
 					var l_nextPrefix=undefined;
 					if(!(l_tk[3]||self.h_offset>=self.h_length)){
 						var l__g1=self.h_tokens[self.h_offset];
@@ -1393,12 +1435,13 @@ function live_builder(l_pg,l_src)constructor{
 							self.h_offset+=1;
 							if(self.h_build_script_args())return true;
 							l_nextArgs=self.h_build_script_args_map;
-							l_nextArgc=self.h_build_script_args_argc;
+							l_nextMinArgs=self.h_build_script_args_min_args;
+							l_nextMaxArgs=self.h_build_script_args_max_args;
 							l_nextPrefix=self.h_build_script_args_prefix;
 							self.h_build_script_args_map=undefined;
 						}
 					}
-					if(self.h_build_top_level_script(l_nextName,l_nextArgs,l_nextArgc,false,l_nextPrefix))return true;
+					if(self.h_build_top_level_script(l_nextName,l_nextArgs,l_nextMinArgs,l_nextMaxArgs,false,l_nextPrefix))return true;
 					break;
 				case live_token.keyword:
 					if(l_tk[2]==24){
@@ -1422,7 +1465,7 @@ function live_builder(l_pg,l_src)constructor{
 							if(self.h_build_script_args())return true;
 							var l_nextArgs1=self.h_build_script_args_map;
 							self.h_build_script_args_map=undefined;
-							var l_scr=self.h_add_script(l_nextName1,l_nextArgs1,self.h_build_script_args_argc,true,self.h_build_script_args_prefix);
+							var l_scr=self.h_add_script(l_nextName1,l_nextArgs1,self.h_build_script_args_min_args,self.h_build_script_args_max_args,true,self.h_build_script_args_prefix);
 							if(self.h_offset<self.h_length){
 								l_tk=self.h_tokens[self.h_offset];
 								if((l_tk[0]==7)){
@@ -1431,7 +1474,7 @@ function live_builder(l_pg,l_src)constructor{
 									if(self.h_build_inherit())return true;
 									l_scr.h_parent_name=self.h_build_inherit_parent;
 									l_scr.h_parent_is_global=self.h_build_inherit_is_global;
-									l_scr.h_parent_argc=self.h_build_script_args_argc;
+									l_scr.h_parent_argc=self.h_build_inherit_argc;
 									self.h_build_script_args_map=undefined;
 									if(self.h_offset>=self.h_length){
 										return self.h_error_at("Expected a `constructor` keyword",self.h_source.h_get_eof());
@@ -1460,9 +1503,11 @@ function live_builder(l_pg,l_src)constructor{
 		return false;
 	}
 	static h_program=undefined; /// @is {live_program}
+	self.h_build_inherit_argc=-1;
 	self.h_build_inherit_parent=undefined;
 	self.h_build_inherit_is_global=false;
-	self.h_build_script_args_argc=0;
+	self.h_build_script_args_min_args=0;
+	self.h_build_script_args_max_args=0;
 	self.h_build_script_args_map=undefined;
 	self.h_build_script_args_prefix=[];
 	self.h_current_script_ref=undefined;
@@ -1602,7 +1647,7 @@ function live_std_StringTools_trim(l_s){
 
 if(live_enabled)
 function live_compile_groups_compile_group_literal_proc_lf(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_literal_proc_lf(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_literal_proc_lf(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_instStack=l_scope[6];
 	var l_inst=l_instStack[l_instStack[0]];
@@ -1616,7 +1661,7 @@ function live_compile_groups_compile_group_literal_proc_lf(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_literal_proc_lf1(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_literal_proc_lf1(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_literal_proc_lf1(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_instStack=l_scope[6];
 	var l_inst=l_instStack[l_instStack[0]-1];
@@ -4095,6 +4140,23 @@ function live_action_closure(l_h_d,l_h_tag,l_h_ctx,l_h_fn){
 }
 
 if(live_enabled)
+/// @implements {live_action}
+function mc_live_action_resume_error():mc_live_action()constructor{
+	/// @hint {live_pos} :h_d
+	static __enumParams__=["h_d"];
+	static __enumIndex__=124;
+}
+
+if(live_enabled)
+function live_action_resume_error(l_h_d){
+	// live_action_resume_error(h_d:live_pos)->live_action
+	/// @ignore
+	var l_this=new mc_live_action_resume_error();
+	l_this.h_d=l_h_d;
+	return l_this
+}
+
+if(live_enabled)
 function live_compile_compile_args_get_simple(l_q){
 	// live_compile_compile_args_get_simple(q:live_ast_node)->bool
 	/// @ignore
@@ -4131,7 +4193,7 @@ function live_compile_compile_args_get_simple(l_q){
 
 if(live_enabled)
 function live_compile_compile_args_proc_lf(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_args_proc_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_args_proc_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_arr=self.values;
 	var l_count=self.count;
@@ -4147,7 +4209,7 @@ function live_compile_compile_args_proc_lf(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_args_proc_lf1(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_args_proc_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_args_proc_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_params=self.params;
 	var l_kinds=self.kinds;
@@ -4255,29 +4317,32 @@ function live_api_func_copy(l_to,l_from,l_note){
 	// live_api_func_copy(to:string, from:string, ?note:string)
 	/// @ignore
 	if(false)show_debug_message(argument[2]);
-	var l_f0=variable_struct_get(live_api_func_map,l_from);
-	if(l_f0==undefined)show_error("Can't find "+l_from+" to add an alias for.",true);
-	variable_struct_set(live_api_func_map,l_to,l_f0.h_copy(l_to));
-	var l_tmp=l_note!=undefined&&l_note!="";
+	var l_f0=variable_struct_get(live_func_map,l_from);
+	if(l_f0==undefined){
+		show_error("Can't find "+l_from+" to add an alias for.",true);
+	} else {
+		variable_struct_set(live_func_map,l_to,l_f0.h_copy(l_to));
+		var l_tmp=l_note!=undefined&&l_note!="";
+	}
 }
 
 if(live_enabled)
 function live_api_var_add(l_signature,l_func){
 	// live_api_var_add(signature:string, func:any)
 	/// @ignore
-	var l_v=new live_api_api_var();
+	var l_v=new live_api_var();
 	l_v.h_set(l_signature,l_func);
-	variable_struct_set(live_api_api_var_map,l_v.h_name,l_v);
+	variable_struct_set(live_api_var_map,l_v.h_name,l_v);
 }
 
 if(live_enabled)
 function live_api_remove_var(l_name){
 	// live_api_remove_var(name:string)->bool
 	/// @ignore
-	if(variable_struct_get(live_api_api_var_map,l_name)==undefined){
+	if(variable_struct_get(live_api_var_map,l_name)==undefined){
 		return false;
 	} else {
-		variable_struct_remove(live_api_api_var_map,l_name);
+		variable_struct_remove(live_api_var_map,l_name);
 		return true;
 	}
 }
@@ -4310,68 +4375,10 @@ function live_api_asset_add(l_name,l_index){
 }
 
 if(live_enabled)
-function live_compile_compile_call_func_proc_lf(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_call_func_proc_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+function live_compile_compile_call_func_proc_fast_local(l_actions,l_d,l_out,l_func,l_argCount,l_firstArgVar){
+	// live_compile_compile_call_func_proc_fast_local(actions:live_action_list, d:live_pos, out:bool, func:any, argCount:int, firstArgVar:int)->bool
 	/// @ignore
-	var l_argc=self.argc;
-	var l_i=l_st[0]-l_argc;
-	l_st[@0]=l_i;
-	l_th.h_result=undefined;
-	var l_pr=self.func(l_th,l_scope,l_st,l_i+1,l_argc);
-	if(l_pr!=3){
-		l_scope[@2]+=1;
-		var l_i=l_st[0]+1;
-		if(l_i>=array_length(l_st))l_st[@array_length(l_st)*2]=0;
-		l_st[@l_i]=l_th.h_result;
-		l_st[@0]=l_i;
-	}
-	return l_pr;
-}
-
-if(live_enabled)
-function live_compile_compile_call_func_proc_lf1(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_call_func_proc_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
-	/// @ignore
-	var l_argc=self.argc;
-	var l_i=l_st[0]-l_argc;
-	l_st[@0]=l_i;
-	return self.func(l_th,l_scope,l_st,l_i+1,l_argc);
-}
-
-if(live_enabled)
-function live_compile_compile_call_func_proc(l_actions,l_d,l_fn,l_args1,l_out){
-	// live_compile_compile_call_func_proc(actions:live_action_list, d:live_pos, fn:live_api_func, args:array<live_ast_node>, out:bool)->bool
-	/// @ignore
-	var l_fname=l_fn.h_name;
-	var l_argc=array_length(l_args1);
-	var l_func=l_fn.h_func;
-	var l_funcFlags=l_fn.h_call_type;
-	var l_i;
-	if(l_funcFlags==undefined)l_funcFlags=0;
-	if(l_func==-1)return live_compile_error("Function `"+l_fname+"` is pointing at an invalid script.",l_d);
-	var l_startArg=0;
-	var l_firstArgVar=-1;
-	if(l_funcFlags==0&&l_argc>0&&l_argc<=5){
-		var l__g=l_args1[0];
-		if(l__g[0]==43){
-			l_firstArgVar=variable_struct_get(live_compile_curr_script.h_local_map,l__g[2]);
-			l_startArg++;
-		}
-	}
-	live_compile_compile_args_proc(l_actions,l_args1,l_startArg);
-	if(l_funcFlags==-5){
-		ds_list_add(l_actions,live_action_call_func(l_d,l_func,l_argc,l_fn.h_arg_type_checks,l_fn.h_rest_type_check,l_funcFlags,false));
-		if(l_out)ds_list_add(l_actions,live_action_result(l_d));
-		return false;
-	}
-	if(l_funcFlags==-7){
-		if(l_out){
-			ds_list_add(l_actions,live_vm_v2_action_closure_bind(l_d,"action call",{func:l_func,argc:l_argc},live_compile_compile_call_func_proc_lf));
-			ds_list_add(l_actions,live_action_result(l_d));
-		} else ds_list_add(l_actions,live_vm_v2_action_closure_bind(l_d,"action call",{func:l_func,argc:l_argc},live_compile_compile_call_func_proc_lf1));
-		return false;
-	}
-	if(l_firstArgVar>=0)switch(l_argc){
+	switch(l_argCount){
 		case 1:
 			if(l_out){
 				ds_list_add(l_actions,live_action_call_func_with_local0o(l_d,l_func,l_firstArgVar));
@@ -4412,8 +4419,15 @@ function live_compile_compile_call_func_proc(l_actions,l_d,l_fn,l_args1,l_out){
 				ds_list_add(l_actions,live_action_call_func_with_local4(l_d,l_func,l_firstArgVar));
 				return false;
 			}
+		default:return live_compile_error("Too many arguments ("+string(l_argCount)+") for a fast call!",l_d);
 	}
-	if(l_funcFlags==0&&l_argc<=4)switch(l_argc){
+}
+
+if(live_enabled)
+function live_compile_compile_call_func_proc_fast(l_actions,l_d,l_out,l_func,l_argCount){
+	// live_compile_compile_call_func_proc_fast(actions:live_action_list, d:live_pos, out:bool, func:any, argCount:int)->bool
+	/// @ignore
+	switch(l_argCount){
 		case 0:
 			if(l_out){
 				ds_list_add(l_actions,live_action_call_func0o(l_d,l_func));
@@ -4454,6 +4468,71 @@ function live_compile_compile_call_func_proc(l_actions,l_d,l_fn,l_args1,l_out){
 				ds_list_add(l_actions,live_action_call_func4(l_d,l_func));
 				return false;
 			}
+		default:return live_compile_error("Too many arguments ("+string(l_argCount)+") for a fast call!",l_d);
+	}
+}
+
+if(live_enabled)
+function live_compile_compile_call_func_proc_lf(l_th,l_u,l_scope,l_st){
+	// live_compile_compile_call_func_proc_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
+	/// @ignore
+	var l_argc=self.argc;
+	var l_i=l_st[0]-l_argc;
+	l_st[@0]=l_i;
+	l_th.h_result=undefined;
+	var l_pr=self.func(l_th,l_scope,l_st,l_i+1,l_argc);
+	if(l_pr!=3){
+		l_scope[@2]+=1;
+		var l_i=l_st[0]+1;
+		if(l_i>=array_length(l_st))l_st[@array_length(l_st)*2]=0;
+		l_st[@l_i]=l_th.h_result;
+		l_st[@0]=l_i;
+	}
+	return l_pr;
+}
+
+if(live_enabled)
+function live_compile_compile_call_func_proc_lf1(l_th,l_u,l_scope,l_st){
+	// live_compile_compile_call_func_proc_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
+	/// @ignore
+	var l_argc=self.argc;
+	var l_i=l_st[0]-l_argc;
+	l_st[@0]=l_i;
+	return self.func(l_th,l_scope,l_st,l_i+1,l_argc);
+}
+
+if(live_enabled)
+function live_compile_compile_call_func_proc(l_actions,l_d,l_fn,l_args1,l_out){
+	// live_compile_compile_call_func_proc(actions:live_action_list, d:live_pos, fn:live_func, args:array<live_ast_node>, out:bool)->bool
+	/// @ignore
+	var l_fname=l_fn.h_name;
+	var l_argc=array_length(l_args1);
+	var l_func=l_fn.h_func;
+	var l_funcFlags=l_fn.h_call_type;
+	var l_i,l_firstArgVar;
+	if(l_funcFlags==undefined)l_funcFlags=0;
+	if(l_func==-1)return live_compile_error("Function `"+l_fname+"` is pointing at an invalid script.",l_d);
+	if(l_funcFlags==0&&l_argc<=4){
+		var l_firstArgVar=-1;
+		if(l_argc>0){
+			var l__g=l_args1[0];
+			if(l__g[0]==43)l_firstArgVar=variable_struct_get(live_compile_curr_script.h_local_map,l__g[2]);
+		}
+		live_compile_compile_args_proc(l_actions,l_args1,(l_firstArgVar!=-1?1:0));
+		if(l_firstArgVar!=-1)return live_compile_compile_call_func_proc_fast_local(l_actions,l_d,l_out,l_func,l_argc,l_firstArgVar); else return live_compile_compile_call_func_proc_fast(l_actions,l_d,l_out,l_func,l_argc);
+	}
+	live_compile_compile_args_proc(l_actions,l_args1,0);
+	if(l_funcFlags==-5){
+		ds_list_add(l_actions,live_action_call_func(l_d,l_func,l_argc,l_fn.h_arg_type_checks,l_fn.h_rest_type_check,l_funcFlags,false));
+		if(l_out)ds_list_add(l_actions,live_action_result(l_d));
+		return false;
+	}
+	if(l_funcFlags==-7){
+		if(l_out){
+			ds_list_add(l_actions,live_vm_v2_action_closure_bind(l_d,"action call",{func:l_func,argc:l_argc},live_compile_compile_call_func_proc_lf));
+			ds_list_add(l_actions,live_action_result(l_d));
+		} else ds_list_add(l_actions,live_vm_v2_action_closure_bind(l_d,"action call",{func:l_func,argc:l_argc},live_compile_compile_call_func_proc_lf1));
+		return false;
 	}
 	ds_list_add(l_actions,live_action_call_func(l_d,l_func,l_argc,l_fn.h_arg_type_checks,l_fn.h_rest_type_check,l_funcFlags,l_out));
 	return false;
@@ -4468,7 +4547,7 @@ function live_vm_v2_action_closure_bind(l_d,l_tag,l_ctx,l_handler){
 
 if(live_enabled)
 function live_compile_compile_adjfix_proc_lf(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_adjfix_proc_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_adjfix_proc_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_locals=l_scope[4];
 	var l_tmp=self.ind;
@@ -4483,7 +4562,7 @@ function live_compile_compile_adjfix_proc_lf(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_adjfix_proc_lf1(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_adjfix_proc_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_adjfix_proc_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_locals=l_scope[4];
 	var l_tmp=self.ind;
@@ -4498,7 +4577,7 @@ function live_compile_compile_adjfix_proc_lf1(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_adjfix_proc_lf2(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_adjfix_proc_lf2(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_adjfix_proc_lf2(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_locals=l_scope[4];
 	var l_tmp=self.ind;
@@ -4513,7 +4592,7 @@ function live_compile_compile_adjfix_proc_lf2(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_adjfix_proc_lf3(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_adjfix_proc_lf3(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_adjfix_proc_lf3(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_locals=l_scope[4];
 	var l_tmp=self.ind;
@@ -4621,8 +4700,8 @@ function live_compile_compile_adjfix_proc(l_d,l_x,l_isPrefix,l_inc,l_actions,l_o
 			break;
 		case live_node_def.key_id:
 			if(live_compile_compile_args_proc(l_actions,[l__g[2],l__g[3]]))return true;
-			l_fget=variable_struct_get(live_api_func_map,"variable_struct_get");
-			l_fset=variable_struct_get(live_api_func_map,"variable_struct_set");
+			l_fget=variable_struct_get(live_func_map,"variable_struct_get");
+			l_fset=variable_struct_get(live_func_map,"variable_struct_set");
 			if(l_fget!=undefined&&l_fset!=undefined){
 				ds_list_add(l_actions,live_action_dup2x(l_d));
 				ds_list_add(l_actions,live_action_call_func(l_d,l_fget.h_func,2,l_fget.h_arg_type_checks,l_fget.h_rest_type_check,0,true));
@@ -4634,8 +4713,8 @@ function live_compile_compile_adjfix_proc(l_d,l_x,l_isPrefix,l_inc,l_actions,l_o
 			} else return live_compile_error("Operation not supported - requires variable_struct_get and variable_struct_set functions.",l_d);
 		case live_node_def.ds_list:
 			if(live_compile_compile_args_proc(l_actions,[l__g[2],l__g[3]]))return true;
-			l_fget=variable_struct_get(live_api_func_map,"ds_list_find_value");
-			l_fset=variable_struct_get(live_api_func_map,"ds_list_set");
+			l_fget=variable_struct_get(live_func_map,"ds_list_find_value");
+			l_fset=variable_struct_get(live_func_map,"ds_list_set");
 			if(l_fget!=undefined&&l_fset!=undefined){
 				ds_list_add(l_actions,live_action_dup2x(l_d));
 				ds_list_add(l_actions,live_action_call_func(l_d,l_fget.h_func,2,l_fget.h_arg_type_checks,l_fget.h_rest_type_check,0,true));
@@ -4647,8 +4726,8 @@ function live_compile_compile_adjfix_proc(l_d,l_x,l_isPrefix,l_inc,l_actions,l_o
 			} else return live_compile_error("Operation not supported - requires ds_list_find_value and ds_list_set functions.",l_d);
 		case live_node_def.ds_map:
 			if(live_compile_compile_args_proc(l_actions,[l__g[2],l__g[3]]))return true;
-			l_fget=variable_struct_get(live_api_func_map,"ds_map_find_value");
-			l_fset=variable_struct_get(live_api_func_map,"ds_map_set");
+			l_fget=variable_struct_get(live_func_map,"ds_map_find_value");
+			l_fset=variable_struct_get(live_func_map,"ds_map_set");
 			if(l_fget!=undefined&&l_fset!=undefined){
 				ds_list_add(l_actions,live_action_dup2x(l_d));
 				ds_list_add(l_actions,live_action_call_func(l_d,l_fget.h_func,2,l_fget.h_arg_type_checks,l_fget.h_rest_type_check,0,true));
@@ -4660,8 +4739,8 @@ function live_compile_compile_adjfix_proc(l_d,l_x,l_isPrefix,l_inc,l_actions,l_o
 			} else return live_compile_error("Operation not supported - requires ds_map_find_value and ds_map_set functions.",l_d);
 		case live_node_def.ds_grid:
 			if(live_compile_compile_args_proc(l_actions,[l__g[2],l__g[3],l__g[4]]))return true;
-			l_fget=variable_struct_get(live_api_func_map,"ds_grid_get");
-			l_fset=variable_struct_get(live_api_func_map,"ds_grid_set");
+			l_fget=variable_struct_get(live_func_map,"ds_grid_get");
+			l_fset=variable_struct_get(live_func_map,"ds_grid_set");
 			if(l_fget!=undefined&&l_fset!=undefined){
 				ds_list_add(l_actions,live_action_dup3x(l_d));
 				ds_list_add(l_actions,live_action_call_func(l_d,l_fget.h_func,3,l_fget.h_arg_type_checks,l_fget.h_rest_type_check,0,true));
@@ -4701,7 +4780,7 @@ function live_compile_groups_compile_group_static_no_static_writes(l_d){
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_dot_static_lf(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_dot_static_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_dot_static_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=variable_struct_get(static_get(self.gmlScript),self.name);
 	var l_i=l_st[0]+1;
@@ -4713,7 +4792,7 @@ function live_compile_groups_compile_group_static_proc_dot_static_lf(l_th,l_u,l_
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_dot_static_lf1(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_dot_static_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_dot_static_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=variable_struct_get(static_get(self.gmlScript),self.name);
 	var l_i=l_st[0]+1;
@@ -4725,7 +4804,7 @@ function live_compile_groups_compile_group_static_proc_dot_static_lf1(l_th,l_u,l
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_dot_static_lf2(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_dot_static_lf2(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_dot_static_lf2(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_this1=static_get(self.gmlScript);
 	var l_i=l_st[0];
@@ -4738,7 +4817,7 @@ function live_compile_groups_compile_group_static_proc_dot_static_lf2(l_th,l_u,l
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_dot_static_lf3(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_dot_static_lf3(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_dot_static_lf3(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_this1=static_get(self.gmlScript);
 	var l_i=l_st[0];
@@ -4751,7 +4830,7 @@ function live_compile_groups_compile_group_static_proc_dot_static_lf3(l_th,l_u,l
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_dot_static_lf4(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_dot_static_lf4(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_dot_static_lf4(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_statics=static_get(self.gmlScript);
 	variable_struct_set(l_statics,self.name,self.op(variable_struct_get(l_statics,self.name),live_stack_pop(l_st)));
@@ -4760,7 +4839,7 @@ function live_compile_groups_compile_group_static_proc_dot_static_lf4(l_th,l_u,l
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_dot_static_lf5(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_dot_static_lf5(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_dot_static_lf5(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_statics=static_get(self.gmlScript);
 	variable_struct_set(l_statics,self.name,self.op(variable_struct_get(l_statics,self.name),live_stack_pop(l_st)));
@@ -4798,7 +4877,7 @@ function live_compile_groups_compile_group_static_proc_dot_static(l_q,l_actions,
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_dot_static_adjfix_lf(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_dot_static_adjfix_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_dot_static_adjfix_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_statics=static_get(self.gmlScript);
 	var l_val=variable_struct_get(l_statics,self.name)+self.delta;
@@ -4812,7 +4891,7 @@ function live_compile_groups_compile_group_static_proc_dot_static_adjfix_lf(l_th
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_dot_static_adjfix_lf1(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_dot_static_adjfix_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_dot_static_adjfix_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_statics=static_get(self.gmlScript);
 	var l_val=variable_struct_get(l_statics,self.name);
@@ -4835,7 +4914,7 @@ function live_compile_groups_compile_group_static_proc_dot_static_adjfix(l_actio
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_static_lf(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_static_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_static_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=self.values[self.ind];
 	var l_i=l_st[0]+1;
@@ -4847,7 +4926,7 @@ function live_compile_groups_compile_group_static_proc_static_lf(l_th,l_u,l_scop
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_static_lf1(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_static_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_static_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0];
 	var l_r=l_st[l_i];
@@ -4859,7 +4938,7 @@ function live_compile_groups_compile_group_static_proc_static_lf1(l_th,l_u,l_sco
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_static_lf2(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_static_lf2(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_static_lf2(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=self.values;
 	l_v[@self.ind]=self.op(self.values[self.ind],live_stack_pop(l_st));
@@ -4874,9 +4953,13 @@ function live_compile_groups_compile_group_static_proc_static(l_q,l_actions,l_ou
 	if(!l__this.h_is_constructor&&l__this.h_script_id!=-1)return live_compile_groups_compile_group_static_proc_dot_static(l_q,l_actions,l_out,live_compile_curr_script.h_script_id);
 	var l__g=l_q;
 	switch(l__g[0]){
-		case live_node_def.static_hx:ds_list_add(l_actions,live_vm_v2_action_closure_bind(l__g[1],"static[]",{ind:variable_struct_get(live_compile_curr_script.h_static_map,l__g[2]),values:live_compile_curr_script.h_static_values},live_compile_groups_compile_group_static_proc_static_lf));break;
+		case live_node_def.static_hx:
+			var l_name=l__g[2];
+			ds_list_add(l_actions,live_vm_v2_action_closure_bind(l__g[1],"static[]",{ind:variable_struct_get(live_compile_curr_script.h_static_map,l_name),name:l_name,values:live_compile_curr_script.h_static_values},live_compile_groups_compile_group_static_proc_static_lf));
+			break;
 		case live_node_def.static_set:
 			var l_d=l__g[1];
+			var l_name=l__g[2];
 			var l_val=l__g[3];
 			var l_isInit=l__g[4];
 			if(live_compile_curr_script.h_is_constructor&&!l_isInit)return live_compile_groups_compile_group_static_no_static_writes(l_d);
@@ -4887,13 +4970,19 @@ function live_compile_groups_compile_group_static_proc_static(l_q,l_actions,l_ou
 				}
 			}
 			if(live_compile_node(l_val,l_actions,true))return true;
-			ds_list_add(l_actions,live_vm_v2_action_closure_bind(l_d,"static[] = pop()",{ind:variable_struct_get(live_compile_curr_script.h_static_map,l__g[2]),values:live_compile_curr_script.h_static_values},live_compile_groups_compile_group_static_proc_static_lf1));
+			ds_list_add(l_actions,live_vm_v2_action_closure_bind(l_d,"static[] = pop()",{ind:variable_struct_get(live_compile_curr_script.h_static_map,l_name),name:l_name,values:live_compile_curr_script.h_static_values},live_compile_groups_compile_group_static_proc_static_lf1));
 			break;
 		case live_node_def.static_aop:
 			var l_d=l__g[1];
+			var l_name=l__g[2];
 			if(live_compile_curr_script.h_is_constructor)return live_compile_groups_compile_group_static_no_static_writes(l_d);
 			if(live_compile_node(l__g[4],l_actions,true))return true;
-			ds_list_add(l_actions,live_vm_v2_action_closure_bind(l_d,"static[] op= pop()",{ind:variable_struct_get(live_compile_curr_script.h_static_map,l__g[2]),values:live_compile_curr_script.h_static_values,op:live_op_apply_fns[l__g[3]]},live_compile_groups_compile_group_static_proc_static_lf2));
+			ds_list_add(l_actions,live_vm_v2_action_closure_bind(l_d,"static[] op= pop()",{
+				ind:variable_struct_get(live_compile_curr_script.h_static_map,l_name),
+				name:l_name,
+				values:live_compile_curr_script.h_static_values,
+				op:live_op_apply_fns[l__g[3]]
+			},live_compile_groups_compile_group_static_proc_static_lf2));
 			break;
 		default:return undefined;
 	}
@@ -4902,7 +4991,7 @@ function live_compile_groups_compile_group_static_proc_static(l_q,l_actions,l_ou
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_static_adjfix_lf(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_static_adjfix_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_static_adjfix_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=++self.values[@self.ind];
 	var l_i=l_st[0]+1;
@@ -4914,7 +5003,7 @@ function live_compile_groups_compile_group_static_proc_static_adjfix_lf(l_th,l_u
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_static_adjfix_lf1(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_static_adjfix_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_static_adjfix_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=--self.values[@self.ind];
 	var l_i=l_st[0]+1;
@@ -4926,7 +5015,7 @@ function live_compile_groups_compile_group_static_proc_static_adjfix_lf1(l_th,l_
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_static_adjfix_lf2(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_static_adjfix_lf2(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_static_adjfix_lf2(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=self.values[@self.ind]++;
 	var l_i=l_st[0]+1;
@@ -4938,7 +5027,7 @@ function live_compile_groups_compile_group_static_proc_static_adjfix_lf2(l_th,l_
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_static_adjfix_lf3(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_static_adjfix_lf3(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_static_adjfix_lf3(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=self.values[@self.ind]--;
 	var l_i=l_st[0]+1;
@@ -4988,7 +5077,7 @@ function live_compile_groups_compile_group_static_proc_script_static_adjfix(l_ac
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_dot_static_init_lf(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_dot_static_init_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_dot_static_init_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(variable_struct_names_count(static_get(self.gmlScript))!=0){
 		l_scope[@2]=self.dest;
@@ -4998,7 +5087,7 @@ function live_compile_groups_compile_group_static_proc_dot_static_init_lf(l_th,l
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_dot_static_init_lf1(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_dot_static_init_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_dot_static_init_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_this1=l_scope[6];
 	static_set(l_this1[l_this1[0]],static_get(self.gmlScript));
@@ -5024,7 +5113,7 @@ function live_compile_groups_compile_group_static_proc_dot_static_init(l_actions
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_static_init_lf(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_static_init_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_static_init_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(self.ready[0]){
 		l_scope[@2]=self.dest;
@@ -5037,14 +5126,42 @@ function live_compile_groups_compile_group_static_proc_static_init_lf(l_th,l_u,l
 
 if(live_enabled)
 function live_compile_groups_compile_group_static_proc_static_init_lf1(l_th,l_u,l_scope,l_st){
-	// live_compile_groups_compile_group_static_proc_static_init_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_static_proc_static_init_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_this1=l_scope[6];
 	var l_self1=l_this1[l_this1[0]];
+	var l_scriptStatics=undefined;
+	if(live_experiments_sync_statics){
+		var l_oldNames=variable_struct_get_names(l_self1);
+		if(self.gmlScript!=-1)try{
+			l_scriptStatics=static_get(self.gmlScript);
+			if(!is_array(l_oldNames)){
+				l_oldNames=variable_struct_get(l_scriptStatics,"__live_static_names");
+				if(l_oldNames==undefined)l_oldNames=variable_struct_get_names(l_scriptStatics);
+			}
+		}catch(l__g){
+			
+		}
+		if(is_array(l_oldNames)){
+			var l__g=0;
+			while(l__g<array_length(l_oldNames)){
+				var l_name=l_oldNames[l__g];
+				l__g++;
+				if(l_name!="__live_static_names"&&live_std_gml_internal_ArrayImpl_indexOf(self.names,l_name)==-1){
+					variable_struct_remove(l_self1,l_name);
+					if(l_scriptStatics!=undefined)variable_struct_remove(l_scriptStatics,l_name);
+				}
+			}
+		}
+	}
 	for(var l_i=0,l__g1=array_length(self.names);l_i<l__g1;l_i++){
 		var l_val=self.values[l_i];
 		if(is_method(l_val))l_val=live_method(l_self1,l_val);
 		variable_struct_set(l_self1,self.names[l_i],l_val);
+	}
+	if(live_experiments_sync_statics){
+		variable_struct_set(l_self1,"__live_static_names",self.names);
+		if(l_scriptStatics!=undefined)variable_struct_set(l_scriptStatics,"__live_static_names",self.names);
 	}
 	return 0;
 }
@@ -5054,7 +5171,7 @@ function live_compile_groups_compile_group_static_proc_static_init(l_actions){
 	// live_compile_groups_compile_group_static_proc_static_init(actions:live_action_list)->bool
 	/// @ignore
 	var l_initArr=live_compile_curr_script.h_static_init;
-	if(array_length(l_initArr)==0)return false;
+	if(array_length(l_initArr)==0&&!(live_experiments_sync_statics&&live_compile_curr_script.h_is_constructor))return false;
 	var l__this=live_compile_curr_script;
 	if(!l__this.h_is_constructor&&l__this.h_script_id!=-1)return live_compile_groups_compile_group_static_proc_dot_static_init(l_actions,l_initArr,live_compile_curr_script.h_script_id);
 	ds_list_add(l_actions,undefined);
@@ -5066,7 +5183,7 @@ function live_compile_groups_compile_group_static_proc_static_init(l_actions){
 		if(live_compile_node(l_item,l_actions,false))return true;
 	}
 	ds_list_set(l_actions,l_start,live_vm_v2_action_closure_bind(live_compile_curr_script.h_pos,"if static_ready jump",{ready:live_compile_curr_script.h_static_ready,dest:ds_list_size(l_actions)},live_compile_groups_compile_group_static_proc_static_init_lf));
-	if(live_compile_curr_script.h_is_constructor)ds_list_add(l_actions,live_vm_v2_action_closure_bind(live_compile_curr_script.h_pos,"copy statics",{names:live_compile_curr_script.h_static_names,values:live_compile_curr_script.h_static_values},live_compile_groups_compile_group_static_proc_static_init_lf1));
+	if(live_compile_curr_script.h_is_constructor)ds_list_add(l_actions,live_vm_v2_action_closure_bind(live_compile_curr_script.h_pos,"copy statics",{names:live_compile_curr_script.h_static_names,values:live_compile_curr_script.h_static_values,gmlScript:(live_experiments_sync_statics?asset_get_index(live_compile_curr_script.h_name):-1)},live_compile_groups_compile_group_static_proc_static_init_lf1));
 	return false;
 }
 
@@ -5079,8 +5196,8 @@ function live_compile_groups_compile_group_static_init(){
 }
 
 if(live_enabled)
-function live_api_func()constructor{
-	// live_api_func()
+function live_func()constructor{
+	// live_func()
 	/// @ignore
 	static h_name=undefined; /// @is {string}
 	static h_signature=undefined; /// @is {string}
@@ -5095,7 +5212,7 @@ function live_api_func()constructor{
 	static h_arg_type_checks=undefined; /// @is {array<live_type_check>}
 	static h_rest_type_check=undefined; /// @is {live_type_check}
 	static h_copy=function(l_newName){
-		var l_f=new live_api_func();
+		var l_f=new live_func();
 		var l_sig=self.h_signature;
 		var l_pos=live_std_string_pos_ext_haxe(l_sig,self.h_name);
 		l_sig=live_std_string_substring(l_sig,0,l_pos)+l_newName+live_std_string_substring(l_sig,l_pos+string_length(self.h_name));
@@ -5124,6 +5241,27 @@ function live_api_func()constructor{
 		self.h_max_args=81;
 		self.h_arg_type_checks=[];
 		self.h_rest_type_check=live_type_check_any;
+	}
+	static h_set_func=function(l_func){
+		var l_rawFunc;
+		if(is_method(l_func)){
+			l_rawFunc=method_get_index(l_func);
+			var l__self=method_get_self(l_func);
+			if(l__self!=undefined){
+				if(instanceof(l__self)=="instance"||is_numeric(l__self)){
+					l_func=method(undefined,l_func);
+				} else switch(self.h_call_type){
+					case 1:case 2:case 3:show_error("self/other functions cannot have struct bindings in "+self.h_signature,true);break;
+				}
+			}
+		} else {
+			l_rawFunc=l_func;
+			l_func=method(undefined,l_func);
+			self.h_is_script=l_func>=100000;
+		}
+		if(!live_std_haxe_boot_isJS)ds_map_set(live_api_func_name,l_rawFunc,self.h_name);
+		self.h_raw_func=l_rawFunc;
+		self.h_func=l_func;
 	}
 	static h_set=function(l_sig,l_func){
 		self.h_signature=l_sig;
@@ -5197,27 +5335,8 @@ function live_api_func()constructor{
 				default:show_error("Unknown meta ${"+live_std_string_substring(l_sig,l_start,l_pos)+"} in "+l_sig,true);
 			}
 		}
-		var l_name=live_api_tools_parse_name(l_sig,l_pos);
-		var l_rawFunc;
-		if(is_method(l_func)){
-			l_rawFunc=method_get_index(l_func);
-			var l__self=method_get_self(l_func);
-			if(l__self!=undefined){
-				if(instanceof(l__self)=="instance"||is_numeric(l__self)){
-					l_func=method(undefined,l_func);
-				} else switch(l_inst){
-					case 1:case 2:case 3:show_error("self/other functions cannot have struct bindings in "+l_sig,true);break;
-				}
-			}
-		} else {
-			l_rawFunc=l_func;
-			l_func=method(undefined,l_func);
-			if(l_func>=100000)self.h_is_script=true;
-		}
-		if(!live_std_haxe_boot_isJS)ds_map_set(live_api_func_name,l_rawFunc,l_name);
-		self.h_raw_func=l_rawFunc;
-		self.h_name=l_name;
-		self.h_func=l_func;
+		self.h_name=live_api_tools_parse_name(l_sig,l_pos);
+		self.h_set_func(l_func);
 		self.h_call_type=l_inst;
 		self.h_is_const=live_std_string_pos_ext_haxe(l_flags,"#")>=0;
 		self.h_arg_count=l_argCount;
@@ -5227,30 +5346,44 @@ function live_api_func()constructor{
 		self.h_rest_type_check=l_restCheck;
 	}
 	self.h_is_script=false;
-	static __class__=mt_live_api_func;
+	static __class__=mt_live_func;
 }
 
 if(live_enabled)
-function live_api_func_add(l_signature,l_func){
-	// live_api_func_add(signature:string, func:any)
+function live_func_add(l_signature,l_func){
+	// live_func_add(signature:string, func:any)
 	/// @ignore
-	var l_f=new live_api_func();
+	var l_f=new live_func();
 	l_f.h_set(l_signature,l_func);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
+	var l_f0=variable_struct_get(live_func_map,l_f.h_name);
+	if(l_f0!=undefined){
+		var l_msg="Function redefinition from ";
+		var l_fi=l_f0;
+		l_msg+="`"+l_fi.h_signature+"` => ";
+		l_msg+=string(l_fi.h_func);
+		l_msg+=" to ";
+		var l_fi=l_f;
+		l_msg+="`"+l_fi.h_signature+"` => ";
+		l_msg+=string(l_fi.h_func);
+		show_debug_message(l_msg);
+		var l_i=ds_list_find_index(live_api_list_list,l_f0.h_signature);
+		if(l_i>=0)ds_list_set(live_api_list_list,l_i,l_f.h_signature);
+	}
+	variable_struct_set(live_func_map,l_f.h_name,l_f);
 }
 
 if(live_enabled)
-function live_api_func_remove(l_name){
-	// live_api_func_remove(name:string)->bool
+function live_func_remove(l_name){
+	// live_func_remove(name:string)->bool
 	/// @ignore
-	if(variable_struct_get(live_api_func_map,l_name)==undefined)return false;
-	variable_struct_remove(live_api_func_map,l_name);
+	if(variable_struct_get(live_func_map,l_name)==undefined)return false;
+	variable_struct_remove(live_func_map,l_name);
 	return true;
 }
 
 if(live_enabled)
 function live_compile_compile_bin_op_proc_lf(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_bin_op_proc_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_bin_op_proc_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=live_op_apply_fns[self.op](l_scope[4][self.ind1],l_scope[4][self.ind2]);
 	var l_i=l_st[0]+1;
@@ -5262,7 +5395,7 @@ function live_compile_compile_bin_op_proc_lf(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_bin_op_proc_lf1(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_bin_op_proc_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_bin_op_proc_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=live_op_apply_fns[self.op](l_scope[4][self.ind],self.val);
 	var l_i=l_st[0]+1;
@@ -5274,7 +5407,7 @@ function live_compile_compile_bin_op_proc_lf1(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_bin_op_proc_lf2(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_bin_op_proc_lf2(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_bin_op_proc_lf2(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	l_st[@l_z]=live_op_apply_fns[self.op](l_scope[4][self.ind],l_st[l_z]);
@@ -5283,7 +5416,7 @@ function live_compile_compile_bin_op_proc_lf2(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_bin_op_proc_lf3(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_bin_op_proc_lf3(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_bin_op_proc_lf3(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=live_op_apply_fns[self.op](self.val,l_scope[4][self.ind]);
 	var l_i=l_st[0]+1;
@@ -5295,7 +5428,7 @@ function live_compile_compile_bin_op_proc_lf3(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_bin_op_proc_lf4(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_bin_op_proc_lf4(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_bin_op_proc_lf4(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	l_st[@l_z]=live_op_apply_fns[self.op](l_st[l_z],l_scope[4][self.ind]);
@@ -5304,7 +5437,7 @@ function live_compile_compile_bin_op_proc_lf4(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_bin_op_proc_lf5(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_bin_op_proc_lf5(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_bin_op_proc_lf5(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	l_st[@l_z]=live_op_apply_fns[self.op](self.val,l_st[l_z]);
@@ -5313,7 +5446,7 @@ function live_compile_compile_bin_op_proc_lf5(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_bin_op_proc_lf6(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_bin_op_proc_lf6(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_bin_op_proc_lf6(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	l_st[@l_z]=live_op_apply_fns[self.op](l_st[l_z],self.val);
@@ -5879,7 +6012,7 @@ function live_op_get_name(l_this1){
 
 if(live_enabled)
 function live_compile_compile_delete_proc_lf(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_delete_proc_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_delete_proc_lf(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	delete l_scope[4][self.varind];
 	return 0;
@@ -5887,7 +6020,7 @@ function live_compile_compile_delete_proc_lf(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_delete_proc_lf1(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_delete_proc_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_delete_proc_lf1(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_global = global; delete l_global[$ self.varname];
 	return 0;
@@ -5895,7 +6028,7 @@ function live_compile_compile_delete_proc_lf1(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_delete_proc_lf2(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_delete_proc_lf2(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_delete_proc_lf2(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_this1=l_scope[6];
 	variable_struct_remove(l_this1[l_this1[0]],self.varname);
@@ -5904,7 +6037,7 @@ function live_compile_compile_delete_proc_lf2(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_delete_proc_lf3(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_delete_proc_lf3(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_delete_proc_lf3(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0];
 	var l_r=l_st[l_i];
@@ -5916,7 +6049,7 @@ function live_compile_compile_delete_proc_lf3(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_delete_proc_lf4(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_delete_proc_lf4(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_delete_proc_lf4(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -5928,7 +6061,7 @@ function live_compile_compile_delete_proc_lf4(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_delete_proc_lf5(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_delete_proc_lf5(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_delete_proc_lf5(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -5940,7 +6073,7 @@ function live_compile_compile_delete_proc_lf5(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_delete_proc_lf6(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_delete_proc_lf6(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_delete_proc_lf6(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -5952,7 +6085,7 @@ function live_compile_compile_delete_proc_lf6(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_delete_proc_lf7(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_delete_proc_lf7(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_delete_proc_lf7(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-2;
 	l_st[@0]=(l_z-1);
@@ -5965,7 +6098,7 @@ function live_compile_compile_delete_proc_lf7(l_th,l_u,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_compile_delete_proc_lf8(l_th,l_u,l_scope,l_st){
-	// live_compile_compile_delete_proc_lf8(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_compile_delete_proc_lf8(th:live_thread, u:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -6109,6 +6242,7 @@ function live_node_tools_is_statement(l_q){
 		case live_node_def.var_decl:return true;
 		case live_node_def.prefix:return true;
 		case live_node_def.postfix:return true;
+		case live_node_def.construct:return true;
 		case live_node_def.block:return true;
 		case live_node_def.if_then:return true;
 		case live_node_def.switch_hx:return true;
@@ -6643,8 +6777,7 @@ function live_thread(l_program,l_actions,l_args1,l_locals,l_self1,l_other1,l_off
 	static h_result=undefined; /// @is {any}
 	static h_status=undefined; /// @is {live_thread_status}
 	static h_callback=undefined; /// @is {function<live_thread;void>}
-	static h_scope=undefined; /// @is {live_scope}
-	static h_wait_time=undefined; /// @is {number}
+	static h_scope=undefined; /// @is {live_thread_scope}
 	static h_time_tag=undefined; /// @is {live_vm_thread_time_tag}
 	static h_error_text=undefined; /// @is {string}
 	static h_error_pos=undefined; /// @is {live_pos}
@@ -6724,7 +6857,6 @@ function live_thread(l_program,l_actions,l_args1,l_locals,l_self1,l_other1,l_off
 		var l__callback;
 		self.h_status=1;
 		while(true){
-			var l_proc;
 			var l_act=undefined;
 			for(var l_loop=true,l_pos=l_scope[2];l_pos<l_len&&l_loop;l_pos=l_scope[2]){
 				if(l_allowExceptions){
@@ -6762,7 +6894,7 @@ function live_thread(l_program,l_actions,l_args1,l_locals,l_self1,l_other1,l_off
 				}
 			}
 			if(self.h_status==4){
-				l_proc=false;
+				var l_proc=false;
 				while(l_scope!=undefined){
 					if(l_scope[8]!=undefined){
 						l_scope[@2]=l_scope[8].h_value;
@@ -6830,7 +6962,7 @@ function live_thread(l_program,l_actions,l_args1,l_locals,l_self1,l_other1,l_off
 	if(l_other1==undefined)l_other1=live_custom_other;
 	if(l_self1==undefined)l_self1=live_custom_self;
 	if(l_other1==undefined)l_other1=live_custom_other;
-	self.h_scope=live_scope_create(l_actions,l_offset,l_args1,l_locals,l_self1,l_other1,undefined,l_program);
+	self.h_scope=live_thread_scope_create(l_actions,l_offset,l_args1,l_locals,l_self1,l_other1,undefined,l_program);
 	//
 }
 
@@ -6850,60 +6982,60 @@ function live_compile_groups_compile_group_ds_proc(l_q,l_actions,l_out){
 	var l__g=l_q;
 	switch(l__g[0]){
 		case live_node_def.ds_list:
-			l_fn=variable_struct_get(live_api_func_map,"ds_list_find_value");
+			l_fn=variable_struct_get(live_func_map,"ds_list_find_value");
 			if(l_fn!=undefined)return live_compile_compile_call_func_proc(l_actions,l__g[1],l_fn,[l__g[2],l__g[3]],l_out); else return live_compile_error("Accessor not supported",l__g[1]);
 		case live_node_def.ds_list_set_hx:
-			l_fn=variable_struct_get(live_api_func_map,"ds_list_set");
+			l_fn=variable_struct_get(live_func_map,"ds_list_set");
 			if(l_fn!=undefined)return live_compile_compile_call_func_proc(l_actions,l__g[1],l_fn,[l__g[2],l__g[3],l__g[4]],l_out); else return live_compile_error("Accessor not supported",l__g[1]);
 		case live_node_def.ds_list_aop:
 			var l_args1=[l__g[2],l__g[3],l__g[5]];
-			l_fn=variable_struct_get(live_api_func_map,"ds_list_find_value");
-			l_fn2=variable_struct_get(live_api_func_map,"ds_list_set");
+			l_fn=variable_struct_get(live_func_map,"ds_list_find_value");
+			l_fn2=variable_struct_get(live_func_map,"ds_list_set");
 			if(l_fn!=undefined&&l_fn2!=undefined){
 				live_compile_compile_args_proc(l_actions,l_args1);
 				ds_list_add(l_actions,live_action_ds_aop(l__g[1],l__g[4],array_length(l_args1),l_fn.h_func,l_fn2.h_func,l_out));
 				return false;
 			} else return live_compile_error("Accessor not supported",l__g[1]);
 		case live_node_def.ds_map:
-			l_fn=variable_struct_get(live_api_func_map,"ds_map_find_value");
+			l_fn=variable_struct_get(live_func_map,"ds_map_find_value");
 			if(l_fn!=undefined)return live_compile_compile_call_func_proc(l_actions,l__g[1],l_fn,[l__g[2],l__g[3]],l_out); else return live_compile_error("Accessor not supported",l__g[1]);
 		case live_node_def.ds_map_set_hx:
-			l_fn=variable_struct_get(live_api_func_map,"ds_map_set");
+			l_fn=variable_struct_get(live_func_map,"ds_map_set");
 			if(l_fn!=undefined)return live_compile_compile_call_func_proc(l_actions,l__g[1],l_fn,[l__g[2],l__g[3],l__g[4]],l_out); else return live_compile_error("Accessor not supported",l__g[1]);
 		case live_node_def.ds_map_aop:
 			var l_args1=[l__g[2],l__g[3],l__g[5]];
-			l_fn=variable_struct_get(live_api_func_map,"ds_map_find_value");
-			l_fn2=variable_struct_get(live_api_func_map,"ds_map_set");
+			l_fn=variable_struct_get(live_func_map,"ds_map_find_value");
+			l_fn2=variable_struct_get(live_func_map,"ds_map_set");
 			if(l_fn!=undefined&&l_fn2!=undefined){
 				live_compile_compile_args_proc(l_actions,l_args1);
 				ds_list_add(l_actions,live_action_ds_aop(l__g[1],l__g[4],array_length(l_args1),l_fn.h_func,l_fn2.h_func,l_out));
 				return false;
 			} else return live_compile_error("Accessor not supported",l__g[1]);
 		case live_node_def.key_id:
-			l_fn=variable_struct_get(live_api_func_map,"variable_struct_get");
+			l_fn=variable_struct_get(live_func_map,"variable_struct_get");
 			if(l_fn!=undefined)return live_compile_compile_call_func_proc(l_actions,l__g[1],l_fn,[l__g[2],l__g[3]],l_out); else return live_compile_error("Accessor not supported",l__g[1]);
 		case live_node_def.key_id_set:
-			l_fn=variable_struct_get(live_api_func_map,"variable_struct_set");
+			l_fn=variable_struct_get(live_func_map,"variable_struct_set");
 			if(l_fn!=undefined)return live_compile_compile_call_func_proc(l_actions,l__g[1],l_fn,[l__g[2],l__g[3],l__g[4]],l_out); else return live_compile_error("Accessor not supported",l__g[1]);
 		case live_node_def.key_id_aop:
 			var l_args1=[l__g[2],l__g[3],l__g[5]];
-			l_fn=variable_struct_get(live_api_func_map,"variable_struct_get");
-			l_fn2=variable_struct_get(live_api_func_map,"variable_struct_set");
+			l_fn=variable_struct_get(live_func_map,"variable_struct_get");
+			l_fn2=variable_struct_get(live_func_map,"variable_struct_set");
 			if(l_fn!=undefined&&l_fn2!=undefined){
 				live_compile_compile_args_proc(l_actions,l_args1);
 				ds_list_add(l_actions,live_action_ds_aop(l__g[1],l__g[4],array_length(l_args1),l_fn.h_func,l_fn2.h_func,l_out));
 				return false;
 			} else return live_compile_error("Accessor not supported",l__g[1]);
 		case live_node_def.ds_grid:
-			l_fn=variable_struct_get(live_api_func_map,"ds_grid_get");
+			l_fn=variable_struct_get(live_func_map,"ds_grid_get");
 			if(l_fn!=undefined)return live_compile_compile_call_func_proc(l_actions,l__g[1],l_fn,[l__g[2],l__g[3],l__g[4]],l_out); else return live_compile_error("Accessor not supported",l__g[1]);
 		case live_node_def.ds_grid_set_hx:
-			l_fn=variable_struct_get(live_api_func_map,"ds_grid_set");
+			l_fn=variable_struct_get(live_func_map,"ds_grid_set");
 			if(l_fn!=undefined)return live_compile_compile_call_func_proc(l_actions,l__g[1],l_fn,[l__g[2],l__g[3],l__g[4],l__g[5]],l_out); else return live_compile_error("Accessor not supported",l__g[1]);
 		case live_node_def.ds_grid_aop:
 			var l_args1=[l__g[2],l__g[3],l__g[4],l__g[6]];
-			l_fn=variable_struct_get(live_api_func_map,"ds_grid_get");
-			l_fn2=variable_struct_get(live_api_func_map,"ds_grid_set");
+			l_fn=variable_struct_get(live_func_map,"ds_grid_get");
+			l_fn2=variable_struct_get(live_func_map,"ds_grid_set");
 			if(l_fn!=undefined&&l_fn2!=undefined){
 				live_compile_compile_args_proc(l_actions,l_args1);
 				ds_list_add(l_actions,live_action_ds_aop(l__g[1],l__g[5],array_length(l_args1),l_fn.h_func,l_fn2.h_func,l_out));
@@ -6922,7 +7054,7 @@ function live_compile_groups_compile_group_ds_init(){
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	l_st[@l_z]=l_scope[4][self.ind][(l_st[l_z]|0)];
@@ -6931,7 +7063,7 @@ function live_compile_groups_compile_group_array_proc_lf(l_th,l_v,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf1(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf1(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf1(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	var l_this1=l_scope[6];
@@ -6941,7 +7073,7 @@ function live_compile_groups_compile_group_array_proc_lf1(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf2(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf2(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf2(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	var l_this1=l_scope[6];
@@ -6951,7 +7083,7 @@ function live_compile_groups_compile_group_array_proc_lf2(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf3(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf3(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf3(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	l_st[@l_z]=l_scope[4][self.ind][(l_st[l_z]|0)];
@@ -6960,7 +7092,7 @@ function live_compile_groups_compile_group_array_proc_lf3(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf4(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf4(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf4(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	var l_this1=l_scope[6];
@@ -6970,7 +7102,7 @@ function live_compile_groups_compile_group_array_proc_lf4(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf5(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf5(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf5(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	var l_this1=l_scope[6];
@@ -6980,7 +7112,7 @@ function live_compile_groups_compile_group_array_proc_lf5(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf6(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf6(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf6(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -6992,7 +7124,7 @@ function live_compile_groups_compile_group_array_proc_lf6(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf7(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf7(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf7(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -7006,7 +7138,7 @@ function live_compile_groups_compile_group_array_proc_lf7(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf8(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf8(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf8(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -7020,7 +7152,7 @@ function live_compile_groups_compile_group_array_proc_lf8(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf9(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf9(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf9(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -7032,7 +7164,7 @@ function live_compile_groups_compile_group_array_proc_lf9(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf10(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf10(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf10(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -7046,7 +7178,7 @@ function live_compile_groups_compile_group_array_proc_lf10(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf11(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf11(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf11(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -7060,7 +7192,7 @@ function live_compile_groups_compile_group_array_proc_lf11(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf12(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf12(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf12(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -7074,7 +7206,7 @@ function live_compile_groups_compile_group_array_proc_lf12(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf13(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf13(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf13(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -7089,7 +7221,7 @@ function live_compile_groups_compile_group_array_proc_lf13(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf14(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf14(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf14(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -7104,7 +7236,7 @@ function live_compile_groups_compile_group_array_proc_lf14(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf15(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf15(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf15(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -7118,7 +7250,7 @@ function live_compile_groups_compile_group_array_proc_lf15(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf16(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf16(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf16(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -7133,7 +7265,7 @@ function live_compile_groups_compile_group_array_proc_lf16(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_array_proc_lf17(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_array_proc_lf17(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_array_proc_lf17(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -7376,7 +7508,7 @@ function live_compile_groups_compile_group_array_init(){
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]=self.val;
 	return 0;
@@ -7384,7 +7516,7 @@ function live_compile_groups_compile_group_local_proc_lf(l_th,l_v,l_scope,l_st){
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf1(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf1(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf1(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]=self.val;
 	return 0;
@@ -7392,7 +7524,7 @@ function live_compile_groups_compile_group_local_proc_lf1(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf2(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf2(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf2(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]/=self.num;
 	return 0;
@@ -7400,7 +7532,7 @@ function live_compile_groups_compile_group_local_proc_lf2(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf3(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf3(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf3(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_this1=l_scope[4];
 	l_this1[@self.ind]=(l_scope[4][self.ind] div self.num);
@@ -7409,7 +7541,7 @@ function live_compile_groups_compile_group_local_proc_lf3(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf4(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf4(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf4(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]-=self.num;
 	return 0;
@@ -7417,7 +7549,7 @@ function live_compile_groups_compile_group_local_proc_lf4(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf5(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf5(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf5(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]=(l_scope[4][self.ind]<<self.num);
 	return 0;
@@ -7425,7 +7557,7 @@ function live_compile_groups_compile_group_local_proc_lf5(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf6(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf6(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf6(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]=(l_scope[4][self.ind]>>self.num);
 	return 0;
@@ -7433,7 +7565,7 @@ function live_compile_groups_compile_group_local_proc_lf6(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf7(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf7(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf7(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]|=self.num;
 	return 0;
@@ -7441,7 +7573,7 @@ function live_compile_groups_compile_group_local_proc_lf7(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf8(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf8(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf8(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]&=self.num;
 	return 0;
@@ -7449,7 +7581,7 @@ function live_compile_groups_compile_group_local_proc_lf8(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf9(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf9(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf9(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]^=self.num;
 	return 0;
@@ -7457,7 +7589,7 @@ function live_compile_groups_compile_group_local_proc_lf9(l_th,l_v,l_scope,l_st)
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf10(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf10(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf10(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]=l_scope[4][self.ind]==self.num;
 	return 0;
@@ -7465,7 +7597,7 @@ function live_compile_groups_compile_group_local_proc_lf10(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf11(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf11(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf11(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]=l_scope[4][self.ind]!=self.num;
 	return 0;
@@ -7473,7 +7605,7 @@ function live_compile_groups_compile_group_local_proc_lf11(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf12(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf12(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf12(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]=l_scope[4][self.ind]<=self.num;
 	return 0;
@@ -7481,7 +7613,7 @@ function live_compile_groups_compile_group_local_proc_lf12(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf13(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf13(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf13(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]=l_scope[4][self.ind]>self.num;
 	return 0;
@@ -7489,7 +7621,7 @@ function live_compile_groups_compile_group_local_proc_lf13(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf14(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf14(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf14(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]=l_scope[4][self.ind]>=self.num;
 	return 0;
@@ -7497,7 +7629,7 @@ function live_compile_groups_compile_group_local_proc_lf14(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf15(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf15(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf15(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]=l_scope[4][self.ind]<self.num;
 	return 0;
@@ -7505,7 +7637,7 @@ function live_compile_groups_compile_group_local_proc_lf15(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf16(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf16(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf16(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]+=self.num;
 	return 0;
@@ -7513,7 +7645,7 @@ function live_compile_groups_compile_group_local_proc_lf16(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf17(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf17(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf17(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]/=self.num;
 	return 0;
@@ -7521,7 +7653,7 @@ function live_compile_groups_compile_group_local_proc_lf17(l_th,l_v,l_scope,l_st
 
 if(live_enabled)
 function live_compile_groups_compile_group_local_proc_lf18(l_th,l_v,l_scope,l_st){
-	// live_compile_groups_compile_group_local_proc_lf18(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_compile_groups_compile_group_local_proc_lf18(th:live_thread, v:live_vm_v2_action_closure<any>, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[4][@self.ind]*=self.num;
 	return 0;
@@ -7775,6 +7907,88 @@ function live_stack_discard_multi(l_this1,l_n){
 }
 
 if(live_enabled)
+function live_compile_groups_compile_group_field_proc_field(l_d,l_obj,l_fieldName,l_actions,l_out){
+	// live_compile_groups_compile_group_field_proc_field(d:live_ast_node_data, obj:live_ast_node, fieldName:string, actions:live_action_list, out:bool)->bool
+	/// @ignore
+	var l_fastGetter=live_compile_curr_program.h_get_fast_getter(l_fieldName);
+	var l__g=l_obj;
+	switch(l__g[0]){
+		case live_node_def.self_hx:if(l_fastGetter!=undefined)ds_list_add(l_actions,live_action_fast_self_field(l_d,l_fastGetter)); else ds_list_add(l_actions,live_action_self_field(l_d,l_fieldName));break;
+		case live_node_def.local_hx:
+			var l_i=variable_struct_get(live_compile_curr_script.h_local_map,l__g[2]);
+			if(l_fastGetter!=undefined)ds_list_add(l_actions,live_action_fast_local_field(l_d,l_i,l_fastGetter)); else ds_list_add(l_actions,live_action_local_field(l_d,l_i,l_fieldName));
+			break;
+		default:
+			if(live_compile_node(l_obj,l_actions,true))return true;
+			if(l_fastGetter!=undefined)ds_list_add(l_actions,live_action_call_func1o(l_d,l_fastGetter)); else ds_list_add(l_actions,live_action_field(l_d,l_fieldName));
+	}
+	return false;
+}
+
+if(live_enabled)
+function live_compile_groups_compile_group_field_proc(l_q,l_actions,l_out){
+	// live_compile_groups_compile_group_field_proc(q:live_ast_node, actions:live_action_list, out:bool)->bool
+	/// @ignore
+	var l__g=l_q;
+	switch(l__g[0]){
+		case live_node_def.field:return live_compile_groups_compile_group_field_proc_field(l__g[1],l__g[2],l__g[3],l_actions,l_out);
+		case live_node_def.field_set:
+			var l_x=l__g[2];
+			var l_s=l__g[3];
+			var l_fastSetter=live_compile_curr_program.h_get_fast_setter(l_s);
+			var l__g1=l_x;
+			switch(l__g1[0]){
+				case live_node_def.self_hx:
+					if(live_compile_node(l__g[4],l_actions,true))return true;
+					if(l_fastSetter!=undefined)ds_list_add(l_actions,live_action_fast_self_field_set(l__g[1],l_fastSetter)); else ds_list_add(l_actions,live_action_self_field_set(l__g[1],l_s));
+					break;
+				case live_node_def.local_hx:
+					var l_i=variable_struct_get(live_compile_curr_script.h_local_map,l__g1[2]);
+					if(live_compile_node(l__g[4],l_actions,true))return true;
+					if(l_fastSetter!=undefined)ds_list_add(l_actions,live_action_fast_local_field_set(l__g[1],l_i,l_fastSetter)); else ds_list_add(l_actions,live_action_local_field_set(l__g[1],l_i,l_s));
+					break;
+				default:
+					if(live_compile_compile_args_proc(l_actions,[l_x,l__g[4]]))return true;
+					if(l_fastSetter!=undefined)ds_list_add(l_actions,live_action_call_func2(l__g[1],l_fastSetter)); else ds_list_add(l_actions,live_action_field_set(l__g[1],l_s));
+			}
+			break;
+		case live_node_def.field_aop:
+			var l_d=l__g[1];
+			var l_x=l__g[2];
+			var l_s=l__g[3];
+			var l_o=l__g[4];
+			var l_v=l__g[5];
+			var l_fastGetter=live_compile_curr_program.h_get_fast_getter(l_s);
+			var l_fastSetter=live_compile_curr_program.h_get_fast_setter_after_getter(l_s);
+			var l__g=l_x;
+			switch(l__g[0]){
+				case live_node_def.self_hx:
+					if(live_compile_node(l_v,l_actions,true))return true;
+					if(l_fastGetter!=undefined&&l_fastSetter!=undefined)ds_list_add(l_actions,live_action_fast_self_field_aop(l_d,l_o,l_fastGetter,l_fastSetter)); else ds_list_add(l_actions,live_action_self_field_aop(l_d,l_o,l_s));
+					break;
+				case live_node_def.local_hx:
+					var l_i=variable_struct_get(live_compile_curr_script.h_local_map,l__g[2]);
+					if(live_compile_node(l_v,l_actions,true))return true;
+					if(l_fastGetter!=undefined&&l_fastSetter!=undefined)ds_list_add(l_actions,live_action_fast_local_field_aop(l_d,l_i,l_o,l_fastGetter,l_fastSetter)); else ds_list_add(l_actions,live_action_local_field_aop(l_d,l_i,l_o,l_s));
+					break;
+				default:
+					if(live_compile_compile_args_proc(l_actions,[l_x,l_v]))return true;
+					if(l_fastGetter!=undefined&&l_fastSetter!=undefined)ds_list_add(l_actions,live_action_fast_field_aop(l_d,l_o,l_fastGetter,l_fastSetter)); else ds_list_add(l_actions,live_action_field_aop(l_d,l_o,l_s));
+			}
+			break;
+		default:return undefined;
+	}
+	return false;
+}
+
+if(live_enabled)
+function live_compile_groups_compile_group_field_init(){
+	// live_compile_groups_compile_group_field_init()
+	/// @ignore
+	live_compile_set_handlers(live_compile_groups_compile_group_field_proc,["field","field_set","field_aop"]);
+}
+
+if(live_enabled)
 function live_compile_error(l_text,l_pos){
 	// live_compile_error(text:string, pos:live_pos)->bool
 	/// @ignore
@@ -7836,6 +8050,7 @@ function live_compile_init(){
 	live_compile_groups_compile_group_array_init();
 	live_compile_groups_compile_group_local_init();
 	live_compile_groups_compile_group_static_init();
+	live_compile_groups_compile_group_field_init();
 	return undefined;
 }
 
@@ -7884,63 +8099,6 @@ function live_compile_node(l_q,l_actions,l_out){
 		case live_node_def.global_aop:
 			if(live_compile_node(l__g[4],l_actions,true))return true;
 			ds_list_add(l_actions,live_action_global_aop(l__g[1],l__g[3],l__g[2]));
-			break;
-		case live_node_def.field:
-			var l_x1=l__g[2];
-			var l_s=l__g[3];
-			var l_fastGetter=live_compile_curr_program.h_get_fast_getter(l_s);
-			var l__g1=l_x1;
-			switch(l__g1[0]){
-				case live_node_def.self_hx:if(l_fastGetter!=undefined)ds_list_add(l_actions,live_action_fast_self_field(l__g[1],l_fastGetter)); else ds_list_add(l_actions,live_action_self_field(l__g[1],l_s));break;
-				case live_node_def.local_hx:
-					var l_i1=variable_struct_get(live_compile_curr_script.h_local_map,l__g1[2]);
-					if(l_fastGetter!=undefined)ds_list_add(l_actions,live_action_fast_local_field(l__g[1],l_i1,l_fastGetter)); else ds_list_add(l_actions,live_action_local_field(l__g[1],l_i1,l_s));
-					break;
-				default:
-					if(live_compile_node(l_x1,l_actions,true))return true;
-					if(l_fastGetter!=undefined)ds_list_add(l_actions,live_action_call_func1o(l__g[1],l_fastGetter)); else ds_list_add(l_actions,live_action_field(l__g[1],l_s));
-			}
-			break;
-		case live_node_def.field_set:
-			var l_x1=l__g[2];
-			var l_s=l__g[3];
-			var l_fastSetter=live_compile_curr_program.h_get_fast_setter(l_s);
-			var l__g1=l_x1;
-			switch(l__g1[0]){
-				case live_node_def.self_hx:
-					if(live_compile_node(l__g[4],l_actions,true))return true;
-					if(l_fastSetter!=undefined)ds_list_add(l_actions,live_action_fast_self_field_set(l__g[1],l_fastSetter)); else ds_list_add(l_actions,live_action_self_field_set(l__g[1],l_s));
-					break;
-				case live_node_def.local_hx:
-					var l_i1=variable_struct_get(live_compile_curr_script.h_local_map,l__g1[2]);
-					if(live_compile_node(l__g[4],l_actions,true))return true;
-					if(l_fastSetter!=undefined)ds_list_add(l_actions,live_action_fast_local_field_set(l__g[1],l_i1,l_fastSetter)); else ds_list_add(l_actions,live_action_local_field_set(l__g[1],l_i1,l_s));
-					break;
-				default:
-					if(live_compile_compile_args_proc(l_actions,[l_x1,l__g[4]]))return true;
-					if(l_fastSetter!=undefined)ds_list_add(l_actions,live_action_call_func2(l__g[1],l_fastSetter)); else ds_list_add(l_actions,live_action_field_set(l__g[1],l_s));
-			}
-			break;
-		case live_node_def.field_aop:
-			var l_x1=l__g[2];
-			var l_s=l__g[3];
-			var l_fastGetter=live_compile_curr_program.h_get_fast_getter(l_s);
-			var l_fastSetter=live_compile_curr_program.h_get_fast_setter_after_getter(l_s);
-			var l__g1=l_x1;
-			switch(l__g1[0]){
-				case live_node_def.self_hx:
-					if(live_compile_node(l__g[5],l_actions,true))return true;
-					if(l_fastGetter!=undefined&&l_fastSetter!=undefined)ds_list_add(l_actions,live_action_fast_self_field_aop(l__g[1],l__g[4],l_fastGetter,l_fastSetter)); else ds_list_add(l_actions,live_action_self_field_aop(l__g[1],l__g[4],l_s));
-					break;
-				case live_node_def.local_hx:
-					var l_i1=variable_struct_get(live_compile_curr_script.h_local_map,l__g1[2]);
-					if(live_compile_node(l__g[5],l_actions,true))return true;
-					if(l_fastGetter!=undefined&&l_fastSetter!=undefined)ds_list_add(l_actions,live_action_fast_local_field_aop(l__g[1],l_i1,l__g[4],l_fastGetter,l_fastSetter)); else ds_list_add(l_actions,live_action_local_field_aop(l__g[1],l_i1,l__g[4],l_s));
-					break;
-				default:
-					if(live_compile_compile_args_proc(l_actions,[l_x1,l__g[5]]))return true;
-					if(l_fastGetter!=undefined&&l_fastSetter!=undefined)ds_list_add(l_actions,live_action_fast_field_aop(l__g[1],l__g[4],l_fastGetter,l_fastSetter)); else ds_list_add(l_actions,live_action_field_aop(l__g[1],l__g[4],l_s));
-			}
 			break;
 		case live_node_def.alarm:
 			if(live_compile_compile_args_proc(l_actions,[l__g[2],l__g[3]]))return true;
@@ -8032,25 +8190,19 @@ function live_compile_node(l_q,l_actions,l_out){
 			if(l_out)ds_list_add(l_actions,live_action_result(l_d));
 			break;
 		case live_node_def.call_field:
+			var l__args=l__g[4];
 			l_d=l__g[1];
 			if(live_compile_node(l__g[2],l_actions,true))return true;
-			l_w=l__g[4];
-			l_n=array_length(l_w);
-			for(l_i=0;l_i<l_n;l_i++){
-				live_compile_node(l_w[l_i],l_actions,true);
-			}
-			ds_list_add(l_actions,live_action_call_field(l_d,l__g[3],l_n));
+			if(live_compile_compile_args_proc(l_actions,l__args))return true;
+			ds_list_add(l_actions,live_action_call_field(l_d,l__g[3],array_length(l__args)));
 			if(l_out)ds_list_add(l_actions,live_action_result(l_d));
 			break;
 		case live_node_def.call_func_at:
+			var l__args=l__g[4];
 			l_d=l__g[1];
 			if(live_compile_node(l__g[2],l_actions,true))return true;
-			l_w=l__g[4];
-			l_n=array_length(l_w);
-			for(l_i=0;l_i<l_n;l_i++){
-				live_compile_node(l_w[l_i],l_actions,true);
-			}
-			ds_list_add(l_actions,live_action_call_field(l_d,l__g[3],l_n));
+			if(live_compile_compile_args_proc(l_actions,l__args))return true;
+			ds_list_add(l_actions,live_action_call_field(l_d,l__g[3],array_length(l__args)));
 			if(l_out)ds_list_add(l_actions,live_action_result(l_d));
 			break;
 		case live_node_def.construct:
@@ -8394,8 +8546,13 @@ function live_compile_node(l_q,l_actions,l_out){
 			if(l_i>=0)ds_list_add(l_actions,live_action_continue_hx(l_d,l_i)); else return live_compile_error("Cannot `continue` here",l_d);
 			break;
 		case live_node_def.return_hx:
-			if(live_compile_node(l__g[2],l_actions,true))return true;
-			ds_list_add(l_actions,live_action_return_hx(l__g[1]));
+			var l__x=l__g[2];
+			if(live_compile_const_val_of(l__x)){
+				ds_list_add(l_actions,live_action_return_const(l__g[1],live_compile_const_val_of_val));
+			} else {
+				if(live_compile_node(l__x,l_actions,true))return true;
+				ds_list_add(l_actions,live_action_return_hx(l__g[1]));
+			}
 			break;
 		case live_node_def.exit_hx:
 			l_d=l__g[1];
@@ -8467,8 +8624,8 @@ function haxe_ds__vector_vector_impl__fill(l_this1,l_v){
 }
 
 if(live_enabled)
-function live_api_api_version(l_name)constructor{
-	// live_api_api_version(name:string)
+function live_api_version(l_name)constructor{
+	// live_api_version(name:string)
 	/// @ignore
 	static h_name=undefined; /// @is {string}
 	static h_has_string_escape_characters=undefined; /// @is {bool}
@@ -8505,14 +8662,14 @@ function live_api_api_version(l_name)constructor{
 	self.h_has_literal_strings=false;
 	self.h_has_string_escape_characters=false;
 	self.h_name=l_name;
-	static __class__=mt_live_api_api_version;
+	static __class__=mt_live_api_version;
 }
 
 if(live_enabled)
-function live_api_api_version_create(l_i){
-	// live_api_api_version_create(i:int)->live_api_api_version
+function live_api_version_create(l_i){
+	// live_api_version_create(i:int)->live_api_version
 	/// @ignore
-	var l_v=new live_api_api_version(("v"+string(floor(l_i/10))+"."+string((l_i%10))));
+	var l_v=new live_api_version(("v"+string(floor(l_i/10))+"."+string((l_i%10))));
 	var l_v2=l_i>=20;
 	var l_v23=l_i>=23;
 	var l_mod=false;
@@ -9164,8 +9321,6 @@ function live_parser(l_src)constructor{
 						case 36:
 							if(l_ver.h_has_struct_accessor){
 								self.h_pos+=1;
-								var l_c1=buffer_peek(live_parser_fast_buf,self.h_pos,buffer_u8);
-								if(l_c1==95||l_c1>=97&&l_c1<=122||l_c1>=65&&l_c1<=90||l_c1>=48&&l_c1<=57)return self.h_error("Ambiguity: use either `[$ key` or `[ $hex`",l_d);
 								self.h_add([live_token.sqb_open,l_d,36]);
 							} else self.h_add([live_token.sqb_open,l_d,0]);
 							break;
@@ -9233,6 +9388,8 @@ function live_parser(l_src)constructor{
 							if(l_tk!=undefined)self.h_add(l_tk); else l__gthis.h_add([live_token.ident,l_d,l_s]);
 						} else if(l_s=="_GMFILE_"){
 							self.h_add([live_token.cstring,l_d,"live:"+self.h_source.h_name]);
+						} else if(l_s=="code_is_live"){
+							self.h_add([live_token.boolean,l_d,true]);
 						} else if(live_std_StringTools_startsWith(l_s,"argument")){
 							var l_s_8=live_std_string_substring(l_s,8);
 							if(string_digits(l_s_8)==l_s_8&&string_length(l_s_8)<=2)self.h_add([live_token.arg_const,l_d,live_std_Std_parseInt(l_s_8)]); else l__gthis.h_add([live_token.ident,l_d,l_s]);
@@ -9322,6 +9479,8 @@ function live_parser(l_src)constructor{
 							if(l_tk1!=undefined)self.h_add(l_tk1); else l__gthis.h_add([live_token.ident,l_d,l_s]);
 						} else if(l_s=="_GMFILE_"){
 							self.h_add([live_token.cstring,l_d,"live:"+self.h_source.h_name]);
+						} else if(l_s=="code_is_live"){
+							self.h_add([live_token.boolean,l_d,true]);
 						} else if(live_std_StringTools_startsWith(l_s,"argument")){
 							var l_s_81=live_std_string_substring(l_s,8);
 							if(string_digits(l_s_81)==l_s_81&&string_length(l_s_81)<=2)self.h_add([live_token.arg_const,l_d,live_std_Std_parseInt(l_s_81)]); else l__gthis.h_add([live_token.ident,l_d,l_s]);
@@ -9345,6 +9504,8 @@ function live_parser(l_src)constructor{
 					} else return self.h_error("Unexpected character `"+chr(l_c)+"` (ord "+string(l_c)+")");
 			}
 		}
+		#macro code_is_live false
+{};
 		return self.h_finish();
 	}
 	self.h_row=1;
@@ -9367,10 +9528,10 @@ function live_parser_set_version(l_ver){
 	if(l_ver<10){
 		show_error("Supported versions are 14,20,23",true);
 	} else if(l_ver<20){
-		live_parser_default_version=live_api_api_version_v1;
+		live_parser_default_version=live_api_version_v1;
 	} else if(l_ver<23){
-		live_parser_default_version=live_api_api_version_v2;
-	} else live_parser_default_version=live_api_api_version_v23;
+		live_parser_default_version=live_api_version_v2;
+	} else live_parser_default_version=live_api_version_v23;
 }
 
 if(live_enabled)
@@ -9479,18 +9640,20 @@ function live_program(l_sources)constructor{
 	// live_program(sources:array<live_source>)
 	/// @ignore
 	static h_sources=undefined; /// @is {array<live_source>}
+	static h_source_map=undefined; /// @is {Map<live_ast_source_id; live_source>}
 	static h_get_source=function(l_posSrc){
-		if(l_posSrc==-2)return live_source_builtin;
-		if(l_posSrc>=0&&l_posSrc<array_length(self.h_sources))return self.h_sources[l_posSrc];
-		return live_source_unknown;
+		if(l_posSrc==-2){
+			return live_source_builtin;
+		} else {
+			var l_tmp=variable_struct_get(self.h_source_map.h_obj,l_posSrc);
+			if(l_tmp!=undefined)return l_tmp; else return live_source_unknown;
+		}
 	}
 	static h_script_array=undefined; /// @is {array<live_script>}
 	static h_script_map=undefined; /// @is {live_tools_dictionary<live_script>}
 	static h_enum_array=undefined; /// @is {array<live_enum>}
 	static h_enum_map=undefined; /// @is {live_tools_dictionary<live_enum>}
 	static h_macro_map=undefined; /// @is {live_tools_dictionary<live_macro>}
-	static h_wait_list=undefined; /// @is {live_tools_array_list<live_thread>}
-	static h_wait_list_swap=undefined; /// @is {live_tools_array_list<live_thread>}
 	static h_callback=undefined; /// @is {function<live_thread;void>}
 	static h_time_tag=undefined; /// @is {live_vm_thread_time_tag}
 	static h_error_text=undefined; /// @is {string}
@@ -9499,16 +9662,16 @@ function live_program(l_sources)constructor{
 	static h_tag=undefined; /// @is {any}
 	static h_live_ident=undefined; /// @is {string}
 	static h_has_fast_getter=function(l_fd){
-		return variable_struct_exists(live_api_fast_field_getters,l_fd);
+		return variable_struct_exists(live_fast_field_getters,l_fd);
 	}
 	static h_get_fast_getter=function(l_fd){
-		return variable_struct_get(live_api_fast_field_getters,l_fd);
+		return variable_struct_get(live_fast_field_getters,l_fd);
 	}
 	static h_get_fast_setter=function(l_fd){
-		return variable_struct_get(live_api_fast_field_setters,l_fd);
+		return variable_struct_get(live_fast_field_setters,l_fd);
 	}
 	static h_get_fast_setter_after_getter=function(l_fd){
-		return variable_struct_get(live_api_fast_field_setters,l_fd);
+		return variable_struct_get(live_fast_field_setters,l_fd);
 	}
 	static h_error=function(l_text,l_d){
 		var l_pos=l_d;
@@ -9581,10 +9744,6 @@ function live_program(l_sources)constructor{
 		self.h_script_map=undefined;
 		self.h_enum_map=undefined;
 		self.h_macro_map=undefined;
-		ds_list_destroy(self.h_wait_list);
-		self.h_wait_list=undefined;
-		ds_list_destroy(self.h_wait_list_swap);
-		self.h_wait_list_swap=undefined;
 	}
 	static h_call_v=function(l_name,l_args1,l_copy){
 		if(l_copy==undefined)l_copy=true;
@@ -9593,7 +9752,7 @@ function live_program(l_sources)constructor{
 		if(l_scr!=undefined){
 			var l_locals=array_create(l_scr.h_locals);
 			if(l_copy)l_args1=live_value_list_copy(l_args1);
-			live_value_list_pad_to_size_with_null(l_args1,l_scr.h_arguments);
+			live_value_list_pad_to_size_with_null(l_args1,l_scr.h_max_args);
 			var l_th=new live_thread(self,l_scr.h_actions,l_args1,l_locals);
 			l_th.h_callback=self.h_callback;
 			l_th.h_time_tag=self.h_time_tag;
@@ -9608,16 +9767,10 @@ function live_program(l_sources)constructor{
 			var l_scr=self.h_script_array[l_i];
 			l_r.h_add("#define ");
 			l_r.h_add(l_scr.h_name);
-			l_r.h_add("\n// locals: {");
-			var l_localNames=l_scr.h_local_names;
-			for(var l_k=0,l__g3=array_length(l_localNames);l_k<l__g3;l_k++){
-				if(l_k>0)l_r.h_add(", "); else l_r.h_add(" ");
-				l_r.h_add(l_k);
-				l_r.h_add(": \"");
-				l_r.h_add(l_localNames[l_k]);
-				l_r.h_add("\"");
-			}
-			l_r.h_add(" }\n");
+			if(l_scr.h_max_args!=0)l_r.h_add("\n// args: "+string(l_scr.h_min_args)+".."+string(l_scr.h_max_args));
+			live_program_print_names(l_r,"locals",l_scr.h_local_names);
+			live_program_print_names(l_r,"statics",l_scr.h_static_names);
+			l_r.h_add("\n");
 			l_r.h_add(live_action_list_print(l_scr.h_actions));
 		}
 		return l_r.h_toString();
@@ -9633,6 +9786,16 @@ function live_program(l_sources)constructor{
 		while(l_i<l_n){
 			var l_scr=l_m[l_i];
 			live_program_seek_script=l_scr;
+			var l_staticInit=l_scr.h_static_init;
+			var l_staticIndex=0;
+			var l_staticCount=array_length(l_staticInit);
+			while(l_staticIndex<l_staticCount){
+				live_program_seek_static_init_index=l_staticIndex;
+				if(l_f(l_staticInit[l_staticIndex],l_w))break;
+				l_staticIndex++;
+			}
+			live_program_seek_static_init_index=-1;
+			if(l_staticIndex<l_staticCount)break;
 			var l_scrNode=l_scr.h_node;
 			if(l_scrNode!=undefined&&l_f(l_scrNode,l_w))break; else l_i++;
 		}
@@ -9715,17 +9878,13 @@ function live_program(l_sources)constructor{
 	self.h_error_text=undefined;
 	self.h_time_tag=undefined;
 	self.h_callback=undefined;
-	self.h_wait_list_swap=ds_list_create();
-	self.h_wait_list=ds_list_create();
 	self.h_macro_map={}
 	self.h_enum_map={}
 	self.h_enum_array=[];
 	self.h_script_map={}
 	self.h_script_array=[];
+	self.h_source_map=new live_std_haxe_ds_IntMap();
 	self.h_sources=undefined;
-	for(var l_i=0,l__g1=array_length(l_sources);l_i<l__g1;l_i++){
-		l_sources[l_i].h_index=l_i;
-	}
 	self.h_sources=l_sources;
 	var l_builders=[];
 	var l__g=0;
@@ -9774,6 +9933,22 @@ function live_program(l_sources)constructor{
 	}
 	self.h_is_ready=true;
 	static __class__=mt_live_program;
+}
+
+if(live_enabled)
+function live_program_print_names(l_r,l_label,l_names){
+	// live_program_print_names(r:live_std_StringBuf, label:string, names:array<string>)
+	/// @ignore
+	if(array_length(l_names)==0)exit;
+	l_r.h_add("\n// "+l_label+": {");
+	for(var l_k=0,l__g1=array_length(l_names);l_k<l__g1;l_k++){
+		if(l_k>0)l_r.h_add(", "); else l_r.h_add(" ");
+		l_r.h_add(l_k);
+		l_r.h_add(": \"");
+		l_r.h_add(l_names[l_k]);
+		l_r.h_add("\"");
+	}
+	l_r.h_add(" }");
 }
 
 if(live_enabled)
@@ -9848,8 +10023,8 @@ function live_api_tools_parse_name(l_s,l_i){
 }
 
 if(live_enabled)
-function live_api_api_var()constructor{
-	// live_api_api_var()
+function live_api_var()constructor{
+	// live_api_var()
 	/// @ignore
 	static h_name=undefined; /// @is {string}
 	static h_flags=undefined; /// @is {int}
@@ -9877,7 +10052,7 @@ function live_api_api_var()constructor{
 		self.h_type_check=l_typeCheck;
 	}
 	self.h_flags=0;
-	static __class__=mt_live_api_api_var;
+	static __class__=mt_live_api_var;
 }
 
 if(live_enabled)
@@ -9917,11 +10092,22 @@ function live_enum(l_name,l_pos)constructor{
 }
 
 if(live_enabled)
-function live_enum_create_builtin(l_name){
-	// live_enum_create_builtin(name:string)->live_enum
+function live_enum_create_builtin(l_name,l_values){
+	// live_enum_create_builtin(name:string, ?values:live_std_haxe_DynamicAccess<int>)->live_enum
 	/// @ignore
+	if(false)show_debug_message(argument[1]);
 	var l_e=new live_enum(l_name,live_pos_create(-2,0,0,0));
 	variable_struct_set(live_api_enum_map,l_name,l_e);
+	if(l_values!=undefined){
+		var l_access=l_values;
+		var l__g_access=l_access;
+		var l__g_keys=variable_struct_get_names(l_access);
+		var l__g_index=0;
+		while(l__g_index<array_length(l__g_keys)){
+			var l_key=l__g_keys[l__g_index++];
+			l_e.h_add(l_key,variable_struct_get(l__g_access,l_key));
+		}
+	}
 	return l_e;
 }
 
@@ -10079,10 +10265,18 @@ function live_ast_macro_proc_run(l_pg,l_builders){
 				var l_m=l_macros[l_i];
 				var l_config=l_m.h_config;
 				if(l_config!=undefined&&l_config!=live_config)continue;
-				if(variable_struct_exists(live_ast_macro_proc_map,l_m.h_name)){
-					l_pg.h_error_text="Macro redifinition (first at "+live_pos_to_string(variable_struct_get(live_ast_macro_proc_map,l_m.h_name).h_pos,l_pg)+")";
-					l_pg.h_error_pos=l_m.h_pos;
-					return true;
+				var l_oldMacro=variable_struct_get(live_ast_macro_proc_map,l_m.h_name);
+				if(l_oldMacro!=undefined){
+					if(l_pg.h_get_source(l_oldMacro.h_pos[1]).h_opt){
+						var l_pos=ds_list_find_index(live_ast_macro_proc_list,l_oldMacro);
+						if(l_pos>=0)ds_list_delete(live_ast_macro_proc_list,l_pos);
+					} else if(l_pg.h_get_source(l_m.h_pos[1]).h_opt){
+						continue;
+					} else {
+						l_pg.h_error_text="Macro redifinition (first at "+live_pos_to_string(variable_struct_get(live_ast_macro_proc_map,l_m.h_name).h_pos,l_pg)+")";
+						l_pg.h_error_pos=l_m.h_pos;
+						return true;
+					}
 				}
 				variable_struct_set(live_ast_macro_proc_map,l_m.h_name,l_m);
 				ds_list_add(live_ast_macro_proc_list,l_m);
@@ -10215,13 +10409,47 @@ function live_pos_concat(l_this,l_p){
 }
 
 if(live_enabled)
+function live_pos_get_row(l_this){
+	// live_pos_get_row(this:live_pos)->int
+	/// @ignore
+	return l_this[2];
+}
+
+if(live_enabled)
+function live_pos_get_column(l_this){
+	// live_pos_get_column(this:live_pos)->int
+	/// @ignore
+	return l_this[3];
+}
+
+if(live_enabled)
+function live_pos_get_source_name(l_this,l_program){
+	// live_pos_get_source_name(this:live_pos, program:live_program)->string
+	/// @ignore
+	return l_program.h_get_source(l_this[1]).h_name;
+}
+
+if(live_enabled)
 function live_pos_to_string(l_this,l_pg){
 	// live_pos_to_string(this:live_pos, pg:live_program)->string
 	/// @ignore
 	var l_name;
 	if(l_pg!=undefined)l_name=l_pg.h_get_source(l_this[1]).h_name; else l_name="?";
-	var l_r=l_name+(" [line "+string(l_this[2])+", col "+string(l_this[3])+"]");
+	var l_r;
+	if(l_this[2]>=0)l_r=l_name+(" [line "+string(l_this[2])+", col "+string(l_this[3])+"]"); else l_r=l_name;
 	if(l_this[4]!=undefined)l_r+=">"+live_pos_to_string(l_this[4],l_pg);
+	return l_r;
+}
+
+if(live_enabled)
+function live_pos_print(l_this,l_program){
+	// live_pos_print(this:live_pos, program:live_program)->string
+	/// @ignore
+	var l_name;
+	if(l_program!=undefined)l_name=l_program.h_get_source(l_this[1]).h_name; else l_name="?";
+	var l_r;
+	if(l_this[2]>=0)l_r=l_name+(" [line "+string(l_this[2])+", col "+string(l_this[3])+"]"); else l_r=l_name;
+	if(l_this[4]!=undefined)l_r+=">"+live_pos_to_string(l_this[4],l_program);
 	return l_r;
 }
 
@@ -10258,13 +10486,17 @@ function live_script(l_src,l_name,l_pos)constructor{
 	static h_get_uses_script_static=function(){
 		return !self.h_is_constructor&&self.h_script_id!=-1;
 	}
-	static h_static_struct=undefined; /// @is {haxe_DynamicAccess<any>}
+	static h_static_struct=undefined; /// @is {live_std_haxe_DynamicAccess<any>}
 	static h_get_uses_static_struct=function(){
 		return false;
 	}
 	static h_static_values=undefined; /// @is {array<any>}
 	static h_static_ready=undefined; /// @is {array<bool>}
-	static h_arguments=undefined; /// @is {int}
+	static h_min_args=undefined; /// @is {int}
+	static h_max_args=undefined; /// @is {int}
+	static h_check_arg_count=function(l_argCount){
+		if(self.h_max_args!=0)return l_argCount>=self.h_min_args&&l_argCount<=self.h_max_args; else return true;
+	}
 	static h_named_args=undefined; /// @is {live_tools_dictionary<int>}
 	static h_uses_args=undefined; /// @is {bool}
 	static h_actions=undefined; /// @is {live_action_list}
@@ -10295,7 +10527,8 @@ function live_script(l_src,l_name,l_pos)constructor{
 	self.h_actions=undefined;
 	self.h_uses_args=false;
 	self.h_named_args=undefined;
-	self.h_arguments=0;
+	self.h_max_args=0;
+	self.h_min_args=0;
 	self.h_static_ready=[false];
 	self.h_static_values=[];
 	self.h_static_struct=(live_compile_groups_compile_group_static_has_statics?{}:undefined);
@@ -10339,7 +10572,7 @@ function live_source(l_name,l_code,l_main,l_opt)constructor{
 		if(self.h___eof==undefined)self.h___eof=live_pos_create(self.h_index,string_count("\n",self.h_code)+2,1,self.h_length);
 		return self.h___eof;
 	}
-	static h_version=undefined; /// @is {live_api_api_version}
+	static h_version=undefined; /// @is {live_api_version}
 	static h_to_string=function(){
 		return "GmlSource(\""+self.h_name+"\")";
 	}
@@ -10349,6 +10582,7 @@ function live_source(l_name,l_code,l_main,l_opt)constructor{
 	self.h___eof=undefined;
 	self.h_is_script=true;
 	self.h_index=-1;
+	self.h_index=live_source_next_index++;
 	self.h_name=l_name;
 	self.h_code=l_code;
 	self.h_opt=l_opt;
@@ -10879,7 +11113,7 @@ function live_gml_seek_arguments_proc(l_q,l_st){
 	switch(l__g[0]){
 		case live_node_def.arg_const:
 			var l_i=l__g[2];
-			if(live_program_seek_script.h_arguments<=l_i)live_program_seek_script.h_arguments=l_i+1;
+			if(live_program_seek_script.h_max_args<=l_i)live_program_seek_script.h_max_args=l_i+1;
 			break;
 		case live_node_def.arg_index:live_program_seek_script.h_uses_args=true;break;
 	}
@@ -10887,8 +11121,25 @@ function live_gml_seek_arguments_proc(l_q,l_st){
 }
 
 if(live_enabled)
+function live_gml_seek_calls_arg_count_error(l_e,l_argCount,l_minArgs,l_maxArgs){
+	// live_gml_seek_calls_arg_count_error(e:string, argCount:int, minArgs:int, maxArgs:int)->string
+	/// @ignore
+	if(l_minArgs==l_maxArgs){
+		l_e+=" takes "+string(l_minArgs)+" argument";
+		if(l_maxArgs!=1)l_e+="s";
+	} else if(l_argCount<l_minArgs){
+		l_e+=" requires at least "+string(l_minArgs)+" argument";
+		if(l_minArgs!=1)l_e+="s";
+	} else {
+		l_e+=" takes no more than "+string(l_maxArgs)+" argument";
+		if(l_maxArgs!=1)l_e+="s";
+	}
+	return l_e+(", got "+string(l_argCount));
+}
+
+if(live_enabled)
 function live_gml_seek_calls_proc_func(l_q,l_d,l_fn,l_args1){
-	// live_gml_seek_calls_proc_func(q:live_ast_node, d:live_ast_node_data, fn:live_api_func, args:array<live_ast_node>)->bool
+	// live_gml_seek_calls_proc_func(q:live_ast_node, d:live_ast_node_data, fn:live_func, args:array<live_ast_node>)->bool
 	/// @ignore
 	var l_fname=l_fn.h_name;
 	var l_argCount=array_length(l_args1);
@@ -10896,28 +11147,46 @@ function live_gml_seek_calls_proc_func(l_q,l_d,l_fn,l_args1){
 	var l_maxArgs=l_fn.h_max_args;
 	if(live_allow_trailing_args)l_maxArgs=65536;
 	if(l_fname=="live_call"){
-		if(l_argCount!=live_program_seek_script.h_arguments){
-			live_log_script((live_program_seek_script.h_name+" at "+live_pos_to_string(live_program_seek_script.h_pos,live_program_seek_inst)+" has "+string(live_program_seek_script.h_arguments)+"argument(s), but "+string(l_argCount)+" are passed to live_call (check documentation for more details)"),1);
+		if(l_argCount<live_program_seek_script.h_min_args||l_argCount>live_program_seek_script.h_max_args){
+			live_log_script((live_program_seek_script.h_name+" at "+live_pos_to_string(live_program_seek_script.h_pos,live_program_seek_inst)+" has "+string(live_program_seek_script.h_min_args)+".."+string(live_program_seek_script.h_max_args)+"argument(s), but "+string(l_argCount)+" are passed to live_call (check documentation for more details)"),1);
 		} else if(live_program_seek_script.h_uses_args&&l_argCount==0){
 			live_log_script((live_program_seek_script.h_name+" at "+live_pos_to_string(live_program_seek_script.h_pos,live_program_seek_inst)+" uses argument[], therefore live_call_ext should be used instead of live_call (check documentation for more details)"),1);
 		}
 	}
-	if(l_argCount<l_minArgs||l_argCount>l_maxArgs){
-		var l_e;
-		if(l_minArgs==l_maxArgs){
-			l_e="`"+l_fname+"` takes "+string(l_minArgs)+" argument";
-			if(l_minArgs!=1)l_e+="s";
-		} else if(l_argCount<l_minArgs){
-			l_e="`"+l_fname+"` requires at least "+string(l_minArgs)+" argument";
-			if(l_minArgs!=1)l_e+="s";
-		} else {
-			l_e="`"+l_fname+"` takes no more than "+string(l_maxArgs)+" argument";
-			if(l_maxArgs!=1)l_e+="s";
-		}
-		l_e+=", got "+string(l_argCount);
-		return live_program_seek_inst.h_error(l_e,live_std_haxe_enum_tools_getParameter(l_q,0));
-	}
+	if(l_argCount<l_minArgs||l_argCount>l_maxArgs)return live_program_seek_inst.h_error(live_gml_seek_calls_arg_count_error("Function `"+l_fname+"`",l_argCount,l_minArgs,l_maxArgs),live_std_haxe_enum_tools_getParameter(l_q,0));
 	live_std_haxe_enum_tools_setTo(l_q,[live_node_def.call_func,l_d,l_fn,l_args1]);
+	return false;
+}
+
+if(live_enabled)
+function live_gml_seek_calls_proc_1(l_q,l_d,l_x,l_args1){
+	// live_gml_seek_calls_proc_1(q:live_ast_node, d:live_ast_node_data, x:live_ast_node, args:array<live_ast_node>)->bool
+	/// @ignore
+	var l_argCount=array_length(l_args1);
+	var l__g=l_x;
+	switch(l__g[0]){
+		case live_node_def.script:live_std_haxe_enum_tools_setTo(l_q,[live_node_def.call_script,l_d,l__g[2].h_name,l_args1]);break;
+		case live_node_def.field:live_std_haxe_enum_tools_setTo(l_q,[live_node_def.call_field,l_d,l__g[2],l__g[3],l_args1]);break;
+		case live_node_def.ident:
+			var l_s=l__g[2];
+			var l_fn=variable_struct_get(live_func_map,l_s);
+			if(l_fn==undefined){
+				if(live_program_seek_inst.h_get_source(l_d[1]).h_version.h_has_value_calls)live_std_haxe_enum_tools_setTo(l_q,[live_node_def.call_script_id,l_d,l_x,l_args1]); else return live_program_seek_inst.h_error("`"+l_s+"` is not a function or script",live_std_haxe_enum_tools_getParameter(l_x,0));
+			} else if(live_gml_seek_calls_proc_func(l_q,l_d,l_fn,l_args1)){
+				return true;
+			}
+			break;
+		case live_node_def.native_script:
+			var l_s=l__g[2];
+			var l_fn=variable_struct_get(live_func_map,l_s);
+			if(l_fn==undefined){
+				if(live_program_seek_inst.h_get_source(l_d[1]).h_version.h_has_value_calls)live_std_haxe_enum_tools_setTo(l_q,[live_node_def.call_script_id,l_d,l_x,l_args1]); else return live_program_seek_inst.h_error("`"+l_s+"` is not a function or script",live_std_haxe_enum_tools_getParameter(l_x,0));
+			} else if(live_gml_seek_calls_proc_func(l_q,l_d,l_fn,l_args1)){
+				return true;
+			}
+			break;
+		default:if(live_program_seek_inst.h_get_source(l_d[1]).h_version.h_has_value_calls)live_std_haxe_enum_tools_setTo(l_q,[live_node_def.call_script_id,l_d,l_x,l_args1]); else return live_program_seek_inst.h_error("Expression is not callable",live_std_haxe_enum_tools_getParameter(l_x,0));
+	}
 	return false;
 }
 
@@ -10925,41 +11194,9 @@ if(live_enabled)
 function live_gml_seek_calls_proc(l_q,l_st){
 	// live_gml_seek_calls_proc(q:live_ast_node, st:ast_GmlNodeList)->bool
 	/// @ignore
-	var l_n,l_s;
 	var l__g=l_q;
 	if(l__g[0]==23){
-		var l_d=l__g[1];
-		var l_x=l__g[2];
-		var l_args1=l__g[3];
-		var l__g=l_x;
-		switch(l__g[0]){
-			case live_node_def.script:
-				var l_o=l__g[2];
-				l_n=l_o.h_arguments;
-				l_s=l_o.h_name;
-				live_std_haxe_enum_tools_setTo(l_q,[live_node_def.call_script,l_d,l_s,l_args1]);
-				break;
-			case live_node_def.field:live_std_haxe_enum_tools_setTo(l_q,[live_node_def.call_field,l_d,l__g[2],l__g[3],l_args1]);break;
-			case live_node_def.ident:
-				var l_s1=l__g[2];
-				var l_fn=variable_struct_get(live_api_func_map,l_s1);
-				if(l_fn==undefined){
-					if(live_program_seek_inst.h_get_source(l_d[1]).h_version.h_has_value_calls)live_std_haxe_enum_tools_setTo(l_q,[live_node_def.call_script_id,l_d,l_x,l_args1]); else return live_program_seek_inst.h_error("`"+l_s1+"` is not a function or script",live_std_haxe_enum_tools_getParameter(l_x,0));
-				} else if(live_gml_seek_calls_proc_func(l_q,l_d,l_fn,l_args1)){
-					return true;
-				}
-				break;
-			case live_node_def.native_script:
-				var l_s=l__g[2];
-				var l_fn=variable_struct_get(live_api_func_map,l_s);
-				if(l_fn==undefined){
-					if(live_program_seek_inst.h_get_source(l_d[1]).h_version.h_has_value_calls)live_std_haxe_enum_tools_setTo(l_q,[live_node_def.call_script_id,l_d,l_x,l_args1]); else return live_program_seek_inst.h_error("`"+l_s+"` is not a function or script",live_std_haxe_enum_tools_getParameter(l_x,0));
-				} else if(live_gml_seek_calls_proc_func(l_q,l_d,l_fn,l_args1)){
-					return true;
-				}
-				break;
-			default:if(live_program_seek_inst.h_get_source(l_d[1]).h_version.h_has_value_calls)live_std_haxe_enum_tools_setTo(l_q,[live_node_def.call_script_id,l_d,l_x,l_args1]); else return live_program_seek_inst.h_error("Expression is not callable",live_std_haxe_enum_tools_getParameter(l_x,0));
-		}
+		if(live_gml_seek_calls_proc_1(l_q,l__g[1],l__g[2],l__g[3]))return true;
 	}
 	return live_node_tools_seek(l_q,l_st,live_program_seek_func);
 }
@@ -11004,7 +11241,7 @@ function live_gml_seek_enum_fields_proc_one(l_q,l_st){
 				}
 				break;
 		}
-		var l_av=variable_struct_get(live_api_api_var_map,l_f);
+		var l_av=variable_struct_get(live_api_var_map,l_f);
 		if(l_av!=undefined){
 			if((l_av.h_flags&4)==0)return live_program_seek_inst.h_error("`"+l_f+"` is not an instance-specific variable.",l_d);
 		}
@@ -11323,6 +11560,43 @@ function live_gml_seek_fields_proc(l_q,l_st){
 }
 
 if(live_enabled)
+function live_gml_seek_idents_find_static_source_for_var(l_startAt,l_varName,l_skipSelf){
+	// live_gml_seek_idents_find_static_source_for_var(startAt:live_script, varName:string, skipSelf:bool)->string?
+	/// @ignore
+	if(l_startAt==undefined||!l_startAt.h_is_constructor)return undefined;
+	var l_curr=l_startAt;
+	for(var l_step=0;l_step<32;l_step++){
+		if(!l_skipSelf||l_step>0){
+			var l_nativeScript=asset_get_index(l_curr.h_name);
+			if(l_nativeScript!=-1)try{
+				var l_statics=static_get(l_nativeScript);
+				if(l_statics!=undefined){
+					if(variable_struct_exists(l_statics,l_varName))return l_curr.h_name;
+				}
+			}catch(l__g1){
+				
+			}
+		}
+		var l_parentName=l_curr.h_parent_name;
+		if(l_parentName==undefined)return undefined;
+		l_curr=variable_struct_get(live_program_seek_inst.h_script_map,l_parentName);
+		if(l_curr==undefined){
+			var l_nativeScript1=asset_get_index(l_parentName);
+			if(l_nativeScript1!=-1)try{
+				var l_statics1=static_get(l_nativeScript1);
+				if(l_statics1!=undefined){
+					if(variable_struct_exists(l_statics1,l_varName))return l_parentName;
+				}
+			}catch(l__g2){
+				
+			}
+			return undefined;
+		}
+	}
+	return undefined;
+}
+
+if(live_enabled)
 function live_gml_seek_idents_proc(l_q,l_st){
 	// live_gml_seek_idents_proc(q:live_ast_node, st:ast_GmlNodeList)->bool
 	/// @ignore
@@ -11350,8 +11624,22 @@ function live_gml_seek_idents_proc(l_q,l_st){
 			}
 			l_i=variable_struct_get(l_scr.h_static_map,l_s);
 			if(l_i!=undefined){
+				if(live_experiments_lookup_statics&&live_program_seek_static_init_index>=0&&l_i>=live_program_seek_static_init_index){
+					var l_staticScript=live_gml_seek_idents_find_static_source_for_var(l_scr,l_s,true);
+					if(l_staticScript!=undefined){
+						live_std_haxe_enum_tools_setTo(l_q,[live_node_def.script_static,l_d,l_staticScript,l_s]);
+						continue;
+					}
+				}
 				live_std_haxe_enum_tools_setTo(l_q,[live_node_def.static_hx,l_d,l_s]);
 				continue;
+			}
+			if(live_experiments_lookup_statics){
+				var l_staticScript1=live_gml_seek_idents_find_static_source_for_var(l_scr,l_s,false);
+				if(l_staticScript1!=undefined){
+					live_std_haxe_enum_tools_setTo(l_q,[live_node_def.script_static,l_d,l_staticScript1,l_s]);
+					continue;
+				}
 			}
 		}
 		var l_mcr=variable_struct_get(live_program_seek_inst.h_macro_map,l_s);
@@ -11367,7 +11655,7 @@ function live_gml_seek_idents_proc(l_q,l_st){
 			if(l_valNode!=undefined)live_std_haxe_enum_tools_setTo(l_q,l_valNode); else return live_program_seek_inst.h_error(("Cannot create a node for `"+l_s+"` ("+typeof(l_val)+")"),l_d);
 			continue;
 		}
-		var l_v=variable_struct_get(live_api_api_var_map,l_s);
+		var l_v=variable_struct_get(live_api_var_map,l_s);
 		if(l_v!=undefined){
 			var l_flags=l_v.h_flags;
 			if((l_flags&4)!=0)live_std_haxe_enum_tools_setTo(l_q,[live_node_def.env_fd,l_d,[live_node_def.self_hx,l_d],l_v]); else live_std_haxe_enum_tools_setTo(l_q,[live_node_def.env,l_d,l_v]);
@@ -11395,7 +11683,7 @@ function live_gml_seek_idents_proc(l_q,l_st){
 			live_std_haxe_enum_tools_setTo(l_q,[live_node_def.native_script,l_d,l_s,l_fscr]);
 			continue;
 		}
-		var l_fn=variable_struct_get(live_api_func_map,l_s);
+		var l_fn=variable_struct_get(live_func_map,l_s);
 		if(l_fn!=undefined){
 			live_std_haxe_enum_tools_setTo(l_q,[live_node_def.native_script,l_d,l_s,l_fn.h_raw_func]);
 			continue;
@@ -11798,8 +12086,8 @@ function live_std_gml_internal_ArrayImpl_copy(l_arr){
 }
 
 if(live_enabled)
-function haxe__dynamic_access_dynamic_access_impl__copy(l_this1){
-	// haxe__dynamic_access_dynamic_access_impl__copy(this:any)->haxe_DynamicAccess<T>
+function live_std_haxe__dynamic_access_dynamic_access_impl__copy(l_this1){
+	// live_std_haxe__dynamic_access_dynamic_access_impl__copy(this:any)->live_std_haxe_DynamicAccess<T>
 	/// @ignore
 	var l_fields=variable_struct_get_names(l_this1);
 	var l_r={}
@@ -11901,16 +12189,25 @@ if(live_enabled)
 function live_std_haxe_ds_BasicMap()constructor{
 	// live_std_haxe_ds_BasicMap()
 	/// @ignore
-	static h_obj=undefined; /// @is {haxe_DynamicAccess<V>}
+	static h_obj=undefined; /// @is {live_std_haxe_DynamicAccess<V>}
 	method(self, live_std_haxe_ds_BasicMap_new)();
 	static __class__=mt_live_std_haxe_ds_BasicMap;
+}
+
+if(live_enabled)
+function live_std_haxe_ds_IntMap()constructor{
+	// live_std_haxe_ds_IntMap()
+	/// @ignore
+	static h_obj=undefined; /// @is {live_std_haxe_DynamicAccess<V>}
+	method(self, live_std_haxe_ds_BasicMap_new)();
+	static __class__=mt_live_std_haxe_ds_IntMap;
 }
 
 if(live_enabled)
 function live_std_haxe_ds_StringMap()constructor{
 	// live_std_haxe_ds_StringMap()
 	/// @ignore
-	static h_obj=undefined; /// @is {haxe_DynamicAccess<V>}
+	static h_obj=undefined; /// @is {live_std_haxe_DynamicAccess<V>}
 	method(self, live_std_haxe_ds_BasicMap_new)();
 	static __class__=mt_live_std_haxe_ds_StringMap;
 }
@@ -12838,7 +13135,13 @@ function live_async_http(l_e){
 	/// @returns {void}
 	if(false)show_debug_message(argument[0]);
 	if(live_enabled){
-		if(l_e==undefined)l_e=async_load;
+		if(l_e==undefined){
+			l_e=async_load;
+			if(!ds_exists(l_e,ds_type_map)){
+				live_log_script("async_load doesn't exist! Has it been destroyed it somewhere else?",2);
+				exit;
+			}
+		}
 		if(!live_async_http_check(l_e))exit;
 		live_request_id=undefined;
 		if(ds_map_find_value(l_e,"status")<0||ds_map_find_value(l_e,"result")==undefined)exit;
@@ -12920,15 +13223,6 @@ function live_gmlive_patcher_index_rec(l_tokens,l_tokensLen,l_acc,l_found){
 }
 
 if(live_enabled)
-function live_gmlive_patcher_patch_live_patch_source_rec(l_pos,l_newID,l_depth){
-	// live_gmlive_patcher_patch_live_patch_source_rec(pos:live_pos, newID:int, depth:int)
-	/// @ignore
-	if(++l_depth>=16)exit;
-	if(l_pos[1]==-3)l_pos[@1]=l_newID;
-	if(l_pos[4]!=undefined)live_gmlive_patcher_patch_live_patch_source_rec(l_pos[4],l_newID,l_depth);
-}
-
-if(live_enabled)
 function live_gmlive_patcher_compile_ex(l_name,l_code,l_isScript){
 	// live_gmlive_patcher_compile_ex(name:string, code:string, isScript:bool)->live_program
 	/// @ignore
@@ -12949,12 +13243,7 @@ function live_gmlive_patcher_compile_ex(l_name,l_code,l_isScript){
 	if(live_live_globals!=undefined)ds_list_add(l_acc,live_live_globals);
 	l_source.h_parser=l_parser;
 	live_gmlive_patcher_index_rec(l_tokens,l_parser.h_token_count,l_acc,l_found);
-	var l_baseSourceID=ds_list_size(l_acc);
 	ds_list_add(l_acc,l_source);
-	var l_tks=l_parser.h_tokens;
-	for(var l_ti=0,l__g1=array_length(l_tks);l_ti<l__g1;l_ti++){
-		live_gmlive_patcher_patch_live_patch_source_rec(l_tks[l_ti][1],l_baseSourceID,0);
-	}
 	var l_srci=ds_list_size(l_acc);
 	var l_sources=array_create(l_srci);
 	while(--l_srci>=0){
@@ -13034,7 +13323,7 @@ function live_method(l_newSelf,l_func){
 		if(is_method(l_func)){
 			var l_meta=method_get_self(l_func);
 			if(is_struct(l_meta)&&variable_struct_exists(l_meta,"live:self")){
-				var l_nmeta=haxe__dynamic_access_dynamic_access_impl__copy(l_meta);
+				var l_nmeta=live_std_haxe__dynamic_access_dynamic_access_impl__copy(l_meta);
 				variable_struct_set(l_nmeta,"live:self",l_newSelf);
 				return method(l_nmeta,l_func);
 			}
@@ -13085,7 +13374,7 @@ function live_thread_method_script(){
 				l_pg=variable_struct_get(l_meta1,"live:program");
 				if(l_pg==undefined)show_error("It would appear that you've re-bound a GMLive function to a different scope. Please use live_method() rather than method() to do so.",true);
 			}
-			live_custom_self=l_self1;
+			live_custom_self=(l_self1!=undefined?l_self1:other);
 			live_custom_other=other;
 			var l_th=l_pg.h_call_v(variable_struct_get(l_meta1,"live:function"),l_args1,false);
 			if(l_th==undefined){
@@ -13128,7 +13417,7 @@ function live_vm_v2_thread_group_func_literal_create_function(l_program,l__name,
 
 if(live_enabled)
 function live_vm_v2_thread_group_func_literal_on_func_literal(l_th,l_act,l_scope,l_stack){
-	// live_vm_v2_thread_group_func_literal_on_func_literal(th:live_thread, act:live_action, scope:live_scope, stack:live_stack<any>)->live_thread_proc_result
+	// live_vm_v2_thread_group_func_literal_on_func_literal(th:live_thread, act:live_action, scope:live_thread_scope, stack:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(l_act.__enumIndex__==89){
 		var l_self1;
@@ -13253,7 +13542,6 @@ function live_vm_v2_thread_v2_handlers_init(){
 	live_vm_v2_thread_v2_handlers_init_set(l_funcs,l_map,"continue",live_vm_group_jump_on_continue);
 	live_vm_v2_thread_v2_handlers_init_set(l_funcs,l_map,"return",live_vm_group_jump_on_return);
 	live_vm_v2_thread_v2_handlers_init_set(l_funcs,l_map,"return_const",live_vm_group_jump_on_return_const);
-	live_vm_v2_thread_v2_handlers_init_set(l_funcs,l_map,"wait",live_vm_group_special_on_wait);
 	live_vm_v2_thread_v2_handlers_init_set(l_funcs,l_map,"fork",live_vm_group_special_on_fork);
 	live_vm_v2_thread_v2_handlers_init_set(l_funcs,l_map,"try",live_vm_group_special_on_try);
 	live_vm_v2_thread_v2_handlers_init_set(l_funcs,l_map,"catch",live_vm_group_special_on_catch);
@@ -13298,7 +13586,7 @@ function live_vm_v2_thread_v2_ready(){
 
 if(live_enabled)
 function live_vm_v2_thread_v2_on_unknown(l_th,l_act,l_scope,l_st){
-	// live_vm_v2_thread_v2_on_unknown(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_v2_thread_v2_on_unknown(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_th.h_proc_error("Can't execute "+live_std_Type_enumConstructor(l_act),l_act);
 	return 1;
@@ -13359,10 +13647,10 @@ function live_update_script_impl(l_name,l_ident,l_code){
 			live_log_script(l_pg.h_error_text,1);
 		}
 		l_pg.h_live_ident=l_ident;
-		live_log_script("Reloaded "+l_name+".",0);
-		live_code_updated(l_ident,l_name);
 		if(l_data[0]!=undefined)l_data[0].h_destroy();
 		l_data[@0]=l_pg;
+		live_log_script("Reloaded "+l_name+".",0);
+		live_code_updated(l_ident,l_name);
 	}
 }
 
@@ -13373,6 +13661,22 @@ function live_constant_add(l_name,l_value){
 	/// @returns {void}
 	if(live_enabled){
 		live_api_const_add(l_name,l_value);
+	}
+}
+
+function live_constant_add_multi(l_const_struct){
+	/// live_constant_add_multi(const_struct:live_std_haxe_DynamicAccess<any>)
+	/// @param {live_std_haxe_DynamicAccess<any>} const_struct
+	/// @returns {void}
+	if(live_enabled){
+		var l_access=l_const_struct;
+		var l__g_access=l_access;
+		var l__g_keys=variable_struct_get_names(l_access);
+		var l__g_index=0;
+		while(l__g_index<array_length(l__g_keys)){
+			var l_key=l__g_keys[l__g_index++];
+			live_api_const_add(l_key,variable_struct_get(l__g_access,l_key));
+		}
 	}
 }
 
@@ -13410,9 +13714,7 @@ function live_function_add(l_signature,l_func){
 	/// @param {any} func
 	/// @returns {void}
 	if(live_enabled){
-		var l_f=new live_api_func();
-		l_f.h_set(l_signature,l_func);
-		variable_struct_set(live_api_func_map,l_f.h_name,l_f);
+		live_func_add(l_signature,l_func);
 	}
 }
 
@@ -13421,13 +13723,35 @@ function live_function_delete(l_name){
 	/// @param {string} name
 	/// @returns {bool}
 	if(live_enabled){
-		if(variable_struct_get(live_api_func_map,l_name)==undefined){
+		if(variable_struct_get(live_func_map,l_name)==undefined){
 			return false;
 		} else {
-			variable_struct_remove(live_api_func_map,l_name);
+			variable_struct_remove(live_func_map,l_name);
 			return true;
 		}
 	}else return false;
+}
+
+function live_enum_add(l_name,l_init){
+	/// live_enum_add(name:string, init:any)
+	/// @param {string} name
+	/// @param {any} init
+	/// @returns {void}
+	if(live_enabled){
+		live_enum_create_builtin(l_name,l_init);
+	}
+}
+
+function live_enum_add_constant(l_enum_name,l_const_name,l_value){
+	/// live_enum_add_constant(enum_name:string, const_name:string, value:int)
+	/// @param {string} enum_name
+	/// @param {string} const_name
+	/// @param {int} value
+	/// @returns {void}
+	if(live_enabled){
+		var l_e=variable_struct_get(live_api_enum_map,l_enum_name);
+		if(l_e!=undefined)l_e.h_add(l_const_name,l_value); else show_error("Enum \""+l_enum_name+"\" does not exist!",true);
+	}
 }
 
 function live_throw_error(l_text){
@@ -13574,7 +13898,7 @@ function live_init(l_updateRate,l_url,l_password){
 	/// @param {string} password
 	/// @returns {void}
 	if(live_enabled){
-		live_log_script("GMLive.gml v1.0.76 for GM2022+",0);
+		live_log_script("GMLive.gml v1.0.80 for GM2026+",0);
 		if(l_url!=undefined){
 			var l_url_last=string_length(l_url)-1;
 			if(string_ord_at(l_url,l_url_last+1)==47)l_url=live_std_string_substring(l_url,0,l_url_last);
@@ -13621,60 +13945,24 @@ function live_preinit_project(){
 	/// @ignore
 	live_api_var_add("live_name",live_preinit_project_lf);
 	live_api_const_add("live_result",false);
-	var l_f=new live_api_func();
-	l_f.h_set("live_call(...):",live_preinit_project_fake_call);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("live_defcall(...):",live_preinit_project_fake_call);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("live_call_ext(...):",live_preinit_project_fake_call);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("live_defcall_ext(...):",live_preinit_project_fake_call);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("live_auto_call_1():",live_preinit_project_fake_call);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("live_method(self, func):",live_method);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("method(self, func):",live_method);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("live_method_get_self(func):",live_method_get_self);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("method_get_self(func):",live_method_get_self);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("live_execute_string(:string):",live_execute_string);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("live_snippet_create(:string, :string=\"snippet\"):",live_snippet_create);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("live_snippet_call(snip, ...rest):",live_snippet_call);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("live_snippet_destroy(snip):",live_snippet_destroy);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("sprite_set_live(spr:index, status:bool)",sprite_set_live);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("shader_set_live(sh:index, status:bool)",shader_set_live);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("path_set_live(pt:index, status:bool)",path_set_live);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("room_set_live(rm:index, status:bool)",room_set_live);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
-	var l_f=new live_api_func();
-	l_f.h_set("room_goto_live(rm:index)",room_goto_live);
-	variable_struct_set(live_api_func_map,l_f.h_name,l_f);
+	live_func_add("live_call(...):",live_preinit_project_fake_call);
+	live_func_add("live_defcall(...):",live_preinit_project_fake_call);
+	live_func_add("live_call_ext(...):",live_preinit_project_fake_call);
+	live_func_add("live_defcall_ext(...):",live_preinit_project_fake_call);
+	live_func_add("live_auto_call_1():",live_preinit_project_fake_call);
+	live_func_add("live_method(self, func):",live_method);
+	live_func_add("method(self, func):",live_method);
+	live_func_add("live_method_get_self(func):",live_method_get_self);
+	live_func_add("method_get_self(func):",live_method_get_self);
+	live_func_add("live_execute_string(:string):",live_execute_string);
+	live_func_add("live_snippet_create(:string, :string=\"snippet\"):",live_snippet_create);
+	live_func_add("live_snippet_call(snip, ...rest):",live_snippet_call);
+	live_func_add("live_snippet_destroy(snip):",live_snippet_destroy);
+	live_func_add("sprite_set_live(spr:index, status:bool)",sprite_set_live);
+	live_func_add("shader_set_live(sh:index, status:bool)",shader_set_live);
+	live_func_add("path_set_live(pt:index, status:bool)",path_set_live);
+	live_func_add("room_set_live(rm:index, status:bool)",room_set_live);
+	live_func_add("room_goto_live(rm:index)",room_goto_live);
 }
 
 if(live_enabled)
@@ -13693,7 +13981,7 @@ function live_room_loader_run_cc(l_ccRaw,l_ccPath){
 			if(l_ccError==undefined)l_ccError=l_ccPath+": unknown execution error";
 		}
 	}
-	if(l_ccProgram!=undefined)l_ccProgram.h_destroy();
+	if(l_ccProgram!=undefined)ds_list_add(live_room_loader_current_programs,l_ccProgram);
 	if(l_ccError!=undefined)live_log_script(l_ccError,2);
 }
 
@@ -14100,6 +14388,11 @@ function live_room_start(){
 			room_goto(l_rq);
 			exit;
 		}
+		var l_l=live_room_loader_current_programs;
+		for(var l_i=0,l__g1=ds_list_size(l_l);l_i<l__g1;l_i++){
+			ds_list_find_value(l_l,l_i).h_destroy();
+		}
+		ds_list_clear(l_l);
 		var l_rm2=json_decode(l_rd);
 		live_room_loader_run_impl2(l_rm2);
 		ds_map_destroy(l_rm2);
@@ -14107,122 +14400,156 @@ function live_room_start(){
 }
 
 if(live_enabled)
+function live_bits_gmlive_indexer_add_asset(l_name,l_a){
+	// live_bits_gmlive_indexer_add_asset(name:string, a:T)
+	/// @ignore
+	if(!is_string(l_name)||l_name==""){
+		live_bits_gmlive_indexer_blank_names_found+=1;
+		exit;
+	} else if(string_ord_at(l_name,1)==64){
+		exit;
+	}
+	live_api_asset_add(l_name,l_a);
+}
+
+if(live_enabled)
 function live_bits_gmlive_indexer_add_assets(){
 	// live_bits_gmlive_indexer_add_assets()
 	/// @ignore
+	live_bits_gmlive_indexer_blank_names_found=0;
 	var l_ids,l_id;
 	var l_hasAGI=false;
 	var l_magic;
 	try{
-		l_magic=asset_get_ids(asset_timeline);
+		l_magic=asset_get_ids;
 		l_hasAGI=true;
 	}catch(l__g){
 		l_magic={}
 		l_magic.asset_get_ids=false;
 	}
+	var l_name;
 	if(l_hasAGI){
 		l_ids=asset_get_ids(asset_sprite);
 		for(var l_i=0,l__g1=array_length(l_ids);l_i<l__g1;l_i++){
 			l_id=l_ids[l_i];
-			live_api_asset_add(sprite_get_name(l_id),l_id);
+			live_bits_gmlive_indexer_add_asset(sprite_get_name(l_id),l_id);
 		}
 	} else for(var l_i=0;sprite_exists(l_i);l_i++){
-		live_api_asset_add(sprite_get_name(l_i),l_i);
+		live_bits_gmlive_indexer_add_asset(sprite_get_name(l_i),l_i);
 	}
 	if(l_hasAGI){
 		l_ids=asset_get_ids(asset_sound);
 		for(var l_i=0,l__g1=array_length(l_ids);l_i<l__g1;l_i++){
 			l_id=l_ids[l_i];
-			live_api_asset_add(audio_get_name(l_id),l_id);
+			live_bits_gmlive_indexer_add_asset(audio_get_name(l_id),l_id);
 		}
 	} else for(var l_i=0;audio_exists(l_i);l_i++){
-		live_api_asset_add(audio_get_name(l_i),l_i);
+		live_bits_gmlive_indexer_add_asset(audio_get_name(l_i),l_i);
 	}
 	if(l_hasAGI){
 		l_ids=asset_get_ids(asset_font);
 		for(var l_i=0,l__g1=array_length(l_ids);l_i<l__g1;l_i++){
 			l_id=l_ids[l_i];
-			live_api_asset_add(font_get_name(l_id),l_id);
+			live_bits_gmlive_indexer_add_asset(font_get_name(l_id),l_id);
 		}
 	} else for(var l_i=0;font_exists(l_i);l_i++){
-		live_api_asset_add(font_get_name(l_i),l_i);
+		live_bits_gmlive_indexer_add_asset(font_get_name(l_i),l_i);
 	}
 	if(l_hasAGI){
 		l_ids=asset_get_ids(asset_object);
 		for(var l_i=0,l__g1=array_length(l_ids);l_i<l__g1;l_i++){
 			l_id=l_ids[l_i];
-			live_api_asset_add(object_get_name(l_id),l_id);
+			live_bits_gmlive_indexer_add_asset(object_get_name(l_id),l_id);
 		}
 	} else for(var l_i=0;object_exists(l_i);l_i++){
-		live_api_asset_add(object_get_name(l_i),l_i);
+		live_bits_gmlive_indexer_add_asset(object_get_name(l_i),l_i);
 	}
 	if(l_hasAGI){
 		l_ids=asset_get_ids(asset_room);
 		for(var l_i=0,l__g1=array_length(l_ids);l_i<l__g1;l_i++){
 			l_id=l_ids[l_i];
-			live_api_asset_add(room_get_name(l_id),l_id);
+			live_bits_gmlive_indexer_add_asset(room_get_name(l_id),l_id);
 		}
 	} else for(var l_i=0;room_exists(l_i);l_i++){
-		live_api_asset_add(room_get_name(l_i),l_i);
+		live_bits_gmlive_indexer_add_asset(room_get_name(l_i),l_i);
 	}
 	if(l_hasAGI){
 		l_ids=asset_get_ids(asset_path);
 		for(var l_i=0,l__g1=array_length(l_ids);l_i<l__g1;l_i++){
 			l_id=l_ids[l_i];
-			live_api_asset_add(path_get_name(l_id),l_id);
+			live_bits_gmlive_indexer_add_asset(path_get_name(l_id),l_id);
 		}
 	} else for(var l_i=0;path_exists(l_i);l_i++){
-		live_api_asset_add(path_get_name(l_i),l_i);
+		live_bits_gmlive_indexer_add_asset(path_get_name(l_i),l_i);
 	}
 	if(l_hasAGI){
 		l_ids=asset_get_ids(asset_tiles);
 		for(var l_i=0,l__g1=array_length(l_ids);l_i<l__g1;l_i++){
 			l_id=l_ids[l_i];
-			live_api_asset_add(tileset_get_name(l_id),l_id);
+			live_bits_gmlive_indexer_add_asset(tileset_get_name(l_id),l_id);
 		}
 	} else for(var l_i=0;gml_assets__tileset_tileset_impl__is_valid(l_i);l_i++){
-		live_api_asset_add(tileset_get_name(l_i),l_i);
+		live_bits_gmlive_indexer_add_asset(tileset_get_name(l_i),l_i);
 	}
 	if(l_hasAGI){
 		l_ids=asset_get_ids(asset_timeline);
 		for(var l_i=0,l__g1=array_length(l_ids);l_i<l__g1;l_i++){
 			l_id=l_ids[l_i];
-			live_api_asset_add(timeline_get_name(l_id),l_id);
+			live_bits_gmlive_indexer_add_asset(timeline_get_name(l_id),l_id);
 		}
 	} else for(var l_i=0;timeline_exists(l_i);l_i++){
-		live_api_asset_add(timeline_get_name(l_i),l_i);
+		live_bits_gmlive_indexer_add_asset(timeline_get_name(l_i),l_i);
 	}
 	if(l_hasAGI){
 		l_ids=asset_get_ids(asset_shader);
 		for(var l_i=0,l__g1=array_length(l_ids);l_i<l__g1;l_i++){
 			l_id=l_ids[l_i];
-			live_api_asset_add(shader_get_name(l_id),l_id);
+			live_bits_gmlive_indexer_add_asset(shader_get_name(l_id),l_id);
 		}
 	} else for(var l_i=0;gml_assets__shader_shader_impl__is_valid(l_i);l_i++){
-		live_api_asset_add(shader_get_name(l_i),l_i);
+		live_bits_gmlive_indexer_add_asset(shader_get_name(l_i),l_i);
 	}
 	if(l_hasAGI){
 		l_ids=asset_get_ids(asset_animationcurve);
 		for(var l_i=0,l__g1=array_length(l_ids);l_i<l__g1;l_i++){
 			l_id=l_ids[l_i];
-			live_api_asset_add(animcurve_get(l_id).name,l_id);
+			live_bits_gmlive_indexer_add_asset(animcurve_get(l_id).name,l_id);
 		}
 	} else for(var l_i=0;animcurve_exists(l_i);l_i++){
-		live_api_asset_add(animcurve_get(l_i).name,l_i);
+		live_bits_gmlive_indexer_add_asset(animcurve_get(l_i).name,l_i);
 	}
 	if(l_hasAGI){
 		l_ids=asset_get_ids(asset_sequence);
 		for(var l_i=0,l__g1=array_length(l_ids);l_i<l__g1;l_i++){
 			l_id=l_ids[l_i];
-			live_api_asset_add(sequence_get(l_id).name,l_id);
+			live_bits_gmlive_indexer_add_asset(sequence_get(l_id).name,l_id);
 		}
 	} else for(var l_i=0;sequence_exists(l_i);l_i++){
-		live_api_asset_add(sequence_get(l_i).name,l_i);
+		live_bits_gmlive_indexer_add_asset(sequence_get(l_i).name,l_i);
+	}
+	try{
+		if(l_hasAGI){
+			l_ids=asset_get_ids(asset_particlesystem);
+			for(var l_i=0,l__g1=array_length(l_ids);l_i<l__g1;l_i++){
+				l_id=l_ids[l_i];
+				live_bits_gmlive_indexer_add_asset(particle_get_info(l_id).name,l_id);
+			}
+		} else for(var l_i=0;particle_exists(l_i);l_i++){
+			live_bits_gmlive_indexer_add_asset(particle_get_info(l_i).name,l_i);
+		}
+	}catch(l__g){
+		
 	}
 	for(var l_i=0;l_i<256;l_i++){
 		var l_agn=audio_group_name(l_i);
-		if(l_agn==undefined||l_agn==""||l_agn=="<undefined>")break;
-		live_api_asset_add(l_agn,l_i);
+		if(!is_string(l_agn)||l_agn==""||l_agn=="<undefined>")break;
+		live_bits_gmlive_indexer_add_asset(l_agn,l_i);
+	}
+	if(live_bits_gmlive_indexer_blank_names_found>0){
+		var l_msg="Found "+string(live_bits_gmlive_indexer_blank_names_found)+" asset";
+		if(live_bits_gmlive_indexer_blank_names_found!=1)l_msg+="s";
+		l_msg+=" without names! Is \"Automatically remove unused assets when compiling\" enabled?";
+		live_log_script(l_msg,1);
 	}
 }
 
@@ -14235,11 +14562,11 @@ function live_bits_gmlive_indexer_add_scripts(){
 		if(!script_exists(l_k))break;
 		var l_name=script_get_name(l_k);
 		if(string_ord_at(l_name,1)==60)continue;
-		if(variable_struct_exists(live_api_func_map,l_name))continue;
+		if(variable_struct_exists(live_func_map,l_name))continue;
 		if(asset_get_index(l_name)!=l_k)continue;
-		var l_f=new live_api_func();
+		var l_f=new live_func();
 		l_f.h_init_mystery(l_name,l_k);
-		variable_struct_set(live_api_func_map,l_name,l_f);
+		variable_struct_set(live_func_map,l_name,l_f);
 	}
 	var l_scripts;
 	try{
@@ -14250,11 +14577,11 @@ function live_bits_gmlive_indexer_add_scripts(){
 	for(var l_i=0,l__g1=array_length(l_scripts);l_i<l__g1;l_i++){
 		var l_scr=l_scripts[l_i];
 		var l_name=script_get_name(l_scr);
-		if(variable_struct_exists(live_api_func_map,l_name))continue;
+		if(variable_struct_exists(live_func_map,l_name))continue;
 		if(asset_get_index(l_name)!=l_scr)continue;
-		var l_f=new live_api_func();
+		var l_f=new live_func();
 		l_f.h_init_mystery(l_name,l_scr);
-		variable_struct_set(live_api_func_map,l_name,l_f);
+		variable_struct_set(live_func_map,l_name,l_f);
 	}
 }
 
@@ -14368,7 +14695,9 @@ function live_action_list_print_action(l_act){
 			for(var l_k=1;l_k<l_argc;l_k++){
 				if(l_k>1)l_r+=", ";
 				var l_f=l_enumParams[l_k];
-				l_r+=l_f+": "+live_action_list_print_action_value(variable_struct_get(l_act,l_f));
+				var l_v=variable_struct_get(l_act,l_f);
+				if(string_copy(l_f,1,2)=="h_")l_f=string_delete(l_f,1,2);
+				l_r+=l_f+": "+live_action_list_print_action_value(l_v);
 			}
 			l_r+=")";
 		}
@@ -14404,12 +14733,12 @@ function live_action_list_print(l_this1){
 }
 
 if(live_enabled)
-function live_scope_create(l_actions,l_offset,l_args1,l_locals,l_self1,l_other1,l_next,l_program){
-	// live_scope_create(actions:live_action_list, offset:int, args:array<any>, locals:array<any>, self:any, other:any, next:live_scope, program:live_program)
+function live_thread_scope_create(l_actions,l_offset,l_args1,l_locals,l_self1,l_other1,l_next,l_program){
+	// live_thread_scope_create(actions:live_action_list, offset:int, args:array<any>, locals:array<any>, self:any, other:any, next:live_thread_scope, program:live_program)
 	/// @ignore
-	var l_this=[mt_live_scope];
-	array_copy(l_this,1,mq_live_scope,1,10);
-	/// @typedef {tuple<any,actions:live_action_list,offset:int,args:array<any>,locals:array<any>,stack:live_stack<any>,inst:live_stack<any>,with:live_with,xhdl:live_link<int>,program:live_program,next:live_scope>} live_scope
+	var l_this=[mt_live_thread_scope];
+	array_copy(l_this,1,mq_live_thread_scope,1,10);
+	/// @typedef {tuple<any,actions:live_action_list,offset:int,args:array<any>,locals:array<any>,stack:live_stack<any>,inst:live_stack<any>,with:live_with,xhdl:live_link<int>,program:live_program,next:live_thread_scope>} live_thread_scope
 	l_this[@8]=undefined;
 	l_this[@7]=undefined;
 	l_this[@5]=array_create(16);
@@ -15934,7 +16263,7 @@ function live_vm_impl_thread_construct_with80(l_f,l_w,l_i){
 
 if(live_enabled)
 function live_vm_group_alarm_on_alarm(l_th,l_act,l_scope,l_st){
-	// live_vm_group_alarm_on_alarm(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_alarm_on_alarm(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=l_z;
@@ -15945,7 +16274,7 @@ function live_vm_group_alarm_on_alarm(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_alarm_on_alarm_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_alarm_on_alarm_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_alarm_on_alarm_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-2;
 	l_st[@0]=(l_z-1);
@@ -15958,7 +16287,7 @@ function live_vm_group_alarm_on_alarm_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_alarm_on_alarm_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_alarm_on_alarm_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_alarm_on_alarm_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-2;
 	l_st[@0]=(l_z-1);
@@ -15975,7 +16304,7 @@ function live_vm_group_alarm_on_alarm_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_arg_on_arg_count(l_th,l_act,l_scope,l_st){
-	// live_vm_group_arg_on_arg_count(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_arg_on_arg_count(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0]+1;
 	if(l_i>=array_length(l_st))l_st[@array_length(l_st)*2]=0;
@@ -15986,7 +16315,7 @@ function live_vm_group_arg_on_arg_count(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_arg_on_arg_const(l_th,l_act,l_scope,l_st){
-	// live_vm_group_arg_on_arg_const(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_arg_on_arg_const(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_act.h_i;
 	var l_args1=l_scope[3];
@@ -16001,7 +16330,7 @@ function live_vm_group_arg_on_arg_const(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_arg_on_arg_const_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_arg_on_arg_const_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_arg_on_arg_const_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_act.h_i;
 	var l_args1=l_scope[3];
@@ -16017,7 +16346,7 @@ function live_vm_group_arg_on_arg_const_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_arg_on_arg_const_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_arg_on_arg_const_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_arg_on_arg_const_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_o=l_act.h_o;
 	var l_i=l_act.h_i;
@@ -16036,7 +16365,7 @@ function live_vm_group_arg_on_arg_const_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_arg_on_arg_index(l_th,l_act,l_scope,l_st){
-	// live_vm_group_arg_on_arg_index(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_arg_on_arg_index(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	var l_k=l_st[l_z];
@@ -16050,7 +16379,7 @@ function live_vm_group_arg_on_arg_index(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_arg_on_arg_index_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_arg_on_arg_index_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_arg_on_arg_index_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v,l_k;
 	var l_z=l_st[0]-1;
@@ -16069,7 +16398,7 @@ function live_vm_group_arg_on_arg_index_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_arg_on_arg_index_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_arg_on_arg_index_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_arg_on_arg_index_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_o=l_act.h_o;
 	var l_v,l_k;
@@ -16092,7 +16421,7 @@ function live_vm_group_arg_on_arg_index_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_array_on_index(l_th,l_act,l_scope,l_st){
-	// live_vm_group_array_on_index(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_array_on_index(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=l_z;
@@ -16103,7 +16432,7 @@ function live_vm_group_array_on_index(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_array_on_index_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_array_on_index_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_array_on_index_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-2;
 	l_st[@0]=(l_z-1);
@@ -16116,7 +16445,7 @@ function live_vm_group_array_on_index_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_array_on_index_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_array_on_index_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_array_on_index_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-2;
 	l_st[@0]=(l_z-1);
@@ -16132,7 +16461,7 @@ function live_vm_group_array_on_index_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_array_on_index2d(l_th,l_act,l_scope,l_st){
-	// live_vm_group_array_on_index2d(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_array_on_index2d(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_a;
 	var l_z=l_st[0]-2;
@@ -16146,7 +16475,7 @@ function live_vm_group_array_on_index2d(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_array_on_index2d_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_array_on_index2d_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_array_on_index2d_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_arr;
 	var l_z=l_st[0]-3;
@@ -16162,7 +16491,7 @@ function live_vm_group_array_on_index2d_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_array_on_index2d_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_array_on_index2d_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_array_on_index2d_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-3;
 	l_st[@0]=(l_z-1);
@@ -16199,7 +16528,7 @@ function live_vm_group_call_call_value(l_th,l_act,l_v1,l_argArray,l_argOffset,l_
 
 if(live_enabled)
 function live_vm_group_call_on_call_script(l_th,l_act,l_scope,l_st){
-	// live_vm_group_call_on_call_script(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_call_on_call_script(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_scr=l_act.h_script;
 	var l_n=l_act.h_argc;
@@ -16209,15 +16538,15 @@ function live_vm_group_call_on_call_script(l_th,l_act,l_scope,l_st){
 	array_copy(l_st,l_k+1,live_stack_fill_value_arr,0,l_n);
 	l_st[@0]=l_k;
 	var l_args1=l_arr;
-	live_value_list_pad_to_size_with_null(l_args1,l_scr.h_arguments);
+	live_value_list_pad_to_size_with_null(l_args1,l_scr.h_max_args);
 	var l_inst=l_scope[6];
-	l_th.h_scope=live_scope_create(l_scr.h_actions,0,l_args1,array_create(l_scr.h_locals),l_inst[l_inst[0]],l_inst[l_inst[0]-1],l_scope,l_scope[9]);
+	l_th.h_scope=live_thread_scope_create(l_scr.h_actions,0,l_args1,array_create(l_scr.h_locals),l_inst[l_inst[0]],l_inst[l_inst[0]-1],l_scope,l_scope[9]);
 	return 3;
 }
 
 if(live_enabled)
 function live_vm_group_call_on_call_script_id(l_th,l_act,l_scope,l_stack){
-	// live_vm_group_call_on_call_script_id(th:live_thread, act:live_action, scope:live_scope, stack:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_call_on_call_script_id(th:live_thread, act:live_action, scope:live_thread_scope, stack:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_n=l_act.h_argc;
 	var l_v1=l_stack[l_stack[0]-l_n];
@@ -16229,7 +16558,7 @@ function live_vm_group_call_on_call_script_id(l_th,l_act,l_scope,l_stack){
 
 if(live_enabled)
 function live_vm_group_call_on_call_field(l_th,l_act,l_scope,l_stack){
-	// live_vm_group_call_on_call_field(th:live_thread, act:live_action, scope:live_scope, stack:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_call_on_call_field(th:live_thread, act:live_action, scope:live_thread_scope, stack:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_s=l_act.h_field;
 	var l_n=l_act.h_argc;
@@ -16289,7 +16618,7 @@ function live_vm_group_call_on_call_field(l_th,l_act,l_scope,l_stack){
 
 if(live_enabled)
 function live_vm_group_call_on_construct(l_th,l_act,l_scope,l_stack){
-	// live_vm_group_call_on_construct(th:live_thread, act:live_action, scope:live_scope, stack:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_call_on_construct(th:live_thread, act:live_action, scope:live_thread_scope, stack:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l__argc=l_act.h_argc;
 	var l_args1=live_stack_pop_multi(l_stack,l__argc+1);
@@ -16306,7 +16635,7 @@ function live_vm_group_call_on_construct(l_th,l_act,l_scope,l_stack){
 			l_ctx=(l_isCtr?method_get_self(l_v1):undefined);
 		}
 		if(l_isCtr){
-			with (new vm_v2_GmlStructBase()) {
+			with (new live_constructor()) {
 				live_std_gml_internal_ArrayImpl_shift(l_args1);
 				var l_args2=l_args1;
 				var l_self1=self;
@@ -16327,7 +16656,7 @@ function live_vm_group_call_on_construct(l_th,l_act,l_scope,l_stack){
 						l_pg=variable_struct_get(l_ctx,"live:program");
 						if(l_pg==undefined)show_error("It would appear that you've re-bound a GMLive function to a different scope. Please use live_method() rather than method() to do so.",true);
 					}
-					live_custom_self=l_self1;
+					live_custom_self=(l_self1!=undefined?l_self1:other);
 					live_custom_other=other;
 					var l_th1=l_pg.h_call_v(variable_struct_get(l_ctx,"live:function"),l_args2,false);
 					if(l_th1==undefined){
@@ -16355,7 +16684,7 @@ function live_vm_group_call_on_construct(l_th,l_act,l_scope,l_stack){
 
 if(live_enabled)
 function live_vm_group_call_on_call_script_with_array(l_th,l_act,l_scope,l_stack){
-	// live_vm_group_call_on_call_script_with_array(th:live_thread, act:live_action, scope:live_scope, stack:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_call_on_call_script_with_array(th:live_thread, act:live_action, scope:live_thread_scope, stack:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v1,l_arr;
 	var l_z=l_stack[0]-1;
@@ -16370,7 +16699,7 @@ function live_vm_group_call_on_call_script_with_array(l_th,l_act,l_scope,l_stack
 
 if(live_enabled)
 function live_vm_group_call_on_call_func(l_th,l_act,l_scope,l_stack){
-	// live_vm_group_call_on_call_func(th:live_thread, act:live_action, scope:live_scope, stack:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_call_on_call_func(th:live_thread, act:live_action, scope:live_thread_scope, stack:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l__func=l_act.h_func;
 	var l__argc=l_act.h_argc;
@@ -16379,7 +16708,7 @@ function live_vm_group_call_on_call_func(l_th,l_act,l_scope,l_stack){
 	var l_k=l_stack[0]-l__argc;
 	l_stack[@0]=l_k;
 	l_k++;
-	if(live_vm_v2_thread_group_call_gml23_funcs[l__inst+7](l_th,l_act,l__func,l_stack,l_k,l__argc)){
+	if(live_vm_v2_thread_group_call_gml23_funcs[l__inst+-(-7)](l_th,l_act,l__func,l_stack,l_k,l__argc)){
 		if(l__out){
 			var l_i=l_stack[0]+1;
 			if(l_i>=array_length(l_stack))l_stack[@array_length(l_stack)*2]=0;
@@ -16391,12 +16720,12 @@ function live_vm_group_call_on_call_func(l_th,l_act,l_scope,l_stack){
 	return 0;
 }
 
-function vm_v2_GmlStructBase()constructor{
-	/// vm_v2_GmlStructBase()
-	if(live_enabled){
-		
-	}
-	static __class__=mt_vm_v2_GmlStructBase;
+if(live_enabled)
+function live_constructor()constructor{
+	// live_constructor()
+	/// @ignore
+	
+	static __class__=mt_live_constructor;
 }
 
 if(live_enabled)
@@ -16404,15 +16733,23 @@ function live_vm_v2_thread_group_call_gml23_init(){
 	// live_vm_v2_thread_group_call_gml23_init()->array<vm_v2_GmlThreadGroupCallGML_func>
 	/// @ignore
 	var l_arr=[];
-	for(var l__=0,l__g1=3-(-7)+1;l__<l__g1;l__++){
-		array_push(l_arr,live_vm_v2_thread_group_call_gml23_call_unknown);
-	}
-	l_arr[@0+7]=live_vm_v2_thread_group_call_gml23_call_basic;
-	l_arr[@3+7]=live_vm_v2_thread_group_call_gml23_call_self_other_soft;
-	l_arr[@2+7]=live_vm_v2_thread_group_call_gml23_call_self_other_soft;
-	l_arr[@1+7]=live_vm_v2_thread_group_call_gml23_call_self;
-	l_arr[@-5+7]=live_vm_v2_thread_group_call_gml23_call_raw;
-	l_arr[@-6+7]=live_vm_v2_thread_group_call_gml23_call_construct;
+	array_push(l_arr,live_vm_v2_thread_group_call_gml23_call_unknown);
+	array_push(l_arr,live_vm_v2_thread_group_call_gml23_call_unknown);
+	array_push(l_arr,live_vm_v2_thread_group_call_gml23_call_unknown);
+	array_push(l_arr,live_vm_v2_thread_group_call_gml23_call_unknown);
+	array_push(l_arr,live_vm_v2_thread_group_call_gml23_call_unknown);
+	array_push(l_arr,live_vm_v2_thread_group_call_gml23_call_unknown);
+	array_push(l_arr,live_vm_v2_thread_group_call_gml23_call_unknown);
+	array_push(l_arr,live_vm_v2_thread_group_call_gml23_call_unknown);
+	array_push(l_arr,live_vm_v2_thread_group_call_gml23_call_unknown);
+	array_push(l_arr,live_vm_v2_thread_group_call_gml23_call_unknown);
+	array_push(l_arr,live_vm_v2_thread_group_call_gml23_call_unknown);
+	l_arr[@0+-(-7)]=live_vm_v2_thread_group_call_gml23_call_basic;
+	l_arr[@3+-(-7)]=live_vm_v2_thread_group_call_gml23_call_self_other_soft;
+	l_arr[@2+-(-7)]=live_vm_v2_thread_group_call_gml23_call_self_other_soft;
+	l_arr[@1+-(-7)]=live_vm_v2_thread_group_call_gml23_call_self;
+	l_arr[@-5+-(-7)]=live_vm_v2_thread_group_call_gml23_call_raw;
+	l_arr[@-6+-(-7)]=live_vm_v2_thread_group_call_gml23_call_construct;
 	return l_arr;
 }
 
@@ -16508,7 +16845,7 @@ function live_vm_v2_thread_group_call_gml23_call_raw(l_th,l_act,l_func,l_array1,
 
 if(live_enabled)
 function live_vm_group_ensure_plus_on_ensure_array_for_local(l_th,l_act,l_scope,l_st){
-	// live_vm_group_ensure_plus_on_ensure_array_for_local(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_ensure_plus_on_ensure_array_for_local(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_ind=l_act.h_ind;
 	var l_locals=l_scope[4];
@@ -16526,7 +16863,7 @@ function live_vm_group_ensure_plus_on_ensure_array_for_local(l_th,l_act,l_scope,
 
 if(live_enabled)
 function live_vm_group_ensure_plus_on_ensure_array_for_global(l_th,l_act,l_scope,l_st){
-	// live_vm_group_ensure_plus_on_ensure_array_for_global(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_ensure_plus_on_ensure_array_for_global(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_name=l_act.h_name;
 	var l_val=variable_global_get(l_name);
@@ -16543,7 +16880,7 @@ function live_vm_group_ensure_plus_on_ensure_array_for_global(l_th,l_act,l_scope
 
 if(live_enabled)
 function live_vm_group_ensure_plus_on_ensure_array_for_field(l_th,l_act,l_scope,l_st){
-	// live_vm_group_ensure_plus_on_ensure_array_for_field(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_ensure_plus_on_ensure_array_for_field(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_name=l_act.h_field;
 	var l_z=l_st[0];
@@ -16559,7 +16896,7 @@ function live_vm_group_ensure_plus_on_ensure_array_for_field(l_th,l_act,l_scope,
 
 if(live_enabled)
 function live_vm_group_ensure_plus_on_ensure_array_for_index(l_th,l_act,l_scope,l_st){
-	// live_vm_group_ensure_plus_on_ensure_array_for_index(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_ensure_plus_on_ensure_array_for_index(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=l_z;
@@ -16583,7 +16920,7 @@ function live_vm_group_ensure_plus_on_ensure_array_for_index(l_th,l_act,l_scope,
 
 if(live_enabled)
 function live_vm_group_ensure_plus_on_ensure_array_for_index2d(l_th,l_act,l_scope,l_st){
-	// live_vm_group_ensure_plus_on_ensure_array_for_index2d(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_ensure_plus_on_ensure_array_for_index2d(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-2;
 	l_st[@0]=l_z;
@@ -16621,7 +16958,7 @@ function live_vm_group_ensure_plus_on_ensure_array_for_index2d(l_th,l_act,l_scop
 
 if(live_enabled)
 function live_vm_group_env_on_env(l_th,l_act,l_scope,l_st){
-	// live_vm_group_env_on_env(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_env_on_env(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=l_act.h_f(false,undefined);
 	var l_i=l_st[0]+1;
@@ -16633,7 +16970,7 @@ function live_vm_group_env_on_env(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_env_on_env_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_env_on_env_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_env_on_env_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0];
 	var l_r=l_st[l_i];
@@ -16645,7 +16982,7 @@ function live_vm_group_env_on_env_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_env_on_env_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_env_on_env_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_env_on_env_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_op=l_act.h_o;
 	var l_fn=l_act.h_f;
@@ -16661,7 +16998,7 @@ function live_vm_group_env_on_env_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_env_on_env1d(l_th,l_act,l_scope,l_st){
-	// live_vm_group_env_on_env1d(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_env_on_env1d(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_fn=l_act.h_f;
 	var l_z=l_st[0];
@@ -16672,7 +17009,7 @@ function live_vm_group_env_on_env1d(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_env_on_env1d_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_env_on_env1d_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_env_on_env1d_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_fn=l_act.h_f;
 	var l_i,l_v;
@@ -16688,7 +17025,7 @@ function live_vm_group_env_on_env1d_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_env_on_env1d_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_env_on_env1d_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_env_on_env1d_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_o=l_act.h_o;
 	var l_fn=l_act.h_f;
@@ -16708,7 +17045,7 @@ function live_vm_group_env_on_env1d_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_fast_call_on_call_func0(l_th,l_act,l_scope,l_st){
-	// live_vm_group_fast_call_on_call_func0(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_fast_call_on_call_func0(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_act.h_func();
 	return 0;
@@ -16716,7 +17053,7 @@ function live_vm_group_fast_call_on_call_func0(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_fast_call_on_call_func0o(l_th,l_act,l_scope,l_st){
-	// live_vm_group_fast_call_on_call_func0o(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_fast_call_on_call_func0o(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=l_act.h_func();
 	var l_i=l_st[0]+1;
@@ -16728,7 +17065,7 @@ function live_vm_group_fast_call_on_call_func0o(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_fast_call_on_call_func1(l_th,l_act,l_scope,l_st){
-	// live_vm_group_fast_call_on_call_func1(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_fast_call_on_call_func1(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l__func=l_act.h_func;
 	var l_i=l_st[0];
@@ -16741,7 +17078,7 @@ function live_vm_group_fast_call_on_call_func1(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_fast_call_on_call_func1o(l_th,l_act,l_scope,l_st){
-	// live_vm_group_fast_call_on_call_func1o(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_fast_call_on_call_func1o(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	l_st[@l_z]=l_act.h_func(l_st[l_z]);
@@ -16750,7 +17087,7 @@ function live_vm_group_fast_call_on_call_func1o(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_fast_call_on_call_func2(l_th,l_act,l_scope,l_st){
-	// live_vm_group_fast_call_on_call_func2(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_fast_call_on_call_func2(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -16762,7 +17099,7 @@ function live_vm_group_fast_call_on_call_func2(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_fast_call_on_call_func2o(l_th,l_act,l_scope,l_st){
-	// live_vm_group_fast_call_on_call_func2o(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_fast_call_on_call_func2o(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=l_z;
@@ -16773,7 +17110,7 @@ function live_vm_group_fast_call_on_call_func2o(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_fast_call_on_call_func3(l_th,l_act,l_scope,l_st){
-	// live_vm_group_fast_call_on_call_func3(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_fast_call_on_call_func3(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-2;
 	l_st[@0]=(l_z-1);
@@ -16786,7 +17123,7 @@ function live_vm_group_fast_call_on_call_func3(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_fast_call_on_call_func3o(l_th,l_act,l_scope,l_st){
-	// live_vm_group_fast_call_on_call_func3o(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_fast_call_on_call_func3o(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-2;
 	l_st[@0]=l_z;
@@ -16798,7 +17135,7 @@ function live_vm_group_fast_call_on_call_func3o(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_fast_call_on_call_func4(l_th,l_act,l_scope,l_st){
-	// live_vm_group_fast_call_on_call_func4(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_fast_call_on_call_func4(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-3;
 	l_st[@0]=(l_z-1);
@@ -16812,7 +17149,7 @@ function live_vm_group_fast_call_on_call_func4(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_fast_call_on_call_func4o(l_th,l_act,l_scope,l_st){
-	// live_vm_group_fast_call_on_call_func4o(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_fast_call_on_call_func4o(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-3;
 	l_st[@0]=l_z;
@@ -16825,7 +17162,7 @@ function live_vm_group_fast_call_on_call_func4o(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local0(l_th,l_act,l_scope,l_st){
-	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local0(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local0(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(l_act.__enumIndex__==77)l_act.h_func(l_scope[4][l_act.h_local]);
 	return 0;
@@ -16833,7 +17170,7 @@ function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local0(l
 
 if(live_enabled)
 function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local0o(l_th,l_act,l_scope,l_st){
-	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local0o(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local0o(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(l_act.__enumIndex__==78){
 		var l_v=l_act.h_func(l_scope[4][l_act.h_local]);
@@ -16847,7 +17184,7 @@ function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local0o(
 
 if(live_enabled)
 function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local1(l_th,l_act,l_scope,l_st){
-	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local1(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local1(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(l_act.__enumIndex__==79){
 		var l__func=l_act.h_func;
@@ -16863,7 +17200,7 @@ function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local1(l
 
 if(live_enabled)
 function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local1o(l_th,l_act,l_scope,l_st){
-	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local1o(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local1o(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(l_act.__enumIndex__==80){
 		var l_z=l_st[0];
@@ -16874,7 +17211,7 @@ function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local1o(
 
 if(live_enabled)
 function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local2(l_th,l_act,l_scope,l_st){
-	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local2(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local2(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(l_act.__enumIndex__==81){
 		var l_z=l_st[0]-1;
@@ -16888,7 +17225,7 @@ function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local2(l
 
 if(live_enabled)
 function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local2o(l_th,l_act,l_scope,l_st){
-	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local2o(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local2o(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(l_act.__enumIndex__==82){
 		var l_z=l_st[0]-1;
@@ -16901,7 +17238,7 @@ function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local2o(
 
 if(live_enabled)
 function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local3(l_th,l_act,l_scope,l_st){
-	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local3(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local3(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(l_act.__enumIndex__==83){
 		var l_z=l_st[0]-2;
@@ -16916,7 +17253,7 @@ function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local3(l
 
 if(live_enabled)
 function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local3o(l_th,l_act,l_scope,l_st){
-	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local3o(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local3o(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(l_act.__enumIndex__==84){
 		var l_z=l_st[0]-2;
@@ -16930,7 +17267,7 @@ function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local3o(
 
 if(live_enabled)
 function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local4(l_th,l_act,l_scope,l_st){
-	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local4(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local4(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(l_act.__enumIndex__==85){
 		var l_z=l_st[0]-3;
@@ -16946,7 +17283,7 @@ function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local4(l
 
 if(live_enabled)
 function live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local4o(l_th,l_act,l_scope,l_st){
-	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local4o(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_v2_thread_group_fast_call_with_local_on_call_func_with_local4o(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	if(l_act.__enumIndex__==86){
 		var l_z=l_st[0]-3;
@@ -16980,7 +17317,7 @@ function live_vm_group_field_dump_no_var(l_th,l_act,l_ctx,l_fd){
 
 if(live_enabled)
 function live_vm_group_field_on_field(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_field(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_field(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_s=l_act.h_fd;
 	var l_z=l_st[0];
@@ -17007,7 +17344,7 @@ function live_vm_group_field_on_field(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_field_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_field_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_field_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_varname=l_act.h_fd;
 	var l_z=l_st[0]-1;
@@ -17042,7 +17379,7 @@ function live_vm_group_field_on_field_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_fast_field_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_fast_field_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_fast_field_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=(l_z-1);
@@ -17055,7 +17392,7 @@ function live_vm_group_field_on_fast_field_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_field_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_field_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_field_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_o=l_act.h_o;
 	var l_s=l_act.h_fd;
@@ -17117,7 +17454,7 @@ function live_vm_group_field_on_field_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_self_field(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_self_field(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_self_field(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l__field=l_act.h_fd;
 	var l_this1=l_scope[6];
@@ -17145,7 +17482,7 @@ function live_vm_group_field_on_self_field(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_self_field_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_self_field_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_self_field_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l__field=l_act.h_fd;
 	var l_this1=l_scope[6];
@@ -17155,7 +17492,7 @@ function live_vm_group_field_on_self_field_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_self_field_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_self_field_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_self_field_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l__op=l_act.h_o;
 	var l__field=l_act.h_fd;
@@ -17182,7 +17519,7 @@ function live_vm_group_field_on_self_field_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_fast_self_field(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_fast_self_field(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_fast_self_field(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_this1=l_scope[6];
 	var l_v=l_act.h_getter(l_this1[l_this1[0]]);
@@ -17195,7 +17532,7 @@ function live_vm_group_field_on_fast_self_field(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_fast_self_field_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_fast_self_field_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_fast_self_field_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l__setter=l_act.h_setter;
 	var l_this1=l_scope[6];
@@ -17205,7 +17542,7 @@ function live_vm_group_field_on_fast_self_field_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_fast_self_field_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_fast_self_field_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_fast_self_field_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_this1=l_scope[6];
 	var l_obj=l_this1[l_this1[0]];
@@ -17215,7 +17552,7 @@ function live_vm_group_field_on_fast_self_field_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_local_field(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_local_field(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_local_field(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_act.h_localIndex;
 	var l__field=l_act.h_fd;
@@ -17243,7 +17580,7 @@ function live_vm_group_field_on_local_field(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_local_field_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_local_field_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_local_field_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	variable_struct_set(l_scope[4][l_act.h_localIndex],l_act.h_fd,live_stack_pop(l_st));
 	return 0;
@@ -17251,7 +17588,7 @@ function live_vm_group_field_on_local_field_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_local_field_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_local_field_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_local_field_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_act.h_localIndex;
 	var l__op=l_act.h_o;
@@ -17277,7 +17614,7 @@ function live_vm_group_field_on_local_field_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_fast_local_field(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_fast_local_field(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_fast_local_field(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_v=l_act.h_getter(l_scope[4][l_act.h_localIndex]);
 	var l_i=l_st[0]+1;
@@ -17289,7 +17626,7 @@ function live_vm_group_field_on_fast_local_field(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_fast_local_field_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_fast_local_field_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_fast_local_field_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_act.h_setter(l_scope[4][l_act.h_localIndex],live_stack_pop(l_st));
 	return 0;
@@ -17297,7 +17634,7 @@ function live_vm_group_field_on_fast_local_field_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_fast_local_field_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_fast_local_field_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_fast_local_field_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_obj=l_scope[4][l_act.h_localIndex];
 	l_act.h_setter(l_obj,live_vm_group_op_funcs[l_act.h_o](l_act.h_getter(l_obj),live_stack_pop(l_st)));
@@ -17306,7 +17643,7 @@ function live_vm_group_field_on_fast_local_field_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_in(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_in(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_in(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_not=l_act.h_not;
 	var l_z=l_st[0]-1;
@@ -17325,7 +17662,7 @@ function live_vm_group_field_on_in(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_field_on_in_const(l_th,l_act,l_scope,l_st){
-	// live_vm_group_field_on_in_const(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_field_on_in_const(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	l_st[@l_z]=l_act.h_not!=variable_struct_exists(l_st[l_z],l_act.h_field);
@@ -17334,7 +17671,7 @@ function live_vm_group_field_on_in_const(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_global_on_global(l_th,l_act,l_scope,l_st){
-	// live_vm_group_global_on_global(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_global_on_global(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_s=l_act.h_fd;
 	if(variable_global_exists(l_s)){
@@ -17349,7 +17686,7 @@ function live_vm_group_global_on_global(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_global_on_global_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_global_on_global_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_global_on_global_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0];
 	var l_r=l_st[l_i];
@@ -17361,7 +17698,7 @@ function live_vm_group_global_on_global_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_global_on_global_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_global_on_global_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_global_on_global_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_o=l_act.h_o;
 	var l_s=l_act.h_fd;
@@ -17377,7 +17714,7 @@ function live_vm_group_global_on_global_aop(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_jump(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_jump(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_jump(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[@2]=l_act.h_p;
 	return 2;
@@ -17385,7 +17722,7 @@ function live_vm_group_jump_on_jump(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_jump_if(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_jump_if(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_jump_if(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_p=l_act.h_p;
 	var l_i=l_st[0];
@@ -17401,7 +17738,7 @@ function live_vm_group_jump_on_jump_if(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_jump_unless(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_jump_unless(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_jump_unless(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_p=l_act.h_p;
 	var l_i=l_st[0];
@@ -17417,7 +17754,7 @@ function live_vm_group_jump_on_jump_unless(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_bool_and(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_bool_and(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_bool_and(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_p=l_act.h_p;
 	if(l_st[l_st[0]]){
@@ -17433,7 +17770,7 @@ function live_vm_group_jump_on_bool_and(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_bool_or(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_bool_or(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_bool_or(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_p=l_act.h_p;
 	if(l_st[l_st[0]]){
@@ -17449,7 +17786,7 @@ function live_vm_group_jump_on_bool_or(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_switch(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_switch(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_switch(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_jt=l_act.h_jumptable;
 	var l_p=l_act.h_defaultPos;
@@ -17481,7 +17818,7 @@ function live_vm_group_jump_on_switch(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_switch_case(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_switch_case(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_switch_case(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_p=l_act.h_p;
 	var l_i=l_st[0];
@@ -17498,7 +17835,7 @@ function live_vm_group_jump_on_switch_case(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_null_co(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_null_co(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_null_co(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_p=l_act.h_p;
 	var l_val=l_st[l_st[0]];
@@ -17511,7 +17848,7 @@ function live_vm_group_jump_on_null_co(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_repeat_pre(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_repeat_pre(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_repeat_pre(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_p=l_act.h_p;
 	var l_val=l_st[l_st[0]];
@@ -17529,7 +17866,7 @@ function live_vm_group_jump_on_repeat_pre(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_repeat_jump(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_repeat_jump(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_repeat_jump(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_p=l_act.h_p;
 	var l_f=l_st[l_st[0]]-1;
@@ -17543,7 +17880,7 @@ function live_vm_group_jump_on_repeat_jump(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_break(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_break(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_break(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[@2]=l_act.h_lp;
 	return 2;
@@ -17551,7 +17888,7 @@ function live_vm_group_jump_on_break(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_continue(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_continue(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_continue(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[@2]=l_act.h_lp;
 	return 2;
@@ -17559,7 +17896,7 @@ function live_vm_group_jump_on_continue(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_return(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_return(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_return(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0];
 	var l_r=l_st[l_i];
@@ -17572,7 +17909,7 @@ function live_vm_group_jump_on_return(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_jump_on_return_const(l_th,l_act,l_scope,l_st){
-	// live_vm_group_jump_on_return_const(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_jump_on_return_const(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_th.h_result=l_act.h_val;
 	l_scope[@2]=ds_list_size(l_scope[1]);
@@ -17581,7 +17918,7 @@ function live_vm_group_jump_on_return_const(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_literal_on_undefined(l_th,l_act,l_scope,l_st){
-	// live_vm_group_literal_on_undefined(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_literal_on_undefined(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0]+1;
 	if(l_i>=array_length(l_st))l_st[@array_length(l_st)*2]=0;
@@ -17592,7 +17929,7 @@ function live_vm_group_literal_on_undefined(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_literal_on_number(l_th,l_act,l_scope,l_st){
-	// live_vm_group_literal_on_number(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_literal_on_number(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0]+1;
 	if(l_i>=array_length(l_st))l_st[@array_length(l_st)*2]=0;
@@ -17603,7 +17940,7 @@ function live_vm_group_literal_on_number(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_literal_on_cstring(l_th,l_act,l_scope,l_st){
-	// live_vm_group_literal_on_cstring(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_literal_on_cstring(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0]+1;
 	if(l_i>=array_length(l_st))l_st[@array_length(l_st)*2]=0;
@@ -17614,7 +17951,7 @@ function live_vm_group_literal_on_cstring(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_literal_on_const(l_th,l_act,l_scope,l_st){
-	// live_vm_group_literal_on_const(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_literal_on_const(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0]+1;
 	if(l_i>=array_length(l_st))l_st[@array_length(l_st)*2]=0;
@@ -17625,7 +17962,7 @@ function live_vm_group_literal_on_const(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_literal_on_self(l_th,l_act,l_scope,l_st){
-	// live_vm_group_literal_on_self(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_literal_on_self(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_inst=l_scope[6];
 	var l_i=l_st[0]+1;
@@ -17637,7 +17974,7 @@ function live_vm_group_literal_on_self(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_literal_on_other(l_th,l_act,l_scope,l_st){
-	// live_vm_group_literal_on_other(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_literal_on_other(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_inst=l_scope[6];
 	var l_i=l_st[0]+1;
@@ -17649,7 +17986,7 @@ function live_vm_group_literal_on_other(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_literal_on_result(l_th,l_act,l_scope,l_st){
-	// live_vm_group_literal_on_result(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_literal_on_result(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0]+1;
 	if(l_i>=array_length(l_st))l_st[@array_length(l_st)*2]=0;
@@ -17660,7 +17997,7 @@ function live_vm_group_literal_on_result(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_literal_on_array_decl(l_th,l_act,l_scope,l_st){
-	// live_vm_group_literal_on_array_decl(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_literal_on_array_decl(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_n=l_act.h_size;
 	var l_arr=[];
@@ -17677,7 +18014,7 @@ function live_vm_group_literal_on_array_decl(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_literal_on_object_decl(l_th,l_act,l_scope,l_stack){
-	// live_vm_group_literal_on_object_decl(th:live_thread, act:live_action, scope:live_scope, stack:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_literal_on_object_decl(th:live_thread, act:live_action, scope:live_thread_scope, stack:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_fields=l_act.h_fields;
 	var l_obj={}
@@ -17700,7 +18037,7 @@ function live_vm_group_literal_on_object_decl(l_th,l_act,l_scope,l_stack){
 
 if(live_enabled)
 function live_vm_group_local_on_local(l_th,l_act,l_scope,l_st){
-	// live_vm_group_local_on_local(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_local_on_local(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i1=l_st[0]+1;
 	if(l_i1>=array_length(l_st))l_st[@array_length(l_st)*2]=0;
@@ -17711,7 +18048,7 @@ function live_vm_group_local_on_local(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_local_on_local_set(l_th,l_act,l_scope,l_st){
-	// live_vm_group_local_on_local_set(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_local_on_local_set(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i1=l_st[0];
 	var l_r=l_st[l_i1];
@@ -17723,7 +18060,7 @@ function live_vm_group_local_on_local_set(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_local_on_local_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_local_on_local_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_local_on_local_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_op=l_act.h_o;
 	var l_i=l_act.h_i;
@@ -17894,7 +18231,7 @@ function live_vm_group_op_impl(){
 
 if(live_enabled)
 function live_vm_group_op_on_bin_op(l_th,l_act,l_scope,l_st){
-	// live_vm_group_op_on_bin_op(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_op_on_bin_op(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=l_z;
@@ -17905,7 +18242,7 @@ function live_vm_group_op_on_bin_op(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_op_on_un_op(l_th,l_act,l_scope,l_st){
-	// live_vm_group_op_on_un_op(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_op_on_un_op(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	switch(l_act.h_o){
@@ -17918,7 +18255,7 @@ function live_vm_group_op_on_un_op(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_op_on_equ_op(l_th,l_act,l_scope,l_st){
-	// live_vm_group_op_on_equ_op(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_op_on_equ_op(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=l_z;
@@ -17929,7 +18266,7 @@ function live_vm_group_op_on_equ_op(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_op_on_neq_op(l_th,l_act,l_scope,l_st){
-	// live_vm_group_op_on_neq_op(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_op_on_neq_op(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=l_z;
@@ -17940,7 +18277,7 @@ function live_vm_group_op_on_neq_op(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_op_on_add_int(l_th,l_act,l_scope,l_st){
-	// live_vm_group_op_on_add_int(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_op_on_add_int(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0];
 	l_st[@l_z]=l_st[l_z]+l_act.h_i;
@@ -17949,7 +18286,7 @@ function live_vm_group_op_on_add_int(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_op_on_concat(l_th,l_act,l_scope,l_st){
-	// live_vm_group_op_on_concat(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_op_on_concat(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_z=l_st[0]-1;
 	l_st[@0]=l_z;
@@ -17964,7 +18301,7 @@ function live_vm_group_op_on_concat(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_op_on_ds_aop(l_th,l_act,l_scope,l_st){
-	// live_vm_group_op_on_ds_aop(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_op_on_ds_aop(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l__o=l_act.h_o;
 	var l_setterArgc=l_act.h_argc;
@@ -17986,20 +18323,8 @@ function live_vm_group_op_on_ds_aop(l_th,l_act,l_scope,l_st){
 }
 
 if(live_enabled)
-function live_vm_group_special_on_wait(l_th,l_act,l_scope,l_st){
-	// live_vm_group_special_on_wait(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
-	/// @ignore
-	var l_t=live_stack_pop(l_st);
-	l_th.h_status=5;
-	l_th.h_wait_time=(is_numeric(l_t)?l_t:0);
-	ds_list_add(l_scope[9].h_wait_list,l_th);
-	return 1;
-	return 0;
-}
-
-if(live_enabled)
 function live_vm_group_special_on_fork(l_th,l_act,l_scope,l_st){
-	// live_vm_group_special_on_fork(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_special_on_fork(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_out=l_act.h_out;
 	if(l_out)live_stack_push(l_st,1);
@@ -18010,7 +18335,7 @@ function live_vm_group_special_on_fork(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_special_on_try(l_th,l_act,l_scope,l_st){
-	// live_vm_group_special_on_try(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_special_on_try(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[@8]=new live_link(l_act.h_hdl,l_scope[8]);
 	return 0;
@@ -18018,7 +18343,7 @@ function live_vm_group_special_on_try(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_special_on_catch(l_th,l_act,l_scope,l_st){
-	// live_vm_group_special_on_catch(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_special_on_catch(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[@8]=l_scope[8].h_next;
 	l_scope[4][@l_act.h_v]=l_th.h_error_text;
@@ -18028,7 +18353,7 @@ function live_vm_group_special_on_catch(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_special_on_finally(l_th,l_act,l_scope,l_st){
-	// live_vm_group_special_on_finally(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_special_on_finally(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	l_scope[@8]=l_scope[8].h_next;
 	l_scope[@2]=l_act.h_p;
@@ -18037,7 +18362,7 @@ function live_vm_group_special_on_finally(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_special_on_throw(l_th,l_act,l_scope,l_st){
-	// live_vm_group_special_on_throw(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_special_on_throw(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	return l_th.h_proc_error2(live_std_Std_stringify(live_stack_pop(l_st)),l_act);
 	return 0;
@@ -18045,7 +18370,7 @@ function live_vm_group_special_on_throw(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_stack_on_discard(l_th,l_act,l_scope,l_st){
-	// live_vm_group_stack_on_discard(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_stack_on_discard(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0];
 	l_st[@l_i]=0;
@@ -18055,7 +18380,7 @@ function live_vm_group_stack_on_discard(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_stack_on_dup(l_th,l_act,l_scope,l_st){
-	// live_vm_group_stack_on_dup(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_stack_on_dup(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0]+1;
 	if(l_i>=array_length(l_st))l_st[@array_length(l_st)*2]=0;
@@ -18066,7 +18391,7 @@ function live_vm_group_stack_on_dup(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_stack_on_dup2x(l_th,l_act,l_scope,l_st){
-	// live_vm_group_stack_on_dup2x(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_stack_on_dup2x(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0]+2;
 	if(l_i>=array_length(l_st))l_st[@array_length(l_st)*2]=0;
@@ -18078,7 +18403,7 @@ function live_vm_group_stack_on_dup2x(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_stack_on_dup3x(l_th,l_act,l_scope,l_st){
-	// live_vm_group_stack_on_dup3x(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_stack_on_dup3x(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0]+3;
 	if(l_i>=array_length(l_st))l_st[@array_length(l_st)*2]=0;
@@ -18091,7 +18416,7 @@ function live_vm_group_stack_on_dup3x(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_stack_on_dup_in(l_th,l_act,l_scope,l_st){
-	// live_vm_group_stack_on_dup_in(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_stack_on_dup_in(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0];
 	var l_v=l_st[l_i++];
@@ -18107,7 +18432,7 @@ function live_vm_group_stack_on_dup_in(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_with_on_with_pre(l_th,l_act,l_scope,l_st){
-	// live_vm_group_with_on_with_pre(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_with_on_with_pre(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_i=l_st[0];
 	var l_val=l_st[l_i];
@@ -18160,7 +18485,7 @@ function live_vm_group_with_on_with_pre(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_with_on_with_next(l_th,l_act,l_scope,l_st){
-	// live_vm_group_with_on_with_next(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_with_on_with_next(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_p=l_act.h_p;
 	var l_with1=l_scope[7];
@@ -18176,7 +18501,7 @@ function live_vm_group_with_on_with_next(l_th,l_act,l_scope,l_st){
 
 if(live_enabled)
 function live_vm_group_with_on_with_post(l_th,l_act,l_scope,l_st){
-	// live_vm_group_with_on_with_post(th:live_thread, act:live_action, scope:live_scope, st:live_stack<any>)->live_thread_proc_result
+	// live_vm_group_with_on_with_post(th:live_thread, act:live_action, scope:live_thread_scope, st:live_stack<any>)->live_thread_proc_result
 	/// @ignore
 	var l_with1=l_scope[7];
 	if(l_with1!=undefined){
@@ -18214,8 +18539,8 @@ globalvar live_api_enum_map; /// @is {live_tools_dictionary<live_enum>}
 if(live_enabled)live_api_enum_map={}
 globalvar live_compile_groups_compile_group_static_has_statics; /// @is {bool}
 if(live_enabled)live_compile_groups_compile_group_static_has_statics=live_compile_groups_compile_group_static_has_statics_init();
-globalvar live_api_func_map; /// @is {live_tools_dictionary<live_api_func>}
-if(live_enabled)live_api_func_map={}
+globalvar live_func_map; /// @is {live_tools_dictionary<live_func>}
+if(live_enabled)live_func_map={}
 globalvar live_vm_value_value_printer_print_refs; /// @is {ds_map<any; string>}
 if(live_enabled)live_vm_value_value_printer_print_refs=ds_map_create();
 globalvar live_vm_value_value_printer_print_num; /// @is {int}
@@ -18244,17 +18569,17 @@ if(live_enabled)live_compile_curr_continue=-1;
 globalvar live_compile_const_val_of_val; /// @is {any}
 globalvar live_compile_def_indexes; /// @is {Map<string; int>}
 globalvar live_compile_handlers; /// @is {array<function<q:live_ast_node;actions:live_action_list;out:bool;bool?>>}
-globalvar live_api_api_version_v1; /// @is {live_api_api_version}
-if(live_enabled)live_api_api_version_v1=live_api_api_version_create(14);
-globalvar live_api_api_version_v2; /// @is {live_api_api_version}
-if(live_enabled)live_api_api_version_v2=live_api_api_version_create(22);
-globalvar live_api_api_version_v23; /// @is {live_api_api_version}
-if(live_enabled)live_api_api_version_v23=live_api_api_version_create(23);
+globalvar live_api_version_v1; /// @is {live_api_version}
+if(live_enabled)live_api_version_v1=live_api_version_create(14);
+globalvar live_api_version_v2; /// @is {live_api_version}
+if(live_enabled)live_api_version_v2=live_api_version_create(22);
+globalvar live_api_version_v23; /// @is {live_api_version}
+if(live_enabled)live_api_version_v23=live_api_version_create(23);
 globalvar live_parser_template_func; /// @is {string}
 if(live_enabled)live_parser_template_func="string";
-globalvar live_parser_default_version; /// @is {live_api_api_version}
-if(live_enabled)live_parser_default_version=live_api_api_version_v23;
-globalvar live_parser_curr_version; /// @is {live_api_api_version}
+globalvar live_parser_default_version; /// @is {live_api_version}
+if(live_enabled)live_parser_default_version=live_api_version_v23;
+globalvar live_parser_curr_version; /// @is {live_api_version}
 if(live_enabled)live_parser_curr_version=undefined;
 globalvar live_parser_token_acc; /// @is {GmlParserOut}
 if(live_enabled)live_parser_token_acc=ds_list_create();
@@ -18273,14 +18598,18 @@ if(live_enabled)live_parser_string_buf___buf=buffer_create(1024,buffer_grow,1);
 globalvar live_program_seek_inst; /// @is {live_program}
 globalvar live_program_seek_func; /// @is {function<live_ast_node;live_tools_array_list<live_ast_node>;bool>}
 globalvar live_program_seek_script; /// @is {live_script}
+globalvar live_program_seek_static_init_index; /// @is {int}
+if(live_enabled)live_program_seek_static_init_index=-1;
 globalvar live_std_StringBuf_buffer; /// @is {buffer}
 if(live_enabled)live_std_StringBuf_buffer=buffer_create(128,buffer_grow,1);
-globalvar live_api_fast_field_getters; /// @is {live_tools_dictionary<api_ApiFastFieldGetter>}
-if(live_enabled)live_api_fast_field_getters={}
-globalvar live_api_fast_field_setters; /// @is {live_tools_dictionary<api_ApiFastFieldSetter>}
-if(live_enabled)live_api_fast_field_setters={}
-globalvar live_api_api_var_map; /// @is {live_tools_dictionary<live_api_api_var>}
-if(live_enabled)live_api_api_var_map={}
+globalvar live_fast_field_getters; /// @is {live_tools_dictionary<api_ApiFastFieldGetter>}
+if(live_enabled)live_fast_field_getters={}
+globalvar live_fast_field_setters; /// @is {live_tools_dictionary<api_ApiFastFieldSetter>}
+if(live_enabled)live_fast_field_setters={}
+globalvar live_api_list_list; /// @is {live_tools_array_list<string>}
+if(live_enabled)live_api_list_list=ds_list_create();
+globalvar live_api_var_map; /// @is {live_tools_dictionary<live_api_var>}
+if(live_enabled)live_api_var_map={}
 globalvar live_ast_macro_proc_list; /// @is {live_tools_array_list<live_parser_macro>}
 if(live_enabled)live_ast_macro_proc_list=ds_list_create();
 globalvar live_ast_macro_proc_map; /// @is {live_tools_dictionary<live_parser_macro>}
@@ -18296,6 +18625,8 @@ if(live_enabled)live_ast_node_def_info_array=[new live_ast_node_def_ctr("Undefin
 globalvar live_ast_node_tools_ni_concat_pos_pos; /// @is {live_pos}
 globalvar live_script_index_offset; /// @is {int}
 if(live_enabled)live_script_index_offset=0;
+globalvar live_source_next_index; /// @is {live_ast_source_id}
+if(live_enabled)live_source_next_index=1;
 globalvar live_source_unknown; /// @is {live_source}
 if(live_enabled)live_source_unknown=live_source_init_unknown();
 globalvar live_source_builtin; /// @is {live_source}
@@ -18369,6 +18700,10 @@ if(live_enabled)live_room_updated=live_room_updated_impl;
 globalvar live_last_warn_at; /// @is {number}
 if(live_enabled)live_last_warn_at=0;
 globalvar live_auto_call_data; /// @is {live_cache_data}
+globalvar live_experiments_sync_statics; /// @is {bool}
+if(live_enabled)live_experiments_sync_statics=false;
+globalvar live_experiments_lookup_statics; /// @is {bool}
+if(live_enabled)live_experiments_lookup_statics=false;
 globalvar live_async_http_1_found; /// @is {live_tools_dictionary<bool>}
 if(live_enabled)live_async_http_1_found={}
 globalvar live_async_http_1_acc; /// @is {sf_ds_ArrayList<live_source>}
@@ -18462,10 +18797,14 @@ globalvar live_room_loader_apply_sprites; /// @is {bool}
 if(live_enabled)live_room_loader_apply_sprites=true;
 globalvar live_room_loader_apply_filters; /// @is {bool}
 if(live_enabled)live_room_loader_apply_filters=true;
+globalvar live_room_loader_current_programs; /// @is {ds_list<live_program>}
+if(live_enabled)live_room_loader_current_programs=ds_list_create();
 globalvar live_room_loader_inst_map_gml; /// @is {ds_map<string; instance>}
 if(live_enabled)live_room_loader_inst_map_gml=ds_map_create();
 globalvar live_room_loader_inst_map_yy; /// @is {ds_map<string; live_yy_YyRoomInstance>}
 if(live_enabled)live_room_loader_inst_map_yy=ds_map_create();
+globalvar live_bits_gmlive_indexer_blank_names_found; /// @is {int}
+if(live_enabled)live_bits_gmlive_indexer_blank_names_found=0;
 globalvar live_thread_current_kind; /// @is {live_vm_thread_kind}
 if(live_enabled)live_thread_current_kind=0;
 globalvar live_vm_thread_exec_slice_funcs; /// @is {array<vm_GmlThreadExecSliceFunc>}
@@ -18489,10 +18828,10 @@ if(live_enabled){
 	live_preinit_project();
 }
 
-/// @typedef {function<th:live_thread;act:live_action;scope:live_scope;stack:live_stack<any>;live_thread_proc_result>} vm_v2_GmlThreadProc
+/// @typedef {function<th:live_thread;act:live_action;scope:live_thread_scope;stack:live_stack<any>;live_thread_proc_result>} vm_v2_GmlThreadProc
 /// @typedef {int} live_thread_proc_result
 /// @typedef {function<th:live_thread;act:live_action;func:any;array:array<any>;arrOffset:int;argc:int;bool>} vm_v2_GmlThreadGroupCallGML_func
-/// @typedef {function<th:live_thread;act:live_vm_v2_action_closure<T>;scope:live_scope;st:live_stack<any>;live_thread_proc_result>} vm_v2_GmlActionClosureFunc
+/// @typedef {function<th:live_thread;act:live_vm_v2_action_closure<T>;scope:live_thread_scope;st:live_stack<any>;live_thread_proc_result>} vm_v2_GmlActionClosureFunc
 /// @typedef {ds_stack<array<any>>} vm__GmlWithData_GmlWithPool
 /// @typedef {any} vm_GmlWithDataImpl
 /// @typedef {any} live_vm_with_data

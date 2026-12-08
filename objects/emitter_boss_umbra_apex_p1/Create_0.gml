@@ -11,11 +11,8 @@ attack_0 = function(){//三四五六向散射狙 40
 	if(attack_time < 40&&attack_time mod 12 = 1){
 		num = attack_time div 12+3;
 		for(j=0;j<num;j+=1){
-			pd = -90;
-			if(Player_IsEnabled()){
-				var _pgp = Player_GetPos();
-				pd = point_direction(x,y,_pgp[0],_pgp[1]);
-			}
+			var _pgp = Player_GetPos();
+			pd = point_direction(x,y,_pgp[0],_pgp[1]);
 			dd = 360/num*j+pd;
 			for(i=0;i<4;i+=1){
 				if(i = 0){
@@ -41,11 +38,8 @@ attack_0 = function(){//三四五六向散射狙 40
 
 attack_1 = function(){//延迟狙 90
 	if(attack_time >= 1&&attack_time <= 31&&attack_time mod 5 = 1){
-		var dir = -90;
-		if(Player_IsEnabled()){
-			var _pgp = Player_GetPos();
-			dir = point_direction(x,y,_pgp[0],_pgp[1]);
-		}
+		var _pgp = Player_GetPos();
+		dir = point_direction(x,y,_pgp[0],_pgp[1]);
 		var blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkpurple_0);
 		blt.image_xscale = 2;
 		blt.image_yscale = 1;
@@ -60,11 +54,9 @@ attack_1 = function(){//延迟狙 90
 					for(var i=0;i<10;i+=1){
 						var s = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkpurple_0);
 						s.mark = other.mark;
-						dd = -90;
 						var _pgp = Player_GetPos();
-						if(Player_IsEnabled())dd = point_direction(x,y,_pgp[0],_pgp[1]);
-						td = 200;
-						if(Player_IsEnabled())td = point_distance(x,y,_pgp[0],_pgp[1]);
+						dd = point_direction(x,y,_pgp[0],_pgp[1]);
+						td = point_distance(x,y,_pgp[0],_pgp[1]);
 						Anim_Create(s,"x",ANIM_TWEEN.QUAD,ANIM_EASE.OUT,x,lengthdir_x(max(td/10,30)*(i+1),dd),30);
 						Anim_Create(s,"y",ANIM_TWEEN.QUAD,ANIM_EASE.OUT,y,lengthdir_y(max(td/10,30)*(i+1),dd),30);
 						s.direction = dd;
@@ -84,11 +76,8 @@ attack_2 = function(){//连射斜线狙 40
 		MoveEnemy(false);
 	}
 	if(attack_time >= 1&&attack_time <= 31&&attack_time mod 10 = 1){
-		var dir = -90;
-		if(Player_IsEnabled()){
-			var _pgp = Player_GetPos();
-			dir = point_direction(x,y,_pgp[0],_pgp[1]);
-		}
+		var _pgp = Player_GetPos();
+		dir = point_direction(x,y,_pgp[0],_pgp[1]);
 		if((attack_time div 10) mod 2 = 0){
 			for(i=0;i<5;i+=1){
 				var blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkpurple_0);

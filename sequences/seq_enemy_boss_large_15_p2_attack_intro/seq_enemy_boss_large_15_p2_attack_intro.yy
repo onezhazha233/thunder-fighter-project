@@ -29,7 +29,7 @@
     "name":"Dark_Assault",
     "path":"folders/序列/Enemy/Boss/Large/Dark_Assault.yy",
   },
-  "playback":1,
+  "playback":0,
   "playbackSpeed":60.0,
   "playbackSpeedType":0,
   "resourceType":"GMSequence",

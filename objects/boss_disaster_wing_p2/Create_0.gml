@@ -24,7 +24,7 @@ Anim_Create(id,"hp",0,0,hp,hp_max-hp,40)
 x = 360
 y = -500
 
-bullet_emitter = emitter_boss_umbra_apex_p2
+bullet_emitter = emitter_boss_disaster_wing_p2
 
 items = []
 value = 1000
