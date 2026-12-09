@@ -8,7 +8,9 @@ time = 0
 
 mark = noone
 
+delay = 0
 duration = 80
+range = 10
 
 inv_block = true
 

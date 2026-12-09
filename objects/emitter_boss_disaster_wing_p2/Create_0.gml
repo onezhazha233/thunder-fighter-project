@@ -1,4 +1,3 @@
-live;
 event_inherited();
 
 attack_empty_60 = function(){//60帧前摇
@@ -7,114 +6,108 @@ attack_empty_60 = function(){//60帧前摇
 	}
 }
 
-attack_0 = function(){//六向散射 60
+attack_0 = function(){//间断旋转正反散射
 	if(attack_time = 1){
 		MoveEnemy(false);
+		dd = 0;
 	}
-	if(attack_time < 60&&attack_time mod 8 = 1){
-		for(i=0;i<6;i+=1){
-			for(j=0;j<4;j+=1){
-				blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
-				blt.direction = i*60+45+j*5+time*5;
-				blt.speed = 15-j;
-			}
-		}
-	}
-	if(attack_time = 60){
-		MoveEnemy(true);
-		end_attack();
-	}
-}
-
-attack_1 = function(){//延迟散射 90
-	if(attack_time = 1||attack_time = 30||attack_time = 60){
-		var dir = 90;
-		if(Player_IsEnabled()){
-			var _pgp = Player_GetPos();
-			dir = point_direction(x,y,_pgp[0],_pgp[1]);
-		}
-		for(var k=0;k<3;k+=1){
-			var a = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
-			a.image_xscale = 2;
-			a.image_yscale = 2;
-			a.direction = dir + k*120;
-			a.image_angle = a.direction;
-			a.speed = 3;
-			a.duration = -1;
-			a.fire_dir = a.direction;
-			with(a){
-				age = 0;
-				burst_count = 0;
-				custom_function = function(){
-					age += 1;
-					if(age >= 30){
-						if((age-30) mod 5 = 0 && burst_count < 3){
-							for(var i=0;i<3;i+=1){
-								var s = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
-								s.image_xscale = 1;
-								s.image_yscale = 1;
-								s.direction = fire_dir + (i-1)*30;
-								s.image_angle = s.direction;
-								s.speed = 12;
-								s.bounced = false;
-								with(s){
-									custom_function = function(){
-										if(!bounced){
-											if(x <= 0 || x >= room_width){
-												if(x <= 0)x = -x;
-												if(x >= room_width)x = room_width*2-x;
-												hspeed *= -1;
-												bounced = true;
-											}
-											else if(y <= 0 || y >= room_height){
-												if(y <= 0)y = -y;
-												if(y >= room_height)y = room_height*2-y;
-												vspeed *= -1;
-												bounced = true;
-											}
-										}
-									}
-								}
-							}
-							burst_count += 1;
-							if(burst_count >= 3){
-								destroy_type = 3;
-								instance_destroy();
-							}
-						}
-					}
+	if(attack_time < 120){
+		dd += (attack_time < 60 ? 1 : -2);
+		if(attack_time mod 2 = 0){
+			for(i=0;i<6;i+=1){
+				if(attack_time mod 30 < 20){
+					blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
+					blt.direction = dd+i*60;
+					blt.speed = 10;
+					Anim_Create(blt,"speed",0,0,blt.speed,-3,30,20);
+				}
+				if(attack_time mod 22 < 15){
+					blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
+					blt.direction = -dd*1.2+i*60;
+					blt.speed = 8;
+					Anim_Create(blt,"speed",0,0,blt.speed,-3,20,30);
 				}
 			}
 		}
 	}
-	if(attack_time = 90){
-		end_attack();
-	}
-}
-
-attack_2 = function(){//连射扇形狙 40
-	if(attack_time = 1){
-		MoveEnemy(false);
-		dir = -90;
-		if(Player_IsEnabled()){
-			var _pgp = Player_GetPos();
-			dir = point_direction(x,y,_pgp[0],_pgp[1]);
-		}
-	}
-	if(attack_time >= 1&&attack_time <= 31&&attack_time mod 5 = 1){
-		for(i=0;i<10;i+=1){
-			var blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
-			blt.direction = dir-90+i*20;
-			blt.speed = 15;
-		}
-	}
-	if(attack_time = 40){
+	if(attack_time = 150){
 		MoveEnemy(true);
 		end_attack();
 	}
 }
 
-attack_3 = function(){//机炮加机关炮 210
+attack_1 = function(){//延迟散射
+	if(attack_time = 1||attack_time = 45){
+		pp = Player_GetPos();
+		dd = point_direction(x,y,pp[0],pp[1]);
+		for(i=0;i<4;i+=1){
+			blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
+			blt.direction = i*90+dd;
+			blt.image_xscale = 2;
+			blt.image_yscale = 2;
+			blt.a = i;
+			Anim_Create(blt,"speed",0,0,15,-15,30);
+			with(blt){
+				time = 0;
+				aa = 0;
+				custom_function = function(){
+					time += 1;
+					if(time >= 60-a*6&&time <= 110-a*6&&(time-a*6) mod 10 = 0){
+						for(i=0;i<5;i+=1){
+							blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
+							blt.direction = direction + (aa*25+i*20)*(i mod 2 = 0 ? 1 : -1)+160;
+							blt.image_angle = blt.direction;
+							blt.speed = 10+(i mod 2 = 0 ? 2 : 0);
+							Anim_Create(blt,"speed",0,0,speed,-speed/2+5,10,10);
+							Anim_Create(blt,"speed",0,0,5,5+i,30,(60-i*5));
+						}
+						aa += 1;
+						image_xscale -= 0.2;
+						image_yscale -= 0.2;
+					}
+					if(time > 110-a*6)duration = 1;
+				}
+			}
+		}
+	}
+	if(attack_time = 120){
+		end_attack();
+	}
+}
+
+attack_2 = function(){//两侧散射狙
+	live_name = "emitter_boss_disaster_wing_p2:attack_2";
+	live;
+	if(attack_time = 1){
+		MoveEnemy(false);
+		var _pgp = Player_GetPos();
+		dir = point_direction(x,y,_pgp[0],_pgp[1]);
+		During(1,50,6,function(idx){
+			dd = -90+idx*3-10;
+			for(i=0;i<5;i+=1){
+				if((i=0||i=4)||(idx mod 2 = 0)){
+					blt = MakeEnemyBullet(x-80,y-12,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
+					blt.direction = dd+i*5;
+					blt.speed = 15;
+				}
+			}
+			dd = -90-idx*3+10;
+			for(i=0;i<5;i+=1){
+				if((i=0||i=4)||(idx mod 2 = 0)){
+					blt = MakeEnemyBullet(x+80,y-12,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
+					blt.direction = dd-i*5;
+					blt.speed = 15;
+				}
+			}
+		});
+	}
+	if(attack_time = 70){
+		MoveEnemy(true);
+		end_attack();
+	}
+}
+
+attack_3 = function(){//机炮加机关炮
 	if(attack_time = 1){
 		mark.move_range[3] -= 500;
 		mark.SetSequence(seq_enemy_boss_large_og4_p2_attack_intro);
@@ -127,7 +120,7 @@ attack_3 = function(){//机炮加机关炮 210
 			sc = MakeEnemyBullet(x-130,y,bullet_enemy_disaster_wing_gatling);
 		}
 		sc.duration = 120;
-		sc.delay = 30;
+		sc.delay = 40;
 		sc.interval = 10;
 		bb = 0;
 		
@@ -182,23 +175,37 @@ attack_3 = function(){//机炮加机关炮 210
 	}
 }
 
-attack_4 = function(){//收缩移动激光 160
+attack_4 = function(){//移动激光
+	live_name = "emitter_boss_disaster_wing_p2:attack_4";
+	live;
 	if(attack_time = 1){
 		mark.move_range[3] -= 700;
-		for(i=0;i<4;i+=1){
-			blt[i] = MakeEnemyLaser(0,x,y+85,0,-90,60,60);
-		}
-		Anim_Create(blt[0],"image_angle",0,0,blt[0].image_angle-90,60,60,60);
-		Anim_Create(blt[1],"image_angle",0,0,blt[1].image_angle-30,20,60,60);
-		Anim_Create(blt[2],"image_angle",0,0,blt[2].image_angle+30,-20,60,60);
-		Anim_Create(blt[3],"image_angle",0,0,blt[3].image_angle+90,-60,60,60);
+		blt[0] = MakeEnemyLaser(0,x-45,y+45,0,-90-30,40,60);
+		blt[1] = MakeEnemyLaser(0,x+45,y+45,0,-90+30,40,60);
+		blt[2] = MakeEnemyLaser(0,x-75,y+40,0,-90-30,40,60);
+		blt[3] = MakeEnemyLaser(0,x+75,y+40,0,-90+30,40,60);
+		blt[4] = MakeEnemyLaser(0,x,y+90,0,-90,40,90);
 	}
 	if(attack_time > 1){
-		for(i=0;i<4;i+=1){
-			if(instance_exists(blt[i])){
-				blt[i].x = xprevious;
-				blt[i].y = yprevious + 85;
-			}
+		if(instance_exists(blt[0])){
+			blt[0].x = x-45;
+			blt[0].y = y+45;
+		}
+		if(instance_exists(blt[1])){
+			blt[1].x = x+45;
+			blt[1].y = y+45;
+		}
+		if(instance_exists(blt[2])){
+			blt[2].x = x-75;
+			blt[2].y = y+40;
+		}
+		if(instance_exists(blt[3])){
+			blt[3].x = x+75;
+			blt[3].y = y+40;
+		}
+		if(instance_exists(blt[4])){
+			blt[4].x = x;
+			blt[4].y = y+90;
 		}
 	}
 	if(attack_time = 160){
@@ -207,74 +214,64 @@ attack_4 = function(){//收缩移动激光 160
 	}
 }
 
-attack_5 = function(){//机关炮 50
+attack_5 = function(){//火炮
+	live_name = "emitter_boss_disaster_wing_p2:attack_5";
+	live;
 	if(attack_time = 1){
 		mark.move_range[3] -= 500;
 	}
 	if(attack_time = 20){
-		sc0 = MakeEnemyBullet(x-100,y,bullet_enemy_disaster_wing_gatling);
-		sc0.duration = 120;
-		sc0.interval = 10;
-		sc1 = MakeEnemyBullet(x+100,y,bullet_enemy_disaster_wing_gatling);
-		sc1.duration = 115;
-		sc1.interval = 10;
+		sc0 = MakeEnemyBullet(x-150,y,bullet_enemy_disaster_wing_gatling);
+		sc0.duration = 80;
+		sc1 = MakeEnemyBullet(x+150,y,bullet_enemy_disaster_wing_gatling);
+		sc1.duration = 75;
 		sc1.delay = 5;
+		sc2 = MakeEnemyBullet(x-300,y+50,bullet_enemy_disaster_wing_gatling);
+		sc2.duration = 80;
+		sc3 = MakeEnemyBullet(x+300,y+50,bullet_enemy_disaster_wing_gatling);
+		sc3.duration = 75;
+		sc3.delay = 5;
+		sc4 = MakeEnemyBullet(x,max(50,y-300),bullet_enemy_disaster_wing_gatling);
+		sc4.duration = 75;
+		sc4.delay = 20;
+		sc4.delay = 5;
+		sc4.range = 20;
 	}
 	if(attack_time = 50){
 		if(x < room_width/2){
 			sc0.hspeed = 1.8;
+			sc0.image_xscale = -1;
 			sc1.hspeed = 1.8;
+			sc1.image_xscale = -1;
+			sc2.hspeed = 1.8;
+			sc2.image_xscale = -1;
+			sc3.hspeed = 1.8;
+			sc3.image_xscale = -1;
+			sc4.hspeed = 1.8;
+			sc4.image_xscale = -1;
 		}
 		else{
 			sc0.hspeed = -1.8;
 			sc1.hspeed = -1.8;
+			sc2.hspeed = -1.8;
+			sc3.hspeed = -1.8;
+			sc4.hspeed = -1.8;
 		}
 		mark.SetMoveInfo();
+	}
+	if(attack_time = 170){
 		end_attack();
 	}
 }
 
-attack_6 = function(){//中心散射加狙 40
+attack_6 = function(){//
+	live_name = "emitter_boss_disaster_wing_p2:attack_6";
+	live;
 	if(attack_time = 1){
 		MoveEnemy(false);
+		
 	}
-	if(attack_time = 20){
-		for(i=0;i<12;i+=1){
-			for(j=0;j<3;j+=1){
-				blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
-				blt.direction = 30*i;
-				blt.speed = 15-j;
-				Anim_Create(blt,"speed",0,0,15-j,-7-j,0,10);
-				if(j = 1&&i mod 2 = 0){
-					with(blt){
-						duration = 45;
-						custom_function = function(){
-							if(duration = 1){
-								destroy_type = 3;
-								for(i=0;i<4;i+=1){
-									bb = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
-									Anim_Create(bb,"x",ANIM_TWEEN.QUAD,ANIM_EASE.OUT,x,lengthdir_x(60,45+i*90),20);
-									Anim_Create(bb,"y",ANIM_TWEEN.QUAD,ANIM_EASE.OUT,y,lengthdir_y(60,45+i*90),20);
-									with(bb){
-										duration = 20;
-										custom_function = function(){
-											if(duration = 1){
-												duration = -1;
-												var _pgp = Player_GetPos();
-												if(instance_exists(player))direction = point_direction(x,y,_pgp[0],_pgp[1]);
-												Anim_Create(id,"speed",0,0,0,20,10);
-											}
-										}
-									}
-								}
-							}
-						}
-					}
-				}
-			}
-		}
-	}
-	if(attack_time = 40){
+	if(attack_time = 200){
 		MoveEnemy(true);
 		end_attack();
 	}
@@ -293,7 +290,7 @@ attack_7 = function(){//导弹 180
 			base_dir = point_direction(x,y,_pgp[0],_pgp[1]);
 		}
 		for(var k=0;k<4;k+=1){
-			var m = MakeEnemyBullet(x,y,bullet_enemy_dark_assault_missile);
+			var m = MakeEnemyBullet(x,y,bullet_enemy_disaster_wing_lightning_ball);
 			m.direction = base_dir + k*90+aa*45;
 			m.image_angle = m.direction - 90;
 			m.speed = 12;
@@ -392,7 +389,7 @@ attack_8 = function(){//散射导弹 400
 	}
 }
 
-var ae = create_attack(999,attack_empty_60);
+var ae = create_attack(999,attack_empty_60,40);
 var a0 = create_attack(0,attack_0,30);
 var a1 = create_attack(1,attack_1,30);
 var a2 = create_attack(2,attack_2,20);
@@ -403,5 +400,7 @@ var a6 = create_attack(6,attack_6,110);
 var a7 = create_attack(7,attack_7,170);
 var a8 = create_attack(8,attack_8,30,0.7);
 
-fixed_sequence = [ae,a7,a2,a0,a6,a4,a8,a1,a3,a5];
-random_pool = [a0,a1,a2,a3,a4,a5,a6,a7,a8]
+//fixed_sequence = [ae,a7,a2,a0,a6,a4,a8,a1,a3,a5];
+//random_pool = [a0,a1,a2,a3,a4,a5,a6,a7,a8]
+
+fixed_sequence = [ae,a6];

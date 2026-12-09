@@ -125,78 +125,8 @@ attack_0 = function(){//水蓝
 	}
 }
 	
-attack_1 = function(){//延迟五六连续散射
+attack_1 = function(){//向上反弹的圆散射
 	live_name = "emitter_enemy_test:attack_1";
-	live;
-	if(attack_time = 1){
-		a = 0;
-	}
-	if(attack_time < 25){
-		if(attack_time mod 5 = 1){
-			blt = MakeEnemyBullet(x,y,bullet_enemy_normal);
-			blt.direction = a*72-90;
-			blt.a = a;
-			Anim_Create(blt,"speed",0,0,15,-15,30);
-			with(blt){
-				time = 0;
-				aa = 0;
-				custom_function = function(){
-					time += 1;
-					if(time >= 60-a*6&&time <= 110-a*6&&(time-a*6) mod 10 = 0){
-						for(i=0;i<5;i+=1){
-							blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_normal_1);
-							blt.direction = direction + (aa*25+i*20)*(i mod 2 = 0 ? 1 : -1)+160;
-							blt.image_angle = blt.direction;
-							blt.speed = 10+(i mod 2 = 0 ? 2 : 0);
-							Anim_Create(blt,"speed",0,0,speed,-speed/2+5,10,10);
-							Anim_Create(blt,"speed",0,0,5,5+i,30,(60-i*5));
-						}
-						aa += 1;
-					}
-					if(time > 110-a*6)duration = 1;
-				}
-			}
-			a += 1;
-		}
-	}
-	if(attack_time = 120){
-		a = 0;
-	}
-	if(attack_time > 120&&attack_time < 150){
-		if(attack_time mod 5 = 1){
-			blt = MakeEnemyBullet(x,y,bullet_enemy_normal);
-			blt.direction = -a*60;
-			blt.a = a;
-			Anim_Create(blt,"speed",0,0,15,-15,30);
-			with(blt){
-				time = 0;
-				aa = 0;
-				custom_function = function(){
-					time += 1;
-					if(time >= 60-a*6&&time <= 110-a*6&&(time-a*6) mod 10 = 0){
-						for(i=0;i<5;i+=1){
-							blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_normal_1);
-							blt.direction = direction + (aa*25+i*20)*(i mod 2 = 0 ? 1 : -1)+160;
-							blt.image_angle = blt.direction;
-							blt.speed = 10+(i mod 2 = 0 ? 2 : 0);
-							Anim_Create(blt,"speed",0,0,speed,-speed/2+5,10,10);
-							Anim_Create(blt,"speed",0,0,5,5+i,30,(60-i*5));
-						}
-						aa += 1;
-					}
-					if(time > 110-a*6)duration = 1;
-				}
-			}
-			a += 1;
-		}
-	}
-	if(attack_time = 300){
-		end_attack();
-	}
-}
-	
-attack_2 = function(){//向上反弹的圆散射
-	live_name = "emitter_enemy_test:attack_2";
 	live;
 	if(attack_time = 1){
 		dd = 0;
@@ -252,34 +182,32 @@ attack_2 = function(){//向上反弹的圆散射
 	}
 }
 	
-attack_3 = function(){//间断旋转正反散射
-	live_name = "emitter_enemy_test:attack_3";
-	live;
+attack_2 = function(){//双延迟十字
 	if(attack_time = 1){
-		dd = 0;
-	}
-	if(attack_time < 190){
-		dd += (attack_time < 60 ? 1 : -2);
-		if(attack_time mod 2 = 0){
-			for(i=0;i<6;i+=1){
-				if(attack_time mod 30 < 20){
-					blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_normal_1);
-					blt.image_angle = dd+i*60;
-					blt.direction = dd+i*60;
-					blt.speed = 10;
-					Anim_Create(blt,"speed",0,0,blt.speed,-3,30,20);
-				}
-				if(attack_time mod 22 < 15){
-					blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_normal_1);
-					blt.image_angle = -dd*1.2+i*60;
-					blt.direction = -dd*1.2+i*60;
-					blt.speed = 8;
-					Anim_Create(blt,"speed",0,0,blt.speed,-3,20,30);
-				}
+		During(1,50,1,function(idx){
+			for(i=0;i<4;i+=1){
+				dd = 45+i*90+Hash01(idx*375+i)*30;
+				blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
+				blt.direction = dd;
+				blt.speed = 6;
+				Anim_Create(blt,"speed",0,0,blt.speed,-blt.speed,60-idx);
+				Anim_Create(blt,"speed",0,0,0,-12,40+idx*4,60-idx);
+				Anim_Create(blt,"direction",0,0,blt.direction+idx*6,120,60+idx,60-idx);
 			}
-		}
+		});
+		During(20,70,1,function(idx){
+			for(i=0;i<4;i+=1){
+				dd = i*90+Hash01(idx*375+i)*30;
+				blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_darkgreen);
+				blt.direction = dd;
+				blt.speed = 6;
+				Anim_Create(blt,"speed",0,0,blt.speed,-blt.speed,60-idx/2);
+				Anim_Create(blt,"speed",0,0,0,-12,40+idx*4,60-idx/2);
+				Anim_Create(blt,"direction",0,0,blt.direction,120+idx*3,40+idx,60-idx/2);
+			}
+		});
 	}
-	if(attack_time = 270){
+	if(attack_time = 200){
 		end_attack();
 	}
 }
@@ -287,7 +215,6 @@ attack_3 = function(){//间断旋转正反散射
 var a0 = create_attack(0,attack_0,30);
 var a1 = create_attack(0,attack_1,30);
 var a2 = create_attack(0,attack_2,30);
-var a3 = create_attack(0,attack_3,30);
 
-fixed_sequence = [a3];
+fixed_sequence = [a1];
 //random_pool = [a1]//循环测试用
