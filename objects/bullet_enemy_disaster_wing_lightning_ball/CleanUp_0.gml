@@ -7,6 +7,9 @@ switch(destroy_type){
 	case 0:
 	case 1:
 	case 2:
+		a = MakeEnemyBullet(x,y,bullet_enemy_disaster_wing_lightning_ball_explosion);
+		a.image_angle = random(360);
+		break;
 	case 4:
 		a = instance_create_depth(x,y,DEPTH_BATTLE.INSTANCES_UPPER,effect_explosion_small);
 		a.image_xscale = scale_x;

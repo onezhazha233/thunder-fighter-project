@@ -277,44 +277,47 @@ attack_6 = function(){//
 	}
 }
 
-attack_7 = function(){//导弹 180
+attack_7 = function(){//闪电球
+	live_name = "emitter_boss_disaster_wing_p2:attack_7";
+	live;
 	if(attack_time = 1){
 		aa = 0;
 		mark.SetSequence(seq_enemy_boss_large_og4_p2_attack_intro);
 	}
-	if(attack_time > 60&&attack_time mod 30 = 1&&attack_time < 180){
+	if(attack_time = 60){
 		aa = !aa;
 		var base_dir = 90;
 		if(Player_IsEnabled()){
 			var _pgp = Player_GetPos();
 			base_dir = point_direction(x,y,_pgp[0],_pgp[1]);
 		}
-		for(var k=0;k<4;k+=1){
+		for(var k=0;k<5;k+=1){
 			var m = MakeEnemyBullet(x,y,bullet_enemy_disaster_wing_lightning_ball);
-			m.direction = base_dir + k*90+aa*45;
+			m.direction = base_dir + k*72+aa*180;
 			m.image_angle = m.direction - 90;
-			m.speed = 12;
+			m.speed = 10;
 			m.duration = 200;
 			with(m){
-				track_time = 60;
+				track_time = 80+k*20;
 				age = 0;
 				custom_function = function(){
 					age += 1;
-					if(age <= track_time && Player_IsEnabled()){
-						//direction += (point_direction(x,y,player.x,player.y) - direction)/10;
+					speed += 0.05;
+					if(age <= track_time){
 						var _pgp = Player_GetPos();
 						target_angle = point_direction(x,y,_pgp[0],_pgp[1]);
 						direction += angle_difference(target_angle,direction)/10;
 						image_angle = direction - 90;
 					}
 					if(age >= track_time){
-						speed += 0.1;
+						destroy_type = 0;
+						instance_destroy();
 					}
 				}
 			}
 		}
 	}
-	if(attack_time = 180){
+	if(attack_time = 300){
 		mark.SetIdle();
 		end_attack();
 	}
@@ -403,4 +406,4 @@ var a8 = create_attack(8,attack_8,30,0.7);
 //fixed_sequence = [ae,a7,a2,a0,a6,a4,a8,a1,a3,a5];
 //random_pool = [a0,a1,a2,a3,a4,a5,a6,a7,a8]
 
-fixed_sequence = [ae,a6];
+fixed_sequence = [ae,a7];

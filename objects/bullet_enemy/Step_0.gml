@@ -90,12 +90,14 @@ if(Player_IsEnabled()){
 						}
 						break;
 					case 1:
-						player_point = collision_ellipse(x-radius*scale_x,y-radius*scale_y,x+radius*scale_x,y+radius*scale_y,player,0,1);
-						if!(player_point = noone){
-							event_user(0);
-							Player_CallHurtEvent();
-							if(collision_destroy = true){
-								instance_destroy();
+						if(radius > 0){
+							player_point = collision_ellipse(x-radius*scale_x,y-radius*scale_y,x+radius*scale_x,y+radius*scale_y,player,0,1);
+							if!(player_point = noone){
+								event_user(0);
+								Player_CallHurtEvent();
+								if(collision_destroy = true){
+									instance_destroy();
+								}
 							}
 						}
 						break;

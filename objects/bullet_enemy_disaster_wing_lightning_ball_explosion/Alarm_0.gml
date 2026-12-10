@@ -1,0 +1,4 @@
+live;
+bullet_sequence = layer_sequence_create(global.layer_bullets_enemy,x,y,seq_bullet_enemy_disaster_wing_lighting_ball_explosion);
+layer_sequence_xscale(bullet_sequence,scale_x*image_xscale);
+layer_sequence_yscale(bullet_sequence,scale_y*image_yscale);
