@@ -257,7 +257,7 @@ attack_7 = function(){//两侧扩散
 			}
 		});
 	}
-	if(attack_time = 50){
+	if(attack_time = 60){
 		MoveEnemy(true);
 		end_attack();
 	}
@@ -271,7 +271,7 @@ var a3 = create_attack(3,attack_3,10);
 var a4 = create_attack(4,attack_4,20);
 var a5 = create_attack(5,attack_5,130);
 var a6 = create_attack(6,attack_6,20);
-var a7 = create_attack(6,attack_7,20);
+var a7 = create_attack(6,attack_7,40);
 
 fixed_sequence = [ae,a1,a2,a0,a4,a6,a5,a3,a7];
 random_pool = [a0,a1,a2,a3,a4,a5,a6,a7]

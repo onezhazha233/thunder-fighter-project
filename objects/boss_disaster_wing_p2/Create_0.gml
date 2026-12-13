@@ -11,12 +11,13 @@ intro_sequence = seq_enemy_boss_large_og4_p2_intro
 idle_sequence = seq_enemy_boss_large_og4_p2_idle
 flame_lower = seq_enemy_boss_large_og4_p2_flame_0
 flame_upper = seq_enemy_boss_large_og4_p2_flame_1
+die_sequence = seq_enemy_boss_large_og4_die
 
 explosion = effect_explosion_boss
 
 bgm = bgm_boss_large
 
-hp_max = 1000*Flag_Get(FLAG_SETTINGS,"boss_hp_ratio")
+hp_max = 1250*Flag_Get(FLAG_SETTINGS,"boss_hp_ratio")
 hp = 1
 
 Anim_Create(id,"hp",0,0,hp,hp_max-hp,40)
