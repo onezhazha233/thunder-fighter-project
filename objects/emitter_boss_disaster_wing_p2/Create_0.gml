@@ -118,6 +118,7 @@ attack_3 = function(){//机炮加机关炮
 		}
 		else{
 			sc = MakeEnemyBullet(x-130,y,bullet_enemy_disaster_wing_gatling);
+			sc.image_xscale = -1;
 		}
 		sc.duration = 120;
 		sc.delay = 40;
