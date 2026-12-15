@@ -11,6 +11,7 @@ function BossList(){
 		{name: Lang_GetString("boss.hellhound"), quality: 2, icon: "boss_hellhound", obj: wave_boss_hellhound},
 		{name: Lang_GetString("boss.shockwave"), quality: 2, icon: "boss_shockwave", obj: wave_boss_shockwave},
 		{name: Lang_GetString("boss.xenomorph"), quality: 2, icon: "boss_xenomorph", obj: wave_boss_xenomorph},
-		{name: Lang_GetString("boss.disaster_wing"), quality: 3, icon: "boss_disaster_wing", obj: wave_boss_disaster_wing}
+		{name: Lang_GetString("boss.disaster_wing"), quality: 3, icon: "boss_disaster_wing", obj: wave_boss_disaster_wing},
+		{name: Lang_GetString("boss.green_pioneer"), quality: 3, icon: "boss_green_pioneer", obj: wave_boss_green_pioneer}
 	];
 }

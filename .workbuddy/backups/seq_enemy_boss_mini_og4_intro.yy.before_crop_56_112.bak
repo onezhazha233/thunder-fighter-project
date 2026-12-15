@@ -1,6 +1,6 @@
 {
   "$GMSequence":"v1",
-  "%Name":"seq_enemy_boss_mini_og4",
+  "%Name":"seq_enemy_boss_mini_og4_intro",
   "autoRecord":true,
   "backdropHeight":768,
   "backdropImageOpacity":0.5,
@@ -24,7 +24,7 @@
     "resourceType":"KeyframeStore<MomentsEventKeyframe>",
     "resourceVersion":"2.0",
   },
-  "name":"seq_enemy_boss_mini_og4",
+  "name":"seq_enemy_boss_mini_og4_intro",
   "parent":{
     "name":"Green_Pioneer",
     "path":"folders/序列/Enemy/Boss/Mini/Green_Pioneer.yy",
