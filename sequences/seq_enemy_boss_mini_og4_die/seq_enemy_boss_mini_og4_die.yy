@@ -764,12 +764,12 @@
                                 {"th0":0.0,"th1":0.14285715,"tv0":0.0,"tv1":0.0,"x":0.0,"y":360.0,},
                                 {"th0":-0.14285715,"th1":0.0047618984,"tv0":0.0,"tv1":0.0,"x":0.71428573,"y":360.0,},
                                 {"th0":-0.0047618984,"th1":0.05238085,"tv0":0.0,"tv1":0.0,"x":0.7380952,"y":360.0,},
-                                {"th0":-0.05238085,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":0.99999946,"y":360.0,},
+                                {"th0":-0.05238085,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":360.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                             {"$GMAnimCurveChannel":"","%Name":"y","colour":4281083598,"name":"y","points":[
                                 {"th0":0.0,"th1":0.14285715,"tv0":0.0,"tv1":0.0,"x":0.0,"y":356.0,},
                                 {"th0":-0.14285715,"th1":0.14285687,"tv0":0.0,"tv1":0.0,"x":0.71428573,"y":356.0,},
-                                {"th0":-5.987062E-10,"th1":0.028571373,"tv0":0.0,"tv1":0.0,"x":0.99999946,"y":-234.0,},
+                                {"th0":-5.987062E-10,"th1":0.028571373,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-234.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                           ],"function":2,"name":"位置","resourceType":"GMAnimCurve","resourceVersion":"2.0",},"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
                       "1":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":{"$GMAnimCurve":"","%Name":"位置","channels":[
@@ -777,12 +777,12 @@
                                 {"th0":0.0,"th1":0.14285715,"tv0":0.0,"tv1":0.0,"x":0.0,"y":360.0,},
                                 {"th0":-0.14285715,"th1":0.0047618984,"tv0":0.0,"tv1":0.0,"x":0.71428573,"y":360.0,},
                                 {"th0":-0.0047618984,"th1":0.05238085,"tv0":0.0,"tv1":0.0,"x":0.7380952,"y":360.0,},
-                                {"th0":-0.05238085,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":0.99999946,"y":360.0,},
+                                {"th0":-0.05238085,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":360.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                             {"$GMAnimCurveChannel":"","%Name":"y","colour":4281083598,"name":"y","points":[
                                 {"th0":0.0,"th1":0.14285715,"tv0":0.0,"tv1":0.0,"x":0.0,"y":356.0,},
                                 {"th0":-0.14285715,"th1":0.14285687,"tv0":0.0,"tv1":0.0,"x":0.71428573,"y":356.0,},
-                                {"th0":-5.987062E-10,"th1":0.028571373,"tv0":0.0,"tv1":0.0,"x":0.99999946,"y":-234.0,},
+                                {"th0":-5.987062E-10,"th1":0.028571373,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-234.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                           ],"function":2,"name":"位置","resourceType":"GMAnimCurve","resourceVersion":"2.0",},"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
                     },"Disabled":false,"id":"54f178c1-9cf5-431f-83bd-9318f07623f2","IsCreationKey":false,"Key":0.0,"Length":210.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
@@ -1291,24 +1291,24 @@
                             {"$GMAnimCurveChannel":"","%Name":"x","colour":4290799884,"name":"x","points":[
                                 {"th0":0.0,"th1":0.19999957,"tv0":0.0,"tv1":0.0,"x":0.0,"y":360.0,},
                                 {"th0":-0.19999957,"th1":0.0039999965,"tv0":0.0,"tv1":0.0,"x":0.99999785,"y":360.0,},
-                                {"th0":-0.0039999965,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0199978,"y":360.0,},
+                                {"th0":-0.0039999965,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":360.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                             {"$GMAnimCurveChannel":"","%Name":"y","colour":4281083598,"name":"y","points":[
                                 {"th0":-0.099999785,"th1":0.49999893,"tv0":0.0,"tv1":0.0,"x":0.0,"y":422.62036,},
                                 {"th0":-2.0954714E-09,"th1":0.0039999965,"tv0":0.0,"tv1":0.0,"x":0.99999785,"y":-149.99878,},
-                                {"th0":-0.0039999965,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0199978,"y":-130.0,},
+                                {"th0":-0.0039999965,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-130.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                           ],"function":2,"name":"位置","resourceType":"GMAnimCurve","resourceVersion":"2.0",},"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
                       "1":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":{"$GMAnimCurve":"","%Name":"位置","channels":[
                             {"$GMAnimCurveChannel":"","%Name":"x","colour":4290799884,"name":"x","points":[
                                 {"th0":0.0,"th1":0.19999957,"tv0":0.0,"tv1":0.0,"x":0.0,"y":360.0,},
                                 {"th0":-0.19999957,"th1":0.0039999965,"tv0":0.0,"tv1":0.0,"x":0.99999785,"y":360.0,},
-                                {"th0":-0.0039999965,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0199978,"y":360.0,},
+                                {"th0":-0.0039999965,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":360.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                             {"$GMAnimCurveChannel":"","%Name":"y","colour":4281083598,"name":"y","points":[
                                 {"th0":-0.099999785,"th1":0.49999893,"tv0":0.0,"tv1":0.0,"x":0.0,"y":422.62036,},
                                 {"th0":-2.0954714E-09,"th1":0.0039999965,"tv0":0.0,"tv1":0.0,"x":0.99999785,"y":-149.99878,},
-                                {"th0":-0.0039999965,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0199978,"y":-130.0,},
+                                {"th0":-0.0039999965,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-130.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                           ],"function":2,"name":"位置","resourceType":"GMAnimCurve","resourceVersion":"2.0",},"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
                     },"Disabled":false,"id":"57ce7e51-3207-45db-a6c4-4678fb0644cc","IsCreationKey":false,"Key":160.0,"Length":50.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
