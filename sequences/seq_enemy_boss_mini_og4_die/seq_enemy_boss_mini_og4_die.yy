@@ -100,14 +100,14 @@
                   {"$Keyframe<RealKeyframe>":"","Channels":{
                       "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":{"$GMAnimCurve":"","%Name":"旋转","channels":[
                             {"$GMAnimCurveChannel":"","%Name":"angle","colour":4290799884,"name":"angle","points":[
-                                {"th0":0.0,"th1":0.08476191,"tv0":0.0,"tv1":0.0,"x":0.0,"y":0.0,},
-                                {"th0":-0.08476191,"th1":0.1452381,"tv0":0.0,"tv1":0.0,"x":0.42380953,"y":0.0,},
-                                {"th0":-6.086859E-10,"th1":0.019047618,"tv0":0.0,"tv1":0.0,"x":0.71428573,"y":-185.0,},
-                                {"th0":-0.019047618,"th1":0.047619045,"tv0":0.0,"tv1":0.0,"x":0.7619048,"y":-180.0,},
-                                {"th0":-0.047619045,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-180.0,},
+                                {"th0":0.0,"th1":0.08571429,"tv0":0.0,"tv1":0.0,"x":0.0,"y":0.0,},
+                                {"th0":-0.08571429,"th1":0.07619049,"tv0":0.0,"tv1":0.0,"x":0.42857143,"y":0.0,},
+                                {"th0":-0.07619049,"th1":0.019047618,"tv0":0.0,"tv1":0.0,"x":0.61904764,"y":-200.0,},
+                                {"th0":-0.019047618,"th1":0.06666666,"tv0":0.0,"tv1":0.0,"x":0.6666667,"y":-180.0,},
+                                {"th0":-0.06666666,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-180.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                           ],"function":2,"name":"旋转","resourceType":"GMAnimCurve","resourceVersion":"2.0",},"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                    },"Disabled":false,"id":"2840d2ae-1122-4753-a10a-0c20aaa4c949","IsCreationKey":false,"Key":0.0,"Length":210.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                    },"Disabled":false,"id":"f1f1706c-f4a1-4c54-b075-31ec94b96a4a","IsCreationKey":false,"Key":0.0,"Length":210.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"rotation","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4288344648,"tracks":[],"traits":0,},
             {"$GMGraphicTrack":"","%Name":"spr_enemy_boss_og4_14","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
                   {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
@@ -789,19 +789,16 @@
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"position","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4288344648,"tracks":[],"traits":0,},
             {"$GMRealTrack":"","%Name":"rotation","builtinName":8,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
-                      "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":{"$GMAnimCurve":"","%Name":"spr_enemy_boss_og4_5_rotation_s0","channels":[
+                      "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":{"$GMAnimCurve":"","%Name":"旋转","channels":[
                             {"$GMAnimCurveChannel":"","%Name":"angle","colour":4290799884,"name":"angle","points":[
-                                {"th0":0.0,"th1":0.14126983,"tv0":0.0,"tv1":0.0,"x":0.0,"y":0.0,},
-                                {"th0":-0.14126983,"th1":0.001587294,"tv0":0.0,"tv1":-0.53588,"x":0.4238095,"y":0.0,},
-                                {"th0":-0.001587294,"th1":0.14047624,"tv0":0.53588,"tv1":0.0,"x":0.4285713,"y":-1.60765,},
-                                {"th0":-5.887291E-10,"th1":0.001587294,"tv0":0.0,"tv1":-0.39952,"x":0.7095238,"y":-184.00436,},
-                                {"th0":-0.001587294,"th1":0.017142797,"tv0":0.39952,"tv1":0.0,"x":0.7142858,"y":-185.20293,},
-                                {"th0":-0.017142797,"th1":0.001587294,"tv0":0.0,"tv1":0.09128,"x":0.7571428,"y":-180.27385,},
-                                {"th0":-0.001587294,"th1":0.07936509,"tv0":-0.09128,"tv1":0.0,"x":0.7619049,"y":-180.0,},
-                                {"th0":-0.07936509,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-180.0,},
+                                {"th0":0.0,"th1":0.08571429,"tv0":0.0,"tv1":0.0,"x":0.0,"y":0.0,},
+                                {"th0":-0.08571429,"th1":0.07619049,"tv0":0.0,"tv1":0.0,"x":0.42857143,"y":0.0,},
+                                {"th0":-0.07619049,"th1":0.019047618,"tv0":0.0,"tv1":0.0,"x":0.61904764,"y":-200.0,},
+                                {"th0":-0.019047618,"th1":0.06666666,"tv0":0.0,"tv1":0.0,"x":0.6666667,"y":-180.0,},
+                                {"th0":-0.06666666,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-180.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
-                          ],"function":2,"name":"spr_enemy_boss_og4_5_rotation_s0","resourceType":"GMAnimCurve","resourceVersion":"2.0",},"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                    },"Disabled":false,"id":"707fd494-c6b6-4ffb-ac9a-7d924f31fd7f","IsCreationKey":false,"Key":0.0,"Length":210.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                          ],"function":2,"name":"旋转","resourceType":"GMAnimCurve","resourceVersion":"2.0",},"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
+                    },"Disabled":false,"id":"96f09d19-b575-4ee2-a4ca-bb3085c16bff","IsCreationKey":false,"Key":0.0,"Length":210.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"rotation","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4288344648,"tracks":[],"traits":0,},
             {"$GMGraphicTrack":"","%Name":"spr_enemy_boss_og4_5","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
                   {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
@@ -816,17 +813,35 @@
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"origin","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4288344648,"tracks":[],"traits":0,},
                 {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                       {"$Keyframe<RealKeyframe>":"","Channels":{
-                          "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                          "1":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":76.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                        },"Disabled":false,"id":"4486914e-c59a-47c7-a313-db1e10de19cb","IsCreationKey":false,"Key":0.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
-                      {"$Keyframe<RealKeyframe>":"","Channels":{
-                          "1":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":76.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                          "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                        },"Disabled":false,"id":"bec9bf34-5e45-49b4-b17b-8fda91da36a8","IsCreationKey":false,"Key":90.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
-                      {"$Keyframe<RealKeyframe>":"","Channels":{
-                          "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                          "1":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":26.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                        },"Disabled":false,"id":"2c9baea1-1c7f-4f48-8271-03c2ea6e761e","IsCreationKey":false,"Key":150.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                          "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":{"$GMAnimCurve":"","%Name":"位置","channels":[
+                                {"$GMAnimCurveChannel":"","%Name":"x","colour":4290799884,"name":"x","points":[
+                                    {"th0":0.0,"th1":0.08571429,"tv0":0.0,"tv1":0.0,"x":0.0,"y":0.0,},
+                                    {"th0":-0.08571429,"th1":0.038095243,"tv0":0.0,"tv1":0.0,"x":0.42857143,"y":0.0,},
+                                    {"th0":-0.038095243,"th1":0.07619047,"tv0":0.0,"tv1":0.0,"x":0.61904764,"y":0.0,},
+                                    {"th0":-0.07619047,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":0.0,},
+                                  ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
+                                {"$GMAnimCurveChannel":"","%Name":"y","colour":4281083598,"name":"y","points":[
+                                    {"th0":0.0,"th1":0.08571429,"tv0":0.0,"tv1":0.0,"x":0.0,"y":76.0,},
+                                    {"th0":-0.08571429,"th1":3.9913828E-10,"tv0":0.0,"tv1":0.0,"x":0.42857143,"y":76.0,},
+                                    {"th0":-0.095238104,"th1":0.07619047,"tv0":0.0,"tv1":0.0,"x":0.61904764,"y":26.0,},
+                                    {"th0":-0.07619047,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":26.0,},
+                                  ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
+                              ],"function":2,"name":"位置","resourceType":"GMAnimCurve","resourceVersion":"2.0",},"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
+                          "1":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":{"$GMAnimCurve":"","%Name":"位置","channels":[
+                                {"$GMAnimCurveChannel":"","%Name":"x","colour":4290799884,"name":"x","points":[
+                                    {"th0":0.0,"th1":0.08571429,"tv0":0.0,"tv1":0.0,"x":0.0,"y":0.0,},
+                                    {"th0":-0.08571429,"th1":0.038095243,"tv0":0.0,"tv1":0.0,"x":0.42857143,"y":0.0,},
+                                    {"th0":-0.038095243,"th1":0.07619047,"tv0":0.0,"tv1":0.0,"x":0.61904764,"y":0.0,},
+                                    {"th0":-0.07619047,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":0.0,},
+                                  ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
+                                {"$GMAnimCurveChannel":"","%Name":"y","colour":4281083598,"name":"y","points":[
+                                    {"th0":0.0,"th1":0.08571429,"tv0":0.0,"tv1":0.0,"x":0.0,"y":76.0,},
+                                    {"th0":-0.08571429,"th1":3.9913828E-10,"tv0":0.0,"tv1":0.0,"x":0.42857143,"y":76.0,},
+                                    {"th0":-0.095238104,"th1":0.07619047,"tv0":0.0,"tv1":0.0,"x":0.61904764,"y":26.0,},
+                                    {"th0":-0.07619047,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":26.0,},
+                                  ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
+                              ],"function":2,"name":"位置","resourceType":"GMAnimCurve","resourceVersion":"2.0",},"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
+                        },"Disabled":false,"id":"0b8817cb-9e7b-4d78-a0e5-48f2e1529e01","IsCreationKey":false,"Key":0.0,"Length":210.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                     ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"position","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4288344648,"tracks":[],"traits":0,},
                 {"$GMRealTrack":"","%Name":"rotation","builtinName":8,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                       {"$Keyframe<RealKeyframe>":"","Channels":{
@@ -1277,56 +1292,64 @@
         {"$GMGraphicTrack":"","%Name":"spr_enemy_boss_mini_og4_0","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
               {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
                   "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_enemy_boss_mini_og4_0","path":"sprites/spr_enemy_boss_mini_og4_0/spr_enemy_boss_mini_og4_0.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
-                },"Disabled":false,"id":"1c0b9cbe-8f29-4974-a8e2-18576505cc3d","IsCreationKey":false,"Key":160.0,"Length":50.0,"resourceType":"Keyframe<AssetSpriteKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                },"Disabled":false,"id":"1c0b9cbe-8f29-4974-a8e2-18576505cc3d","IsCreationKey":false,"Key":150.0,"Length":60.0,"resourceType":"Keyframe<AssetSpriteKeyframe>","resourceVersion":"2.0","Stretch":false,},
             ],"resourceType":"KeyframeStore<AssetSpriteKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"spr_enemy_boss_mini_og4_0","resourceType":"GMGraphicTrack","resourceVersion":"2.0","trackColour":4288344648,"tracks":[
             {"$GMRealTrack":"","%Name":"origin","builtinName":16,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
                       "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
                       "1":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":-30.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                    },"Disabled":false,"id":"49d15a89-3c6d-42cb-9afd-f94f13cf6b89","IsCreationKey":false,"Key":160.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                    },"Disabled":false,"id":"49d15a89-3c6d-42cb-9afd-f94f13cf6b89","IsCreationKey":false,"Key":150.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"origin","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4288344648,"tracks":[],"traits":0,},
             {"$GMRealTrack":"","%Name":"position","builtinName":14,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
                       "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":{"$GMAnimCurve":"","%Name":"位置","channels":[
                             {"$GMAnimCurveChannel":"","%Name":"x","colour":4290799884,"name":"x","points":[
-                                {"th0":0.0,"th1":0.19999957,"tv0":0.0,"tv1":0.0,"x":0.0,"y":360.0,},
-                                {"th0":-0.19999957,"th1":0.0039999965,"tv0":0.0,"tv1":0.0,"x":0.99999785,"y":360.0,},
-                                {"th0":-0.0039999965,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":360.0,},
+                                {"th0":0.0,"th1":0.016666668,"tv0":0.0,"tv1":0.0,"x":0.0,"y":360.0,},
+                                {"th0":-0.016666668,"th1":0.016666668,"tv0":0.0,"tv1":0.0,"x":0.083333336,"y":360.0,},
+                                {"th0":-0.016666668,"th1":0.16666667,"tv0":0.0,"tv1":0.0,"x":0.16666667,"y":360.0,},
+                                {"th0":-0.16666667,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":360.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                             {"$GMAnimCurveChannel":"","%Name":"y","colour":4281083598,"name":"y","points":[
-                                {"th0":-0.099999785,"th1":0.49999893,"tv0":0.0,"tv1":0.0,"x":0.0,"y":422.62036,},
-                                {"th0":-2.0954714E-09,"th1":0.0039999965,"tv0":0.0,"tv1":0.0,"x":0.99999785,"y":-149.99878,},
-                                {"th0":-0.0039999965,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-130.0,},
+                                {"th0":-0.008333334,"th1":1.7462298E-10,"tv0":0.0,"tv1":0.0,"x":0.0,"y":422.62036,},
+                                {"th0":-0.041666668,"th1":1.7462298E-10,"tv0":0.0,"tv1":0.0,"x":0.083333336,"y":450.0,},
+                                {"th0":-0.041666668,"th1":0.41666666,"tv0":0.0,"tv1":0.0,"x":0.16666667,"y":422.62036,},
+                                {"th0":-1.7462298E-09,"th1":0.083333336,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-130.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                           ],"function":2,"name":"位置","resourceType":"GMAnimCurve","resourceVersion":"2.0",},"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
                       "1":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":{"$GMAnimCurve":"","%Name":"位置","channels":[
                             {"$GMAnimCurveChannel":"","%Name":"x","colour":4290799884,"name":"x","points":[
-                                {"th0":0.0,"th1":0.19999957,"tv0":0.0,"tv1":0.0,"x":0.0,"y":360.0,},
-                                {"th0":-0.19999957,"th1":0.0039999965,"tv0":0.0,"tv1":0.0,"x":0.99999785,"y":360.0,},
-                                {"th0":-0.0039999965,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":360.0,},
+                                {"th0":0.0,"th1":0.016666668,"tv0":0.0,"tv1":0.0,"x":0.0,"y":360.0,},
+                                {"th0":-0.016666668,"th1":0.016666668,"tv0":0.0,"tv1":0.0,"x":0.083333336,"y":360.0,},
+                                {"th0":-0.016666668,"th1":0.16666667,"tv0":0.0,"tv1":0.0,"x":0.16666667,"y":360.0,},
+                                {"th0":-0.16666667,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":360.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                             {"$GMAnimCurveChannel":"","%Name":"y","colour":4281083598,"name":"y","points":[
-                                {"th0":-0.099999785,"th1":0.49999893,"tv0":0.0,"tv1":0.0,"x":0.0,"y":422.62036,},
-                                {"th0":-2.0954714E-09,"th1":0.0039999965,"tv0":0.0,"tv1":0.0,"x":0.99999785,"y":-149.99878,},
-                                {"th0":-0.0039999965,"th1":0.0,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-130.0,},
+                                {"th0":-0.008333334,"th1":1.7462298E-10,"tv0":0.0,"tv1":0.0,"x":0.0,"y":422.62036,},
+                                {"th0":-0.041666668,"th1":1.7462298E-10,"tv0":0.0,"tv1":0.0,"x":0.083333336,"y":450.0,},
+                                {"th0":-0.041666668,"th1":0.41666666,"tv0":0.0,"tv1":0.0,"x":0.16666667,"y":422.62036,},
+                                {"th0":-1.7462298E-09,"th1":0.083333336,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-130.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                           ],"function":2,"name":"位置","resourceType":"GMAnimCurve","resourceVersion":"2.0",},"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                    },"Disabled":false,"id":"57ce7e51-3207-45db-a6c4-4678fb0644cc","IsCreationKey":false,"Key":160.0,"Length":50.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                    },"Disabled":false,"id":"fa022d28-bcc1-4c54-88f2-4ad23dc68274","IsCreationKey":false,"Key":150.0,"Length":60.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"position","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4288344648,"tracks":[],"traits":0,},
             {"$GMRealTrack":"","%Name":"rotation","builtinName":8,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
                       "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                    },"Disabled":false,"id":"04f18fc4-0272-4ef0-bfab-cfadbb00abe0","IsCreationKey":false,"Key":160.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                    },"Disabled":false,"id":"04f18fc4-0272-4ef0-bfab-cfadbb00abe0","IsCreationKey":false,"Key":150.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<RealKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"rotation","resourceType":"GMRealTrack","resourceVersion":"2.0","trackColour":4288344648,"tracks":[],"traits":0,},
             {"$GMRealTrack":"","%Name":"scale","builtinName":15,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
                   {"$Keyframe<RealKeyframe>":"","Channels":{
                       "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
                       "1":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                    },"Disabled":false,"id":"96ba6cee-6c9f-4226-b6e4-dc9701ef4e0f","IsCreationKey":false,"Key":160.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                    },"Disabled":false,"id":"d5ffe0bd-4287-4cb1-9265-90cd36378073","IsCreationKey":false,"Key":150.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                  {"$Keyframe<RealKeyframe>":"","Channels":{
+                      "1":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":-1.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
+                      "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":0.5,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
+                    },"Disabled":false,"id":"e896dbbf-e7d7-4378-bf0f-2c2562303ea0","IsCreationKey":false,"Key":155.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                   {"$Keyframe<RealKeyframe>":"","Channels":{
                       "1":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":-0.8,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
                       "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":0.2,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
-                    },"Disabled":false,"id":"4634455b-647b-4595-9333-ced490cf3002","IsCreationKey":false,"Key":164.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
+                    },"Disabled":false,"id":"4634455b-647b-4595-9333-ced490cf3002","IsCreationKey":false,"Key":160.0,"Length":1.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
                   {"$Keyframe<RealKeyframe>":"","Channels":{
                       "1":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":-0.4,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
                       "0":{"$RealKeyframe":"","AnimCurveId":null,"EmbeddedAnimCurve":null,"RealValue":0.4,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
