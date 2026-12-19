@@ -1,6 +1,6 @@
 {
   "$GMSequence":"v1",
-  "%Name":"seq_enemy_minion_og2b_intro",
+  "%Name":"seq_enemy_minion_og2b",
   "autoRecord":true,
   "backdropHeight":1280,
   "backdropImageOpacity":0.5,
@@ -24,7 +24,7 @@
     "resourceType":"KeyframeStore<MomentsEventKeyframe>",
     "resourceVersion":"2.0",
   },
-  "name":"seq_enemy_minion_og2b_intro",
+  "name":"seq_enemy_minion_og2b",
   "parent":{
     "name":"Og2",
     "path":"folders/序列/Enemy/Minion/Og2.yy",
