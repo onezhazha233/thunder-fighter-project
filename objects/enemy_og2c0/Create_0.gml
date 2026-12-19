@@ -6,9 +6,9 @@ display_mode = ENEMY_DISPLAY_MODE.SEQUENCE
 pre_mode = ENEMY_PRE_MODE.START_FRAME
 idle_mode = ENEMY_IDLE_MODE.END_FRAME
 
-pre_sequence = seq_enemy_minion_og2c0
-intro_sequence = seq_enemy_minion_og2c0
-idle_sequence = seq_enemy_minion_og2c0
+pre_sequence = seq_enemy_minion_og2c0_intro
+intro_sequence = seq_enemy_minion_og2c0_intro
+idle_sequence = seq_enemy_minion_og2c0_intro
 flame_lower = seq_enemy_minion_og2c0_flame
 
 hp_max = 60
