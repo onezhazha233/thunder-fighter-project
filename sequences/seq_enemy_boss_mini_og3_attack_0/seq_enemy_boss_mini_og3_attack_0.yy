@@ -578,7 +578,7 @@
               ],"traits":0,},
             {"$GMGraphicTrack":"","%Name":"seq_enemy_boss_mini_og3_engine_bottom","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
                   {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
-                      "0":{"$AssetSpriteKeyframe":"","Id":{"name":"seq_enemy_boss_mini_og3_engine_bottom","path":"sprites/seq_enemy_boss_mini_og3_engine_bottom/seq_enemy_boss_mini_og3_engine_bottom.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
+                      "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_enemy_boss_mini_og3_engine_bottom","path":"sprites/spr_enemy_boss_mini_og3_engine_bottom/spr_enemy_boss_mini_og3_engine_bottom.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
                     },"Disabled":false,"id":"f56ab8c1-3232-48ea-a718-90ea983fbabf","IsCreationKey":false,"Key":0.0,"Length":8.0,"resourceType":"Keyframe<AssetSpriteKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<AssetSpriteKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"seq_enemy_boss_mini_og3_engine_bottom","resourceType":"GMGraphicTrack","resourceVersion":"2.0","trackColour":4294068407,"tracks":[
                 {"$GMRealTrack":"","%Name":"origin","builtinName":16,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[
@@ -868,7 +868,7 @@
               ],"traits":0,},
             {"$GMGraphicTrack":"","%Name":"seq_enemy_boss_mini_og3_engine_bottom","builtinName":0,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":false,"keyframes":{"$KeyframeStore<AssetSpriteKeyframe>":"","Keyframes":[
                   {"$Keyframe<AssetSpriteKeyframe>":"","Channels":{
-                      "0":{"$AssetSpriteKeyframe":"","Id":{"name":"seq_enemy_boss_mini_og3_engine_bottom","path":"sprites/seq_enemy_boss_mini_og3_engine_bottom/seq_enemy_boss_mini_og3_engine_bottom.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
+                      "0":{"$AssetSpriteKeyframe":"","Id":{"name":"spr_enemy_boss_mini_og3_engine_bottom","path":"sprites/spr_enemy_boss_mini_og3_engine_bottom/spr_enemy_boss_mini_og3_engine_bottom.yy",},"resourceType":"AssetSpriteKeyframe","resourceVersion":"2.0",},
                     },"Disabled":false,"id":"c9b8c9df-0f6e-4b02-bf70-9b4e83121c25","IsCreationKey":false,"Key":0.0,"Length":8.0,"resourceType":"Keyframe<AssetSpriteKeyframe>","resourceVersion":"2.0","Stretch":false,},
                 ],"resourceType":"KeyframeStore<AssetSpriteKeyframe>","resourceVersion":"2.0",},"modifiers":[],"name":"seq_enemy_boss_mini_og3_engine_bottom","resourceType":"GMGraphicTrack","resourceVersion":"2.0","trackColour":4294068407,"tracks":[
                 {"$GMRealTrack":"","%Name":"origin","builtinName":16,"events":[],"inheritsTrackColour":true,"interpolation":1,"isCreationTrack":true,"keyframes":{"$KeyframeStore<RealKeyframe>":"","Keyframes":[

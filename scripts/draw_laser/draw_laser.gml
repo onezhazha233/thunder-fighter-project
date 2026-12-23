@@ -70,6 +70,10 @@ function draw_laser(_spr, _img, _xx, _yy, _offset, _dir, _length, _flip, _xscale
     var _target_h = 0;
     var _count = 0;
     var _scale_x = 1;
+    var _bm_prev = gpu_get_blendmode_ext_sepalpha(); // 调用前的混合模式, 结束时原样还原
+    // 预乘表面叠回屏幕时的 dest 因子: 调用方在 bm_add(dest=one) 里就换算成预乘加性 (one, one),
+    // 其余情况(默认 bm_normal, dest=inv_src_alpha) 用 (one, inv_src_alpha)。
+    var _blit_dst = (_bm_prev[1] == bm_one) ? bm_one : bm_inv_src_alpha;
 	_xx = floor(_xx);
 	_yy = floor(_yy);
 
@@ -268,6 +272,10 @@ function draw_laser(_spr, _img, _xx, _yy, _offset, _dir, _length, _flip, _xscale
                 if (_surf != -1 && surface_exists(_surf)) {
                     surface_set_target(_surf);
                     draw_clear_alpha(c_black, 0);
+                    // 条带表面按预乘 alpha 管线烘焙: RGB 用 (src_alpha, inv_src_alpha) 正常预乘累加,
+                    // alpha 通道用 (one, inv_src_alpha) 正确累加 (a_out = a + dst*(1-a));
+                    // 默认 bm_normal 会把 alpha 也乘一次 (a→a²), 边缘半透明处叠回屏幕后会发暗。
+                    gpu_set_blendmode_ext_sepalpha(bm_src_alpha, bm_inv_src_alpha, bm_one, bm_inv_src_alpha);
                     _tf = gpu_get_texfilter();
                     gpu_set_texfilter(false);
                     // 横截面(高=1)时 _h0=1 → 循环 _bh+3 次, 恰好把 LASER_XSEC_BAKE_ROWS 行全部写满(每行相同);
@@ -284,6 +292,7 @@ function draw_laser(_spr, _img, _xx, _yy, _offset, _dir, _length, _flip, _xscale
                     }
                     gpu_set_texfilter(_tf);
                     surface_reset_target();
+                    gpu_set_blendmode_ext_sepalpha(_bm_prev);
                     _strip = _surf;
                     if (_slot < 0) {
                         array_push(_clist, { spr: _spr, ckey: _ckey, surf: _strip, bw: _bw, bh: _bh, fail: 0 });
@@ -310,6 +319,10 @@ function draw_laser(_spr, _img, _xx, _yy, _offset, _dir, _length, _flip, _xscale
                 // 线性混合则相邻纹素参与采样, 不再跳列; 激光是辉光贴图, 轻微柔化不可见
                 _tf = gpu_get_texfilter();
                 gpu_set_texfilter(true);
+                // 表面里存的是预乘 alpha 的颜色, 叠回屏幕必须用 (one, dest):
+                // 普通调用→(one, inv_src_alpha); 调用方在 bm_add 里→(one, one)。
+                // 若沿用默认 bm_normal, RGB 会被再乘一次表面 alpha, 半透明边缘变暗变透。
+                gpu_set_blendmode_ext(bm_one, _blit_dst);
                 draw_surface_general(
                     _strip,
                     0, _srcy,
@@ -320,6 +333,7 @@ function draw_laser(_spr, _img, _xx, _yy, _offset, _dir, _length, _flip, _xscale
                     _blend, _blend, _blend, _blend,
                     _alpha
                 );
+                gpu_set_blendmode_ext_sepalpha(_bm_prev);
                 gpu_set_texfilter(_tf);
                 global.draw_laser_dbg_fast += 1;
                 global.draw_laser_dbg_us += get_timer() - _t0;
@@ -377,6 +391,8 @@ function draw_laser(_spr, _img, _xx, _yy, _offset, _dir, _length, _flip, _xscale
 
     surface_set_target(global.draw_laser_surf);
     draw_clear_alpha(c_black, 0); // 清空表面
+    // 同烘焙路径: 往表面里画时 RGB 预乘累加, alpha 通道用 (one, inv_src_alpha) 正确累加, 防止边缘二次乘 alpha 发暗
+    gpu_set_blendmode_ext_sepalpha(bm_src_alpha, bm_inv_src_alpha, bm_one, bm_inv_src_alpha);
 
     // 动态计算循环次数：只绘制当前阻挡距离内看得见的部分，拒绝画满整个 1500 空间
     _count = _single ? 1 : (_clamped_len div _h_px + 2);
@@ -400,6 +416,7 @@ function draw_laser(_spr, _img, _xx, _yy, _offset, _dir, _length, _flip, _xscale
         }
     }
     surface_reset_target();
+    gpu_set_blendmode_ext_sepalpha(_bm_prev);
 
     // --- 最终矩阵变换与渲染 ---
     // 预计算方向向量，替代 lengthdir 函数调用，降低 CPU 三角函数开销
@@ -407,6 +424,8 @@ function draw_laser(_spr, _img, _xx, _yy, _offset, _dir, _length, _flip, _xscale
     _x_offset = cos(_rad) * _half_w;
     _y_offset = -sin(_rad) * _half_w; // GML 纵坐标向下
 
+    // 表面里存的是预乘 alpha 的颜色, 叠回屏幕用 (one, _blit_dst): 普通→(one, inv_src_alpha), 加性→(one, one)
+    gpu_set_blendmode_ext(bm_one, _blit_dst);
     draw_surface_general(
         global.draw_laser_surf,
         0, 0,
@@ -417,6 +436,7 @@ function draw_laser(_spr, _img, _xx, _yy, _offset, _dir, _length, _flip, _xscale
         _blend, _blend, _blend, _blend,
         _alpha
     );
+    gpu_set_blendmode_ext_sepalpha(_bm_prev);
 
     gpu_set_texfilter(_tf); // 恢复原有的纹理过滤状态
 

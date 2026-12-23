@@ -36,8 +36,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"spr_bullet_enemy_disaster_wing_lighting_ball_circle",
-    "path":"sprites/spr_bullet_enemy_disaster_wing_lighting_ball_circle/spr_bullet_enemy_disaster_wing_lighting_ball_circle.yy",
+    "name":"spr_bullet_enemy_disaster_wing_lightnning_ball_circle",
+    "path":"sprites/spr_bullet_enemy_disaster_wing_lightnning_ball_circle/spr_bullet_enemy_disaster_wing_lightnning_ball_circle.yy",
   },
   "spriteMaskId":null,
   "visible":true,

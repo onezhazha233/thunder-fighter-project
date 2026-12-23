@@ -215,6 +215,8 @@ attack_2 = function(){//双延迟十字
 var a0 = create_attack(0,attack_0,30);
 var a1 = create_attack(0,attack_1,30);
 var a2 = create_attack(0,attack_2,30);
+var a3 = create_attack(0,attack_3,30);
+var a4 = create_attack(0,attack_4,30);
 
-fixed_sequence = [a1];
+fixed_sequence = [a4];
 //random_pool = [a1]//循环测试用

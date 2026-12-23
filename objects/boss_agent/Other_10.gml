@@ -19,12 +19,17 @@ SetState = function(s){
 		}
 	}
 	if(s = ENEMY_STATE.INTRO){
-		layer_sequence_destroy(flame_lower_sequence);
-		layer_sequence_destroy(flame_upper_sequence);
-		layer_sequence_destroy(enemy_sequence);
-		enemy_sequence = layer_sequence_create(layer_enemy,x,y,intro_sequence);
-		layer_sequence_xscale(enemy_sequence,image_xscale);
-		layer_sequence_yscale(enemy_sequence,image_yscale);
+		if(sequence_exists(intro_sequence)){
+			layer_sequence_destroy(flame_lower_sequence);
+			layer_sequence_destroy(flame_upper_sequence);
+			layer_sequence_destroy(enemy_sequence);
+			enemy_sequence = layer_sequence_create(layer_enemy,x,y,intro_sequence);
+			layer_sequence_xscale(enemy_sequence,image_xscale);
+			layer_sequence_yscale(enemy_sequence,image_yscale);
+		}
+		else{
+			SetState(ENEMY_STATE.IDLE);
+		}
 	}
 	if(s = ENEMY_STATE.IDLE){
 		start = 1;
