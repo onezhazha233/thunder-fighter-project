@@ -3,7 +3,7 @@ event_inherited();
 
 warning = {
 	obj : battle_warning_boss,
-	lv : 9178,
+	lv : 1997,
 	name : Lang_GetString("boss.red_wolf"),
 	
 	Create : function(){
