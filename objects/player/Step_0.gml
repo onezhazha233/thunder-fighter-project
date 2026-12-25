@@ -1,4 +1,5 @@
 live;
+global.bomb_cooldown = max(0,global.bomb_cooldown-1)
 if(visible = true){
 	if(moveable = true){
 		var touch_index = 0;

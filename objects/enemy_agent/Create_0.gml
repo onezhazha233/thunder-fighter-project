@@ -102,7 +102,7 @@ explode_damage = 1
 
 frozen_amount = 0
 frozen_target = 60
-frozen_time = 180
+frozen_time = 120
 frozen_duration = -1
 frozen_cd = 0
 frozen_cd_time = 120

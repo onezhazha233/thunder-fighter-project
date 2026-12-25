@@ -1,4 +1,12 @@
 live;
+// 存在 battle_bomb 且任意一个处于消弹时间(time < clear_time)时, 整个绘制事件不执行(不画激光, 命中/伤害判定也不跑)
+var _bomb_clearing = false;
+with(battle_bomb){
+	if(time < clear_time){
+		_bomb_clearing = true;
+	}
+}
+if(_bomb_clearing) exit;
 if(state < 2)draw_sprite_ext(sprite_ball,0,x+lengthdir_x(ball_offset,image_angle),y+lengthdir_y(ball_offset,image_angle),ball_scale_x,ball_scale_y,image_angle,-1,1);
 if(state = 0){
 	if(charge_mode = 0){

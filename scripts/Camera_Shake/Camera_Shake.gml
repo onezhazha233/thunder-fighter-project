@@ -6,6 +6,7 @@
 ///@arg shake_random_y*
 ///@arg shake_decrease_x*
 ///@arg shake_decrease_y*
+///@description 追加一条相机抖动(可多条共存)。每条抖动各自推进, 最终偏移按轴取当前偏移绝对值最大的一条(取最大, 不叠加)。
 function Camera_Shake() {
 	var X=argument[0];
 	var Y=argument[1];
@@ -34,20 +35,29 @@ function Camera_Shake() {
 		DECREASE_Y=argument[7];
 	}
 
-	camera.shake_x=X;
-	camera.shake_y=Y;
-	camera.shake_speed_x=SPEED_X;
-	camera.shake_speed_y=SPEED_Y;
-	camera.shake_random_x=RANDOM_X;
-	camera.shake_random_y=RANDOM_Y;
-	camera.shake_decrease_x=DECREASE_X;
-	camera.shake_decrease_y=DECREASE_Y;
-	camera._shake_pos_x=0;
-	camera._shake_pos_y=0;
-	camera._shake_time_x=0;
-	camera._shake_time_y=0;
-	camera._shake_positive_x=true;
-	camera._shake_positive_y=true;
+	// 不再覆盖 camera 上的单套状态, 而是追加到活动抖动列表(持久化到 camera 实例)
+	var _entry = {
+		x: X,
+		y: Y,
+		speed_x: SPEED_X,
+		speed_y: SPEED_Y,
+		random_x: RANDOM_X,
+		random_y: RANDOM_Y,
+		decrease_x: DECREASE_X,
+		decrease_y: DECREASE_Y,
+		pos_x: 0,
+		pos_y: 0,
+		time_x: 0,
+		time_y: 0,
+		positive_x: true,
+		positive_y: true
+	};
+	var _list = camera.shake_list;
+	if (!is_array(_list)) {
+		_list = [];
+		camera.shake_list = _list;
+	}
+	array_push(_list, _entry);
 
 	return true;
 }

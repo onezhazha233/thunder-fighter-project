@@ -51,7 +51,7 @@ attack_1 = function(){//四向旋转散射
 			for(i=0;i<4;i+=1){
 				ddd = 360/4;
 				dddd = ddd*dd0+ddd*i;
-				blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_normal_1);
+				blt = MakeEnemyBullet(x,y-42,bullet_enemy_normal,spr_bullet_enemy_normal_1);
 				blt.image_angle = -dddd;
 				blt.direction = -dddd;
 				blt.speed = 8;
@@ -65,7 +65,7 @@ attack_1 = function(){//四向旋转散射
 			for(i=0;i<4;i+=1){
 				ddd = 360/4;
 				dddd = ddd*dd1+ddd*i;
-				blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_normal_1);
+				blt = MakeEnemyBullet(x,y-42,bullet_enemy_normal,spr_bullet_enemy_normal_1);
 				blt.image_angle = -dddd;
 				blt.direction = -dddd;
 				blt.speed = 8;
@@ -79,7 +79,7 @@ attack_1 = function(){//四向旋转散射
 			for(i=0;i<4;i+=1){
 				ddd = 360/4;
 				dddd = ddd*dd2+ddd*i;
-				blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_normal_1);
+				blt = MakeEnemyBullet(x,y-42,bullet_enemy_normal,spr_bullet_enemy_normal_1);
 				blt.image_angle = -dddd;
 				blt.direction = -dddd;
 				blt.speed = 8;
@@ -93,7 +93,7 @@ attack_1 = function(){//四向旋转散射
 			for(i=0;i<4;i+=1){
 				ddd = 360/4;
 				dddd = ddd*dd3+ddd*i;
-				blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_normal_1);
+				blt = MakeEnemyBullet(x,y-42,bullet_enemy_normal,spr_bullet_enemy_normal_1);
 				blt.image_angle = dddd;
 				blt.direction = dddd;
 				blt.speed = 8;
@@ -107,7 +107,7 @@ attack_1 = function(){//四向旋转散射
 			for(i=0;i<4;i+=1){
 				ddd = 360/4;
 				dddd = ddd*dd4+ddd*i;
-				blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_normal_1);
+				blt = MakeEnemyBullet(x,y-42,bullet_enemy_normal,spr_bullet_enemy_normal_1);
 				blt.image_angle = dddd;
 				blt.direction = dddd;
 				blt.speed = 8;
@@ -121,7 +121,7 @@ attack_1 = function(){//四向旋转散射
 			for(i=0;i<4;i+=1){
 				ddd = 360/4;
 				dddd = ddd*dd5+ddd*i;
-				blt = MakeEnemyBullet(x,y,bullet_enemy_normal,spr_bullet_enemy_normal_1);
+				blt = MakeEnemyBullet(x,y-42,bullet_enemy_normal,spr_bullet_enemy_normal_1);
 				blt.image_angle = dddd;
 				blt.direction = dddd;
 				blt.speed = 8;

@@ -1,6 +1,6 @@
 {
   "$GMSound":"v2",
-  "%Name":"snd_plane_fire",
+  "%Name":"snd_battle_bomb",
   "audioGroupId":{
     "name":"audiogroup_default",
     "path":"audiogroups/audiogroup_default",
@@ -10,9 +10,9 @@
   "compression":0,
   "compressionQuality":4,
   "conversionMode":0,
-  "duration":1.44,
+  "duration":2.1240137,
   "exportDir":"",
-  "name":"snd_plane_fire",
+  "name":"snd_battle_bomb",
   "parent":{
     "name":"SFX",
     "path":"folders/声音/SFX.yy",
@@ -21,6 +21,6 @@
   "resourceType":"GMSound",
   "resourceVersion":"2.0",
   "sampleRate":44100,
-  "soundFile":"snd_plane_fire.mp3",
+  "soundFile":"snd_battle_bomb.mp3",
   "volume":1.0,
 }

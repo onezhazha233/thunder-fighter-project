@@ -25,8 +25,13 @@ SetPosition = function(xx,yy){
 			with(follow_inst[i,0]){
 				if(variable_instance_exists(id,"bullet_sequence")){
 					if(variable_instance_exists(id,"ll")){
-						layer_sequence_x(bullet_sequence,x);
-						layer_sequence_y(bullet_sequence,y);
+						// ll=-1 / bullet_sequence 还是序列资源(Alarm_0 尚未 layer_sequence_create)时不能当元素设置
+						if(ll != -1){
+							if(layer_sequence_exists(ll,bullet_sequence)){
+								layer_sequence_x(bullet_sequence,x);
+								layer_sequence_y(bullet_sequence,y);
+							}
+						}
 					}
 				}
 			}

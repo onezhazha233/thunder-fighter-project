@@ -292,3 +292,7 @@ SetFrozen = function(f){
 GetFrozen = function(){
 	return frozen_duration;
 }
+	
+GetBombDamage = function(){
+	return hp_max*0.2;
+}

@@ -16,6 +16,8 @@ function GlobalInit(){
 	global.inv_duration = 120;
 	global.score = 0;
 	global.breaktime = true;//为true时涉及倒计时的机制会暂停
+	global.bomb_cooldown_time = 30*60;
+	global.bomb_cooldown = 0;
 	
 	global.current_equipment = {
 		plane: asset_get_index(Flag_Get(FLAG_STATIC,"player_plane")),

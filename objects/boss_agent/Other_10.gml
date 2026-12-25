@@ -327,3 +327,7 @@ SetMoveInfo = function(){
 	move_duration = [80,120];
 	move_interval = [20,30];
 }
+	
+GetBombDamage = function(){
+	return hp_max*0.1;
+}

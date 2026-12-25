@@ -118,6 +118,10 @@ if(keyboard_check_pressed(ord("B"))){
 	}
 }
 
+if(keyboard_check_pressed(ord("X"))){
+	instance_create_depth(0,0,0,battle_bomb);
+}
+
 /*if (mouse_check_button_pressed(mb_right)) {
     is_drawing = true;
     start_x = mouse_x;

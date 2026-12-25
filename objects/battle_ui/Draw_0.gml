@@ -57,7 +57,17 @@ if(boss_hpbar_enabled = true){
 	}
 }
 
-main_ui.Draw()
+// 按钮绘制补偿镜头抖动: HUD 手绘都用 camera._shake_pos_x/y 抵消 view 偏移; UI 树在 Draw 事件(view 空间)里
+// 按屏幕绝对坐标绘制, 不补偿的话镜头抖时会随画面抖, 且与 ProcessInput(device_mouse_x_to_gui)的命中区错开。
+// 临时把根节点挪到 shake 偏移处重算绝对坐标再画, 画完恢复(下一帧 Step 的 UpdatePosition 会按 x/y 复位 abs 再处理输入)。
+var _ui_x = main_ui.x;
+var _ui_y = main_ui.y;
+main_ui.x = _ui_x + camera._shake_pos_x;
+main_ui.y = _ui_y + camera._shake_pos_y;
+main_ui.UpdatePosition();
+main_ui.Draw();
+main_ui.x = _ui_x;
+main_ui.y = _ui_y;
 
 var _ordered = [];
 var _unordered = [];
