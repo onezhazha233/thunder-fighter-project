@@ -34,3 +34,15 @@ function GetAtkSubweapon(){
 	atk *= (1+atk_mul);
 	return atk;
 }
+function GetAtkBomb(){//百分比
+	var atk = global.atk_bomb;
+	for(var i=0;i<array_length(global.atk_bomb_bonus);i+=1){
+		atk += global.atk_bomb_bonus[i].value;
+	}
+	var atk_mul = 0;
+	for(var i=0;i<array_length(global.atk_all_bonus);i+=1){
+		atk_mul += global.atk_all_bonus[i].value;
+	}
+	atk *= (1+atk_mul);
+	return atk;
+}

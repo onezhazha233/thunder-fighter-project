@@ -18,6 +18,5 @@ if(time < clear_time){
 }
 
 if(layer_sequence_is_finished(seq)||!layer_sequence_exists(layer_bomb,seq)){
-	layer_destroy(layer_bomb);
 	instance_destroy();
 }

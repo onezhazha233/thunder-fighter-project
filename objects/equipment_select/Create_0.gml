@@ -116,6 +116,7 @@ btn_start_battle.AddEvent(UI_EVENT.CLICK,function(){
 	global.score = 0;
 	global.hp_max = 10;
 	global.hp = 10;
+	global.bomb_cooldown = 0;
 	if(!instance_exists(battle_loading)){
 		instance_create_depth(0,0,0,battle_loading);
 	}

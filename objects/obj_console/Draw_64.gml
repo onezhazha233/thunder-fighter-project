@@ -309,7 +309,7 @@ if (view_active_count > 0) { // draw any graphs we need
 		#region title of each block
 		draw_set_colour(view_text_title_col)
 		draw_set_alpha(1)
-		draw_set_halign(fa_middle)
+		draw_set_halign(fa_center)
 		draw_text_transformed(view_pos_middle_x, my_area_height-view_data_height-10, view_title[i],0.8,0.8,0)
 		#endregion
 
@@ -353,7 +353,7 @@ if (view_active_count > 0) { // draw any graphs we need
 		    case 3: // destroyed
 				#region destroyed
 					draw_set_colour(view_text_value_col)
-					draw_set_halign(fa_middle)
+					draw_set_halign(fa_center)
 					draw_text(view_pos_middle_x, my_area_height-view_data_height+15, "Object Removed")
 				#endregion
 		    break;

@@ -294,5 +294,5 @@ GetFrozen = function(){
 }
 	
 GetBombDamage = function(){
-	return hp_max*0.2;
+	return hp_max*GetAtkBomb();
 }

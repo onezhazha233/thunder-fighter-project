@@ -329,5 +329,5 @@ SetMoveInfo = function(){
 }
 	
 GetBombDamage = function(){
-	return hp_max*0.1;
+	return hp_max*GetAtkBomb()/2;
 }
