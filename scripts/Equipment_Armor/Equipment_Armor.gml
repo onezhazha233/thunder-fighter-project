@@ -70,11 +70,19 @@ function Equipment_Armor(){
 		{name: Lang_GetString("lotus.c123"), ability: Lang_GetString("ability.lotus"), quality: 2, icon: "lotus_c", obj: "lotus_c123"},
 		{name: Lang_GetString("lotus.d"), ability: Lang_GetString("ability.lotus"), quality: 3, icon: "lotus_d"},
 	
+		// desperate
+		{name: Lang_GetString("desperate.a"), ability: Lang_GetString("ability.desperate"), quality: 0, icon: "desperate_a"},
+		{name: Lang_GetString("desperate.b"), ability: Lang_GetString("ability.desperate"), quality: 1, icon: "desperate_b"},
+		{name: Lang_GetString("desperate.c0"), ability: Lang_GetString("ability.desperate"), quality: 2, icon: "desperate_c", obj: "desperate_c0"},
+		{name: Lang_GetString("desperate.c123"), ability: Lang_GetString("ability.desperate"), quality: 2, icon: "desperate_c", obj: "desperate_c123"},
+		{name: Lang_GetString("desperate.d"), ability: Lang_GetString("ability.desperate"), quality: 3, icon: "desperate_d"},
+	
 		// crystalis
 		{name: Lang_GetString("crystalis.a"), ability: Lang_GetString("ability.crystalis"), quality: 0, icon: "crystalis_a"},
 		{name: Lang_GetString("crystalis.b"), ability: Lang_GetString("ability.crystalis"), quality: 1, icon: "crystalis_b"},
 		{name: Lang_GetString("crystalis.c0"), ability: Lang_GetString("ability.crystalis"), quality: 2, icon: "crystalis_c", obj: "crystalis_c0"},
 		{name: Lang_GetString("crystalis.c123"), ability: Lang_GetString("ability.crystalis"), quality: 2, icon: "crystalis_c", obj: "crystalis_c123"},
 		{name: Lang_GetString("crystalis.d"), ability: Lang_GetString("ability.crystalis"), quality: 3, icon: "crystalis_d"}
+
 	];
 }

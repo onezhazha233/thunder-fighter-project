@@ -53,6 +53,13 @@ Pause = function(){
 	if(pause_state = 0){
 		if (sprite_exists(_screen_saving)) sprite_delete(_screen_saving);
 	    _screen_saving = sprite_create_from_surface(application_surface, 0, 0, room_width, room_height, false, false, 0, 0)
+		// 暂停截图取自当前帧(背景用 +camera._shake_pos 抵消了视图抖动, 固定屏幕; 世界本身还在抖动偏移上)。
+		// 暂停界面全部在 Draw 事件里按屏幕坐标画(截图 sprite / 烘焙的 surf / main_ui 按钮), 若视图还停在
+		// (x+shake, y+shake), 这些内容会被 view 再整体偏移 -shake → 截图里本来固定的背景看起来被抖了。
+		// 相机暂停期间不跑 Step, 这里直接把视图还原到未抖动的基准位置; 恢复后 camera/Step 会按剩余抖动继续。
+		if(instance_exists(camera)){
+			camera_set_view_pos(camera._camera,floor(camera.x),floor(camera.y));
+		}
 		instance_deactivate_all(true);
 	    audio_pause_all();
 		al = layer_get_all()

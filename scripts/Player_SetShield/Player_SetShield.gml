@@ -1,8 +1,10 @@
-function Player_SetShield(shield_duration){
+function Player_SetShield(shield_duration,silent=true){
 	if(Player_IsEnabled()){
 		if(shield_duration > 0){
-			SFX_Play(snd_quantum_shield_intro);
-			layer_sequence_create(global.layer_item_effects,player.x,player.y,seq_battle_item_effect_quantum_shield);
+			if(silent==true){
+				layer_sequence_create(global.layer_item_effects,player.x,player.y,seq_battle_item_effect_quantum_shield);
+				SFX_Play(snd_quantum_shield_intro);
+			}
 			if(instance_exists(battle_quantum_shield)){
 				with(battle_quantum_shield){
 					duration = shield_duration;

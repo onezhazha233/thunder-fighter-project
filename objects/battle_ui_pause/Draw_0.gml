@@ -1,7 +1,12 @@
 live;
 if!(pause_state = 0){
 	draw_sprite(_screen_saving,0,0,0);
+	// surf 里的暂停画面是 Other_4 的层脚本按预乘 alpha 烘焙进去的(RGB 已乘过 src_alpha),
+	// 叠回屏幕不能用默认 bm_normal(会把 RGB 再乘一次表面 alpha → 半透明部分发暗 a²),
+	// 改用预乘混合 (one, inv_src_alpha), 画完恢复 bm_normal。
+	gpu_set_blendmode_ext(bm_one,bm_inv_src_alpha);
 	draw_surface(surf,0,0);
+	gpu_set_blendmode(bm_normal);
 }
 
 if(layer_sequence_get_sequence(seq) = sequence_get(seq_ui_pause)){
