@@ -27,8 +27,8 @@ if(visible = true){
 		x += (keyboard_check(vk_right) - keyboard_check(vk_left))*global.player_move_speed/(1+keyboard_check(vk_lshift));
 		y += (keyboard_check(vk_down) - keyboard_check(vk_up))*global.player_move_speed/(1+keyboard_check(vk_lshift));
 	
-		x = clamp(20,x,room_width-20);
-		y = clamp(20,y,room_height-20);
+		x = clamp(x,20,room_width-20);
+		y = clamp(y,20,room_height-20);
 	}
 	
 	if(instance_exists(battle_quantum_shield)){

@@ -113,10 +113,7 @@ btn_start_battle.halign = fa_center;
 btn_start_battle.valign = fa_middle;
 btn_start_battle.AddEvent(UI_EVENT.CLICK,function(){
 	SFX_Play(snd_touch);
-	global.score = 0;
-	global.hp_max = 10;
-	global.hp = 10;
-	global.bomb_cooldown = 0;
+	Battle_Reset();
 	if(!instance_exists(battle_loading)){
 		instance_create_depth(0,0,0,battle_loading);
 	}
