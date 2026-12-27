@@ -254,7 +254,7 @@
                             {"$GMAnimCurveChannel":"","%Name":"angle","colour":4290799884,"name":"angle","points":[
                                 {"th0":0.0,"th1":0.1,"tv0":0.0,"tv1":0.0,"x":0.0,"y":0.0,},
                                 {"th0":-0.1,"th1":1.0477323E-09,"tv0":0.0,"tv1":0.0,"x":0.5,"y":0.0,},
-                                {"th0":-0.24999869,"th1":0.04999974,"tv0":0.0,"tv1":0.0,"x":0.9999974,"y":-100.0,},
+                                {"th0":-0.24999869,"th1":0.04999974,"tv0":0.0,"tv1":0.0,"x":1.0,"y":-100.0,},
                               ],"resourceType":"GMAnimCurveChannel","resourceVersion":"2.0","visible":true,},
                           ],"function":2,"name":"旋转","resourceType":"GMAnimCurve","resourceVersion":"2.0",},"RealValue":0.0,"resourceType":"RealKeyframe","resourceVersion":"2.0",},
                     },"Disabled":false,"id":"5283ee52-c66c-45be-a7cc-5a90c03785a7","IsCreationKey":false,"Key":0.0,"Length":76.0,"resourceType":"Keyframe<RealKeyframe>","resourceVersion":"2.0","Stretch":false,},
