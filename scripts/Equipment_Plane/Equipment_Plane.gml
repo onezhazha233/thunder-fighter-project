@@ -52,9 +52,9 @@ function Equipment_Plane(){
 		{name: Lang_GetString("falcon.d"), ability: Lang_GetString("ability.falcon"), quality: 3, icon: "falcon_d"},
 		// ghost 系列
 		{name: Lang_GetString("ghost.a"), ability: Lang_GetString("ability.ghost"), quality: 0, icon: "ghost_a"},
-		//{name: Lang_GetString("falcon.b"), ability: Lang_GetString("ability.falcon"), quality: 1, icon: "falcon_b"},
-		//{name: Lang_GetString("falcon.c"), ability: Lang_GetString("ability.falcon"), quality: 2, icon: "falcon_c"},
-		//{name: Lang_GetString("falcon.d"), ability: Lang_GetString("ability.falcon"), quality: 3, icon: "falcon_d"},
+		{name: Lang_GetString("ghost.b"), ability: Lang_GetString("ability.ghost"), quality: 1, icon: "ghost_b"},
+		//{name: Lang_GetString("ghost.c"), ability: Lang_GetString("ability.ghost"), quality: 2, icon: "ghost_c"},
+		//{name: Lang_GetString("ghost.d"), ability: Lang_GetString("ability.ghost"), quality: 3, icon: "ghost_d"},
 		// azurewing 系列（仅d档）
 		{name: Lang_GetString("azurewing.d"), ability: Lang_GetString("ability.azurewing"), quality: 3, icon: "azurewing_d"},
 		// fire 测试机
