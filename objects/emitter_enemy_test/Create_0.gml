@@ -212,11 +212,60 @@ attack_2 = function(){//双延迟十字
 	}
 }
 
+attack_3 = function(){//双炮三连弧形弹墙
+	if(attack_time == 1){
+		// 保留视频开场，左右两炮在第 89、104、119 帧同步发射。
+		Every(15,3,function(_wave){
+			var _count = 10;
+			var _spread = 70;
+			var _step = _spread / (_count - 1);
+			for(var _side = -1; _side <= 1; _side += 2){
+				var _sx = x + _side * 118;
+				// 偶数位是圆弹，奇数位是相邻圆弹之间的切向长条。
+				for(var _i = 0; _i < 2 * _count - 1; _i++){
+					var _bar = (_i mod 2 == 1);
+					var _dir = 270 - _spread / 2 + _i * _step / 2;
+					var _spr = _bar ? spr_bullet_enemy_normal_5 : spr_bullet_enemy_normal_0;
+					var _blt = MakeEnemyBullet(_sx,y + 63,bullet_enemy_normal,_spr);
+					_blt.direction = _dir;
+					Anim_Create(_blt,"speed",ANIM_TWEEN.LINEAR,ANIM_EASE.IN,0,5.65,60);
+					if(_bar){
+						with(_blt){
+							depth = DEPTH_BATTLE.BULLETS_ENEMY - 1;
+							image_angle = direction; // 长条原图竖直
+							image_xscale = 2;
+							image_yscale = 2.2;
+							bar_age = 0;
+							collision_mask_type = -1; // 关闭精灵判定时跳过自定义碰撞
+							custom_function = function(){
+								bar_age++;
+								if(bar_age < 54) return;
+								// 每波独立计时，淡出 18 帧、留空 18 帧、淡入 18 帧、常亮 36 帧。
+								var _phase = (bar_age - 54) mod 90;
+								image_alpha = clamp(max(18 - _phase, _phase - 36) / 18, 0, 1);
+								collision_mask_enabled = (image_alpha >= 0.5);
+								inv_induction = !collision_mask_enabled;
+							}
+						}
+					}
+					else{
+						_blt.image_xscale = 3;
+						_blt.image_yscale = 3;
+					}
+				}
+			}
+		});
+	}
+	if(attack_time == 300){
+		end_attack();
+	}
+}
+
 var a0 = create_attack(0,attack_0,30);
 var a1 = create_attack(0,attack_1,30);
 var a2 = create_attack(0,attack_2,30);
 var a3 = create_attack(0,attack_3,30);
-var a4 = create_attack(0,attack_4,30);
+//var a4 = create_attack(0,attack_4,30);
 
-fixed_sequence = [a4];
+fixed_sequence = [a3];
 //random_pool = [a1]//循环测试用
